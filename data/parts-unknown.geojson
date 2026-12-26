@@ -8058,21 +8058,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -43.943148,
-          -19.923046
+          -43.94302,
+          -19.92258
         ]
       },
       "properties": {
         "id": "S08-050",
         "season": 8,
-        "name": "Mercado Central de Belo Horizonte",
+        "name": "Mercado Central de Belo Horizonte (market area; Bar da Lora separately pinned)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=-19.923046%2C-43.943148",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "external_public_area_coordinate",
+        "match_status": "official_episode_named_area_not_exact_scene",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=-19.92258%2C-43.94302",
+        "episode": "S08E08",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/minas-gerais/eat-like-bourdain-minas-gerais/",
+        "coordinate_evidence_url": "https://mapcarta.com/W29442614"
       }
     },
     {
@@ -8080,21 +8080,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -43.943362,
-          -19.922705
+          -43.9442937,
+          -19.9230586
         ]
       },
       "properties": {
         "id": "S08-051",
         "season": 8,
-        "name": "Bar Da Lora",
+        "name": "Bar da Lora (Mercado Central, loja 115)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=-19.922705%2C-43.943362",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "external_public_venue_coordinate_approximate_indoor",
+        "match_status": "official_episode_named_venue_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=-19.9230586%2C-43.9442937",
+        "episode": "S08E08",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/minas-gerais/eat-like-bourdain-minas-gerais/",
+        "coordinate_evidence_url": "https://www.google.com/maps/place/Bar+da+Lora+-+Rua+Santa+Catarina,+Loja+115+-+Centro,+Belo+Horizonte+-+Minas+Gerais,+Brazil/@-19.9226073,-43.9429337,17z/data=!4m5!3m4!1s0xa699e21b33a599:0x5213a5a3d2233705!8m2!3d-19.9230586!4d-43.9442937"
       }
     },
     {
@@ -8102,21 +8102,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -43.947158,
-          -19.888671
+          -43.9471578,
+          -19.8886712
         ]
       },
       "properties": {
         "id": "S08-052",
         "season": 8,
-        "name": "Bar Do Careca",
+        "name": "Bar do Careca",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=-19.888671%2C-43.947158",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "external_public_venue_coordinate",
+        "match_status": "official_episode_named_venue_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=-19.8886712%2C-43.9471578",
+        "episode": "S08E08",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/minas-gerais/eat-like-bourdain-minas-gerais/",
+        "coordinate_evidence_url": "https://www.google.com/maps/place/Bar+Do+Careca/@-19.9229035,-43.9780913,13z/data=!4m8!1m2!2m1!1sBar+do+Coreca+!3m4!1s0xa6909f67d0d3db:0x147c1006da87c45e!8m2!3d-19.8886712!4d-43.9471578?shorturl=1"
       }
     },
     {
@@ -8168,21 +8168,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -43.942349,
-          -19.920973
+          -43.9423317,
+          -19.9210274
         ]
       },
       "properties": {
         "id": "S08-057",
         "season": 8,
-        "name": "Nono - O Rei do Caldo de Mocotó",
+        "name": "Nonô o Rei do Caldo de Mocotó (original downtown branch)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=-19.920973%2C-43.942349",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "external_public_venue_coordinate",
+        "match_status": "official_episode_named_venue_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=-19.9210274%2C-43.9423317",
+        "episode": "S08E08",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/minas-gerais/eat-like-bourdain-minas-gerais/",
+        "coordinate_evidence_url": "https://www.google.com/maps/place/Nono+-+The+King+of+Broth+Mocot%C3%B3/@-19.9210388,-43.9445745,17z/data=!4m13!1m7!3m6!1s0xa699e2f51baf65:0x755d2084ba555278!2sAv.+Amazonas,+840+-+Centro,+Belo+Horizonte+-+MG,+30180-001,+Brazil!3b1!8m2!3d-19.9210388!4d-43.9423858!3m4!1s0xa699e2f48e190b:0x54b0869dd2732994!8m2!3d-19.9210274!4d-43.9423317?shorturl=1"
       }
     },
     {
