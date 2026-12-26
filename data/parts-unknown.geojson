@@ -10324,6 +10324,28 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -81.48833,
+          37.42722
+        ]
+      },
+      "properties": {
+        "id": "S11-003",
+        "season": 11,
+        "name": "Pay Car Mine No. 58 (historical nonpublic industrial site; do not enter)",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
+        "coordinate_status": "external_public_historical_property_coordinate_approximate_not_public_access",
+        "match_status": "official_episode_named_historical_industrial_site",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=37.42722%2C-81.48833",
+        "episode": "S11E01",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/west-virginia/west-virginia-what-to-eat/",
+        "coordinate_evidence_url": "https://minesnearme.com/mine/msha/4608884"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -81.871947,
           37.731227
         ]
@@ -11160,21 +11182,43 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          37.440852,
-          0.225385
+          37.42,
+          0.2
         ]
       },
       "properties": {
         "id": "S12-004",
         "season": 12,
-        "name": "Lewa Wildlife Conservancy",
+        "name": "Lewa Wildlife Conservancy (area reference)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=0.225385%2C37.440852",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "external_public_area_coordinate_approximate",
+        "match_status": "official_episode_named_area_not_exact_scene",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=0.2%2C37.42",
+        "episode": "S12E01",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/kenya/eat-like-bourdain-kenya/",
+        "coordinate_evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4756753/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.38,
+          0.35
+        ]
+      },
+      "properties": {
+        "id": "S12-005",
+        "season": 12,
+        "name": "Il Ngwesi Community Conservancy (area only, not a private village or lodge)",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
+        "coordinate_status": "external_public_area_coordinate_approximate",
+        "match_status": "official_episode_named_area_not_exact_scene",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=0.35%2C37.38",
+        "episode": "S12E01",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/kenya/eat-like-bourdain-kenya/",
+        "coordinate_evidence_url": "https://kesafaris.com/en/kenya/il-ngwesi-community-conservancy"
       }
     },
     {
