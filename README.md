@@ -2,7 +2,7 @@
 
 A work-in-progress, importable index of public places appearing in Anthony Bourdain: Parts Unknown. This is an independent fan project, not an official show resource.
 
-**Current snapshot (December 25, 2026): 509 public map points across all 12 seasons. First search pass and initial audit of all 93 official destination guides complete; 46 missing or misidentified source references have been identified. Corrections and historical location verification are in progress.** A map match is not independent proof that Bourdain visited the exact point. The collection includes public restaurants, markets, hotels, bars, cultural sites and geographic references, not just restaurants.
+**Current snapshot (December 25, 2026): 512 public map points across all 12 seasons. First search pass and initial audit of all 93 official destination guides complete; 46 missing or misidentified source references have been identified. Corrections and historical location verification are in progress.** A map match is not independent proof that Bourdain visited the exact point. The collection includes public restaurants, markets, hotels, bars, cultural sites and geographic references, not just restaurants.
 
 ## Download & import
 
@@ -88,17 +88,19 @@ The audit considers the episode-specific eating lists and other distinguishable 
 
 - Added New York Grill on the 52nd floor of Park Hyatt Tokyo, a guide-confirmed stop at 3-7-1-2 Nishi-Shinjuku. The [restaurant's official website](https://restaurants.tokyo.park.hyatt.co.jp/en/newyorkgrill/) confirms the venue and floor; independent mapped coordinate is approximate. Added explicit episode references for 17 existing places in Tokyo, Chicago, Québec and Myanmar whose names are directly identified in the official guides. These additional episode references do **not** mark their original coordinates as independently verified.
 
+- Recovered historical locations for temporarily unavailable or closed POIs by independently sourcing their former properties: original Robot Restaurant in Kabukicho (not the new show), Sushi Bar Yasuda at 4-2-6 Minamiaoyama, and Sze Chuan Cuisine at 2414 S Wentworth Ave, Chicago. [Yasuda closure listing](https://tabelog.com/en/tokyo/A1307/A130701/13134616/), [original Robot Restaurant address](https://www.hisgo.com/sg/static/contents/en/visitjapan/sp/jphn_his046.html), [Chicago historical restaurant report](https://chicago.eater.com/venue/23751/sze-chuan-cuisine), and [later Hunan Bistro tenant](https://hunanbistroil.com/). These are historical property-level points, not operating restaurant recommendations or exact scene coordinates.
+
 ## Coverage
 
 | Season | Points in this snapshot |
 |---:|---:|
 | 1 | 57 |
-| 2 | 48 |
+| 2 | 50 |
 | 3 | 46 |
 | 4 | 50 |
 | 5 | 41 |
 | 6 | 35 |
-| 7 | 45 |
+| 7 | 46 |
 | 8 | 46 |
 | 9 | 38 |
 | 10 | 43 |
