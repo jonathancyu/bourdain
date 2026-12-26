@@ -2,7 +2,7 @@
 
 A work-in-progress, importable index of public places appearing in Anthony Bourdain: Parts Unknown. This is an independent fan project, not an official show resource.
 
-**Current snapshot (December 26, 2026): 530 public map points across all 12 seasons. First search pass and initial audit of all 93 official destination guides complete; 46 missing or misidentified source references have been identified. Corrections and historical location verification are in progress.** A map match is not independent proof that Bourdain visited the exact point. The collection includes public restaurants, markets, hotels, bars, cultural sites and geographic references, not just restaurants.
+**Current snapshot (December 26, 2026): 531 public map points across all 12 seasons. First search pass and initial audit of all 93 official destination guides complete; 46 missing or misidentified source references have been identified. Corrections and historical location verification are in progress.** A map match is not independent proof that Bourdain visited the exact point. The collection includes public restaurants, markets, hotels, bars, cultural sites and geographic references, not just restaurants.
 
 ## Download & import
 
@@ -112,6 +112,8 @@ The audit considers the episode-specific eating lists and other distinguishable 
 - West Virginia (S11E01): the [official episode guide](https://www.explorepartsunknown.com/west-virginia/west-virginia-what-to-eat/) specifically names Pay Car Mine No. 58 near Kimball, not the Brooks Run Mining company branch in Iaeger. [MSHA-record mirror](https://minesnearme.com/mine/msha/4608884) and [West Virginia mine directory](https://minesafety.wv.gov/wp-content/uploads/2024/07/CY2023-Annual-Report.pdf#page=97) corroborate the historical mine identity. This is an approximate regulatory property reference, not an exact meal point or entrance: reported abandoned, hazardous/nonpublic, do not enter or visit without authorization.
 - Kenya (S12E01): the [official guide](https://www.explorepartsunknown.com/kenya/eat-like-bourdain-kenya/) identifies Lewa Wildlife Conservancy and Il Ngwesi Community; the latter is **not** the Eco-Lodge as a confirmed filming location. Both are published only as approximate conservancy area references, supported by [Lewa research](https://pmc.ncbi.nlm.nih.gov/articles/PMC4756753/) and [Il Ngwesi public conservancy map](https://kesafaris.com/en/kenya/il-ngwesi-community-conservancy); [the Equator Initiative](https://www.equatorinitiative.org/2017/05/29/ranchi-ya-il-ngwesi-il-ngwesi-group-ranch/) corroborates the community-managed area. Exact meals and any private village locations are not identified; follow authorized community visitor arrangements.
 
+- Greece and Georgia: the [Naxos episode intel](https://www.explorepartsunknown.com/greek-islands/greece-episode-facts/) identifies dive guide Panos of Blue Fin Divers; [the operator](https://www.bluefindivers.gr/dive-center-in-naxos/) and [PADI](https://www.padi.com/dive-center/greece/blue-fin-divers/) corroborate the address at Agios Prokopios beach. This is an associated operator's land-based location, not a confirmed on-camera storefront or underwater filming coordinate. Souvlucky's Maragkas/Plaka business matches the original fan-map point but has inconsistent third-party coordinates and no independently verified episode scene; held from the public export. [Continents & Condiments](https://www.continentscondiments.com/tbilisi-all-of-the-restaurants-picked-by-anthony-bourdain-on-parts-unknown/) identifies Sazandari at 78 Zurab Gorgiladze Street, corroborated by [Adjara tourism](https://visitajara.com/en/restaurants/304) and an OSM location. This is secondary episode attribution: [Bourdain's own field notes](https://www.explorepartsunknown.com/tbilisi/bourdains-field-notes-tbilisi/) say Zamir stood in for him in Batumi; do not infer Bourdain personally ate at Sazandari.
+
 ## Coverage
 
 | Season | Points in this snapshot |
@@ -122,7 +124,7 @@ The audit considers the episode-specific eating lists and other distinguishable 
 | 4 | 50 |
 | 5 | 44 |
 | 6 | 35 |
-| 7 | 48 |
+| 7 | 49 |
 | 8 | 47 |
 | 9 | 39 |
 | 10 | 45 |
