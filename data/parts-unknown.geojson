@@ -8168,8 +8168,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -96.210238,
-          28.705469
+          -96.210236,
+          28.70547
         ]
       },
       "properties": {
@@ -8177,12 +8177,12 @@
         "season": 8,
         "name": "The Point (608 First St, Palacios; menu changed)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "official_episode_named_exact_address_coordinate_pending",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=28.705469%2C-96.210238",
+        "coordinate_status": "external_public_property_coordinate_approximate",
+        "match_status": "official_episode_named_venue_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=28.70547%2C-96.210236",
         "episode": "S08E05",
         "episode_evidence_url": "https://www.explorepartsunknown.com/houston/eat-like-bourdain-houston/",
-        "coordinate_evidence_url": ""
+        "coordinate_evidence_url": "https://www.tripadvisor.com/Restaurant_Review-g56413-d9744797-Reviews-The_Point_At_Palacios-Palacios_Texas.html"
       }
     },
     {
@@ -8227,6 +8227,28 @@
         "episode": "S08E05",
         "episode_evidence_url": "https://houston.culturemap.com/06-06-16-anthony-bourdain-dines-at-montrose-farm-plant-it-forward/?rebelltitem=1",
         "coordinate_evidence_url": "https://sitecity.org/b/plant-it-forward-farms-4-houston"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -95.70943566486908,
+          29.66133298631542
+        ]
+      },
+      "properties": {
+        "id": "S08-040",
+        "season": 8,
+        "name": "Sardar Patel Stadium historical site (18700 W Bellfort address point; exact pitch unverified)",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
+        "coordinate_status": "official_county_address_point_historical_site_approximate",
+        "match_status": "official_episode_stadium_historical_address_corroborated_not_current_access",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=29.66133298631542%2C-95.70943566486908",
+        "episode": "S08E05",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/houston/eat-like-bourdain-houston/",
+        "coordinate_evidence_url": "https://services.arcgis.com/HfQs2ClqmipKpmFK/ArcGIS/rest/services/FBC_ADDRESS/FeatureServer/0/query?where=ADD_FULL%3D%2718700%20W%20BELLFORT%27&outFields=ADD_FULL%2CPOSTAL&returnGeometry=true&outSR=4326&f=json"
       }
     },
     {
@@ -8667,6 +8689,28 @@
         "episode": "S08E05",
         "episode_evidence_url": "https://houston.eater.com/2016/10/30/13473488/anthony-bourdain-parts-unknown-houston-episode-recap",
         "coordinate_evidence_url": "https://mapcarta.com/N8836399684"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -95.3401,
+          29.71016
+        ]
+      },
+      "properties": {
+        "id": "S08-X003",
+        "season": 8,
+        "name": "MacGregor Park (slab car culture scene; park area)",
+        "source_map": "https://www.houstonchronicle.com/entertainment/alison-cook/article/Review-Anthony-Bourdain-visits-Houston-for-10420978.php",
+        "coordinate_status": "external_public_park_area_reference_not_exact_scene",
+        "match_status": "contemporary_episode_named_park_confirmed",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=29.71016%2C-95.3401",
+        "episode": "S08E05",
+        "episode_evidence_url": "https://www.houstonchronicle.com/entertainment/alison-cook/article/Review-Anthony-Bourdain-visits-Houston-for-10420978.php",
+        "coordinate_evidence_url": "https://mapcarta.com/21762800"
       }
     },
     {
