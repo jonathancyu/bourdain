@@ -2118,6 +2118,28 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          139.7964842,
+          35.6727992
+        ]
+      },
+      "properties": {
+        "id": "S02-053",
+        "season": 2,
+        "name": "Mienoumi restaurant (historical site; now Keisei Richmond Hotel)",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
+        "coordinate_status": "external_public_historical_property_coordinate_approximate",
+        "match_status": "official_episode_historical_venue_relocated",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=35.6727992%2C139.7964842",
+        "episode": "S02E07",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/tokyo/eat-like-bourdain-tokyo/",
+        "coordinate_evidence_url": "https://richmondhotel.jp/monzennakacho/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           139.697236,
           35.646906
         ]
