@@ -11864,21 +11864,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -73.983575,
-          40.726249
+          -73.98343621331,
+          40.726195335625
         ]
       },
       "properties": {
         "id": "S12-026",
         "season": 12,
-        "name": "Ray's Candy Store",
+        "name": "Ray's Candy Store (113 Avenue A)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=40.726249%2C-73.983575",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "external_public_property_coordinate_approximate",
+        "match_status": "official_episode_named_venue_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=40.726195335625%2C-73.98343621331",
+        "episode": "S12E07",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/lower-east-side/eat-like-bourdain-lower-east-side/",
+        "coordinate_evidence_url": "https://data.cityofnewyork.us/resource/43nn-pn8j.json?camis=40563041"
       }
     },
     {
@@ -11886,21 +11886,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -73.987114,
-          40.729016
+          -73.987303310071,
+          40.729086067436
         ]
       },
       "properties": {
         "id": "S12-027",
         "season": 12,
-        "name": "Veselka",
+        "name": "Veselka (original 144 Second Avenue)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=40.729016%2C-73.987114",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "external_public_property_coordinate_approximate",
+        "match_status": "official_episode_named_venue_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=40.729086067436%2C-73.987303310071",
+        "episode": "S12E07",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/lower-east-side/eat-like-bourdain-lower-east-side/",
+        "coordinate_evidence_url": "https://data.cityofnewyork.us/resource/43nn-pn8j.json?camis=40384528"
       }
     },
     {
@@ -11908,21 +11908,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -73.974383,
-          40.718922
+          -73.97554,
+          40.71863
         ]
       },
       "properties": {
         "id": "S12-028",
         "season": 12,
-        "name": "John V. Lindsay East River Park",
+        "name": "John V. Lindsay East River Park (area reference)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=40.718922%2C-73.974383",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "external_public_area_coordinate_approximate",
+        "match_status": "official_episode_named_area_not_exact_scene",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=40.71863%2C-73.97554",
+        "episode": "S12E07",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/lower-east-side/eat-like-bourdain-lower-east-side/",
+        "coordinate_evidence_url": "https://mapcarta.com/22577766"
       }
     },
     {
@@ -11930,21 +11930,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -73.985479,
-          40.730718
+          -73.985524164309,
+          40.730839761838
         ]
       },
       "properties": {
         "id": "S12-029",
         "season": 12,
-        "name": "John's of 12th Street",
+        "name": "John's of 12th Street (302 East 12th Street)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=40.730718%2C-73.985479",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "external_public_property_coordinate_approximate",
+        "match_status": "official_episode_named_venue_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=40.730839761838%2C-73.985524164309",
+        "episode": "S12E07",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/lower-east-side/eat-like-bourdain-lower-east-side/",
+        "coordinate_evidence_url": "https://data.cityofnewyork.us/resource/43nn-pn8j.json?camis=50064456"
       }
     },
     {
@@ -11952,21 +11952,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -73.98785,
-          40.719822
+          -73.987810123026,
+          40.719896643727
         ]
       },
       "properties": {
         "id": "S12-030",
         "season": 12,
-        "name": "El Castillo de Jagua",
+        "name": "El Castillo de Jagua (113 Rivington Street)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=40.719822%2C-73.98785",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "external_public_property_coordinate_approximate",
+        "match_status": "official_episode_named_venue_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=40.719896643727%2C-73.987810123026",
+        "episode": "S12E07",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/lower-east-side/eat-like-bourdain-lower-east-side/",
+        "coordinate_evidence_url": "https://data.cityofnewyork.us/resource/43nn-pn8j.json?camis=40388901"
       }
     },
     {
@@ -11974,21 +11974,43 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -73.994504,
-          40.724553
+          -73.994292457663,
+          40.724716960505
         ]
       },
       "properties": {
         "id": "S12-031",
         "season": 12,
-        "name": "Emilio's Ballato",
+        "name": "Emilio's Ballato (55 East Houston Street)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=40.724553%2C-73.994504",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "external_public_property_coordinate_approximate",
+        "match_status": "official_episode_named_venue_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=40.724716960505%2C-73.994292457663",
+        "episode": "S12E07",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/lower-east-side/eat-like-bourdain-lower-east-side/",
+        "coordinate_evidence_url": "https://data.cityofnewyork.us/resource/43nn-pn8j.json?camis=40581363"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.991464190279,
+          40.722778979548
+        ]
+      },
+      "properties": {
+        "id": "S12-032",
+        "season": 12,
+        "name": "Public Kitchen (historical, PUBLIC Hotel, 215 Chrystie Street)",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
+        "coordinate_status": "external_public_historical_property_coordinate_approximate",
+        "match_status": "official_episode_named_historical_venue_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=40.722778979548%2C-73.991464190279",
+        "episode": "S12E07",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/lower-east-side/eat-like-bourdain-lower-east-side/",
+        "coordinate_evidence_url": "https://data.cityofnewyork.us/resource/43nn-pn8j.json?camis=50065564"
       }
     },
     {
@@ -12011,6 +12033,50 @@
         "episode": "",
         "episode_evidence_url": "https://www.explorepartsunknown.com/west-texas/eat-like-bourdain-west-texas/",
         "coordinate_evidence_url": "https://opengovny.com/place/ChIJyYi_PUbL8YYRuMIJDhXHu8c"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.98933,
+          40.719378
+        ]
+      },
+      "properties": {
+        "id": "S12-X002",
+        "season": 12,
+        "name": "Max Fish (historical 2018 bar, 120 Orchard Street; closed 2020)",
+        "source_map": "https://ny.eater.com/2018/11/12/18087196/anthony-bourdain-east-village-parts-unknown-restaurants-nyc",
+        "coordinate_status": "external_public_historical_property_coordinate_approximate",
+        "match_status": "contemporaneous_episode_named_historical_venue_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=40.719378%2C-73.98933",
+        "episode": "S12E07",
+        "episode_evidence_url": "https://ny.eater.com/2018/11/12/18087196/anthony-bourdain-east-village-parts-unknown-restaurants-nyc",
+        "coordinate_evidence_url": "https://geosearch.planninglabs.nyc/v2/search?text=120%20Orchard%20Street%20Manhattan%20NY%2010002&size=3"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.987851866135,
+          40.728353274395
+        ]
+      },
+      "properties": {
+        "id": "S12-X003",
+        "season": 12,
+        "name": "B&H Dairy (127 Second Avenue; episode appearance, host visit unconfirmed)",
+        "source_map": "https://ny.eater.com/2018/11/12/18087196/anthony-bourdain-east-village-parts-unknown-restaurants-nyc",
+        "coordinate_status": "external_public_property_coordinate_approximate",
+        "match_status": "contemporaneous_episode_venue_appearance_host_visit_unconfirmed",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=40.728353274395%2C-73.987851866135",
+        "episode": "S12E07",
+        "episode_evidence_url": "https://ny.eater.com/2018/11/12/18087196/anthony-bourdain-east-village-parts-unknown-restaurants-nyc",
+        "coordinate_evidence_url": "https://data.cityofnewyork.us/resource/43nn-pn8j.json?camis=41704348"
       }
     }
   ]
