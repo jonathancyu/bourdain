@@ -6650,21 +6650,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          25.352286,
-          37.073249
+          25.3524,
+          37.0734
         ]
       },
       "properties": {
         "id": "S07-018",
         "season": 7,
-        "name": "Blue Fin Divers Naxos",
+        "name": "Blue Fin Divers Naxos (associated dive operator)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=37.073249%2C25.352286",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "external_public_property_coordinate_approximate",
+        "match_status": "official_episode_named_guide_affiliation_not_exact_scene",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=37.0734%2C25.3524",
+        "episode": "S07E03",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/greek-islands/greece-episode-facts/",
+        "coordinate_evidence_url": "https://mapcarta.com/N7919686885"
       }
     },
     {
@@ -6863,6 +6863,28 @@
         "episode": "",
         "episode_evidence_url": "",
         "coordinate_evidence_url": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          41.62187,
+          41.64391
+        ]
+      },
+      "properties": {
+        "id": "S07-032",
+        "season": 7,
+        "name": "Sazandari (secondary episode attribution; host presence unconfirmed)",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
+        "coordinate_status": "external_public_property_coordinate_approximate",
+        "match_status": "secondary_episode_venue_attribution_host_presence_unconfirmed",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=41.64391%2C41.62187",
+        "episode": "S07E05",
+        "episode_evidence_url": "https://www.continentscondiments.com/tbilisi-all-of-the-restaurants-picked-by-anthony-bourdain-on-parts-unknown/",
+        "coordinate_evidence_url": "https://mapcarta.com/N10032108783"
       }
     },
     {
