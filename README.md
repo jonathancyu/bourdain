@@ -2,7 +2,7 @@
 
 A work-in-progress, importable index of public places appearing in Anthony Bourdain: Parts Unknown. This is an independent fan project, not an official show resource.
 
-**Current snapshot (December 25, 2026): 507 public map points across all 12 seasons. First search pass and initial audit of all 93 official destination guides complete; 46 missing or misidentified source references have been identified. Corrections and historical location verification are in progress.** A map match is not independent proof that Bourdain visited the exact point. The collection includes public restaurants, markets, hotels, bars, cultural sites and geographic references, not just restaurants.
+**Current snapshot (December 25, 2026): 508 public map points across all 12 seasons. First search pass and initial audit of all 93 official destination guides complete; 46 missing or misidentified source references have been identified. Corrections and historical location verification are in progress.** A map match is not independent proof that Bourdain visited the exact point. The collection includes public restaurants, markets, hotels, bars, cultural sites and geographic references, not just restaurants.
 
 ## Download & import
 
@@ -82,12 +82,14 @@ The audit considers the episode-specific eating lists and other distinguishable 
 - Five historical venue/property points added with external coordinate evidence: Dong Il Jang (closed), Swadesh (same-address later restaurant listing; continuity unconfirmed), Chez Wong, Ámaz, and Neighbourgoods Market (later The Playground). King Tacos, Kin Main Store, is now independently supported by the official Okinawa guide and a public map location at 4244-4 Kin.
 - Chego remains intentionally held. The official Koreatown guide gives 727 North Broadway, but [contemporaneous reporting](https://www.latimes.com/food/dailydish/la-dd-roy-choi-on-chego-chinatown-20130501-story.html) shows the Chinatown location opened in May 2013, after the April 2013 broadcast. Original filming site still needs confirmation; do not use the later location as a direct filming pin.
 
+- Tokyo: Mienoumi's episode-era restaurant was at 2-8-9 Monzennakacho, Teito Fukagawa Building 2F ([2014 TV Tokyo listing](https://www.tv-tokyo.co.jp/adomachi/backnumber/20141122/108398.html), [historical restaurant listing](https://tabelog.com/tokyo/A1313/A131303/13018061/)). It moved in 2017 to 1-13-8 Tomioka; the original property is now [Keisei Richmond Hotel](https://richmondhotel.jp/monzennakacho/), whose embedded map provides the historical property coordinate. The pin does not represent an operating restaurant at the hotel.
+
 ## Coverage
 
 | Season | Points in this snapshot |
 |---:|---:|
 | 1 | 57 |
-| 2 | 46 |
+| 2 | 47 |
 | 3 | 46 |
 | 4 | 50 |
 | 5 | 41 |
