@@ -7713,13 +7713,13 @@
       "properties": {
         "id": "S08-018",
         "season": 8,
-        "name": "Xiaomingtang Dandantian Shuimian",
+        "name": "Xiaomingtang Dandantian Shuimian (official guide branch; filming branch disputed)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
+        "coordinate_status": "fan_map_coordinate_wgs84_datum_unverified",
+        "match_status": "official_guide_linked_branch_secondary_source_conflicts",
         "google_maps_url": "https://www.google.com/maps/search/?api=1&query=30.658848%2C104.060424",
-        "episode": "",
-        "episode_evidence_url": "",
+        "episode": "S08E03",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/sichuan/eat-like-bourdain-sichuan/",
         "coordinate_evidence_url": ""
       }
     },
@@ -7735,13 +7735,13 @@
       "properties": {
         "id": "S08-019",
         "season": 8,
-        "name": "Tiantian Restaurant",
+        "name": "Tian Tian Fan Dian (Yulin East Street)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
+        "coordinate_status": "fan_map_coordinate_wgs84_datum_unverified",
+        "match_status": "official_episode_named_venue_and_locality_matched",
         "google_maps_url": "https://www.google.com/maps/search/?api=1&query=30.627287%2C104.065166",
-        "episode": "",
-        "episode_evidence_url": "",
+        "episode": "S08E03",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/sichuan/eat-like-bourdain-sichuan/",
         "coordinate_evidence_url": ""
       }
     },
@@ -7750,21 +7750,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          103.771537,
-          29.544131
+          103.771924,
+          29.544073
         ]
       },
       "properties": {
         "id": "S08-020",
         "season": 8,
-        "name": "Leshan Giant Buddha",
+        "name": "Leshan Giant Buddha (scenic landmark area)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=29.544131%2C103.771537",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "external_public_wgs84_landmark_coordinate_approximate",
+        "match_status": "official_episode_named_area_not_exact_scene",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=29.544073%2C103.771924",
+        "episode": "S08E03",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/sichuan/eat-like-bourdain-sichuan/",
+        "coordinate_evidence_url": "https://www.mdpi.com/2220-9964/15/5/184"
       }
     },
     {
