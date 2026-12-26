@@ -1766,21 +1766,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          12.610481,
-          55.682827
+          12.59627,
+          55.6779
         ]
       },
       "properties": {
         "id": "S02-028",
         "season": 2,
-        "name": "Noma",
+        "name": "Noma (historical Strandgade 93; now Barr)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
-        "coordinate_status": "historical_or_relocated_check",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=55.682827%2C12.610481",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "external_historical_property_coordinate_corrected",
+        "match_status": "official_episode_historical_venue_confirmed",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=55.6779%2C12.59627",
+        "episode": "S02E04",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/copenhagen/episode-intel-from-copenhagen/",
+        "coordinate_evidence_url": "https://mapcarta.com/N5017218129"
       }
     },
     {
@@ -1788,21 +1788,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          12.568147,
-          55.673684
+          12.56858,
+          55.67343
         ]
       },
       "properties": {
         "id": "S02-029",
         "season": 2,
-        "name": "Tivoli Gardens",
+        "name": "Tivoli Gardens (park area)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=55.673684%2C12.568147",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "external_public_area_coordinate_approximate",
+        "match_status": "official_episode_named_public_area",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=55.67343%2C12.56858",
+        "episode": "S02E04",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/copenhagen/episode-intel-from-copenhagen/",
+        "coordinate_evidence_url": "https://mapcarta.com/31901944"
       }
     },
     {
@@ -1810,21 +1810,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          12.56742,
-          55.684482
+          12.5674472,
+          55.6844811
         ]
       },
       "properties": {
         "id": "S02-030",
         "season": 2,
-        "name": "Funchs Vinstue",
+        "name": "Funchs Vinstue (Nørre Farimagsgade 55)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=55.684482%2C12.56742",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "external_public_property_coordinate_approximate",
+        "match_status": "official_episode_named_venue_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=55.6844811%2C12.5674472",
+        "episode": "S02E04",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/copenhagen/episode-intel-from-copenhagen/",
+        "coordinate_evidence_url": "https://openhours.dk/spots/funch-s-vinstue-kbenhavn-k-nrre-farimagsgade-0ebd1a2821"
       }
     },
     {
@@ -1832,21 +1832,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          12.565799,
-          55.673062
+          12.56421,
+          55.67615
         ]
       },
       "properties": {
         "id": "S02-031",
         "season": 2,
-        "name": "John's Hotdog Deli",
+        "name": "John’s Hotdog Deli (official guide Axeltorv area; mobile cart)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=55.673062%2C12.565799",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "external_public_area_coordinate_approximate_not_exact_cart",
+        "match_status": "official_guide_mobile_vendor_area_reference_exact_scene_unverified",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=55.67615%2C12.56421",
+        "episode": "S02E04",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/copenhagen/episode-intel-from-copenhagen/",
+        "coordinate_evidence_url": "https://mapcarta.com/W27256158"
       }
     },
     {
