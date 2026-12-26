@@ -2,7 +2,7 @@
 
 A work-in-progress, importable index of public places appearing in Anthony Bourdain: Parts Unknown. This is an independent fan project, not an official show resource.
 
-**Current snapshot (December 25, 2026): 516 public map points across all 12 seasons. First search pass and initial audit of all 93 official destination guides complete; 46 missing or misidentified source references have been identified. Corrections and historical location verification are in progress.** A map match is not independent proof that Bourdain visited the exact point. The collection includes public restaurants, markets, hotels, bars, cultural sites and geographic references, not just restaurants.
+**Current snapshot (December 26, 2026): 519 public map points across all 12 seasons. First search pass and initial audit of all 93 official destination guides complete; 46 missing or misidentified source references have been identified. Corrections and historical location verification are in progress.** A map match is not independent proof that Bourdain visited the exact point. The collection includes public restaurants, markets, hotels, bars, cultural sites and geographic references, not just restaurants.
 
 ## Download & import
 
@@ -92,6 +92,9 @@ The audit considers the episode-specific eating lists and other distinguishable 
 
 - Added four guide-confirmed historical points: Sevichería Guapi (Cali, [municipal seafood directory](https://www.cali.gov.co/cali/publicaciones/47621/cocina-de-mar/) and [historical address listing](https://www.degusta.com.co/cali/restaurante/sevicheria-guapi_768.html)); El Tabernáculo (Granada, [historical venue directory](https://unilocal.es/espana/granada/el-tabernaculo)); Senator’s Place (Cleveland, Mississippi, [former restaurant property](https://www.partnershipprop.com/listings-entry/1028sdavis)); and Stella’s Kitchen (Ikeja, Lagos, [historic Ofadaa directory linked by the official episode guide](https://ofadaa.com/lagos/restaurants/stellas-kitchen)). Stella’s pin is the historical directory coordinate near Otigba Street, not the unsupported Francis Oremeji Street address. Exact storefronts and present operation remain unconfirmed. The Mississippi episode is S03E06, as confirmed by [the official streaming listing](https://www.hbomax.com/show/ddf35f20-7bc1-4b79-9133-4d1e3ff8ff55/s3/e6-mississippi/0e572b4d-23e3-4679-b4ca-dd29b99ae059).
 
+- Reconciled all five named public food and drink venues in the [Georgia episode guide](https://www.explorepartsunknown.com/tbilisi/eat-like-bourdain-10/): Clouds Bar (now [Umami at Clouds](https://www.radissonhotels.com/en-us/hotels/radisson-blu-batumi/dining/clouds) at the same hotel), Café Gabriadze, Sofia Melnikova’s Fantastic Douqan, Culinarium, and Pheasant’s Tears. Sofia’s historical courtyard point is from [OpenStreetMap via Mapcarta](https://mapcarta.com/N3088997673), not the [2026 Mazniashvili Street relocation](https://wareontheglobe.com/2026/11/01/tbilisi-food-tour-culinary-backstreets/); current operation of the former courtyard is unconfirmed. Culinarium is the approximate historical 1/17 Lermontov property ([historical directory](https://relax.ge/en/cat/tbilisi/restaurants/culinarium/)), not the later Petriashvili Street school. The other cataloged Georgian locations are not all episode-verified.
+- Recovered Birosca S2's original property at Rua Silvianópolis 483, Santa Tereza, from the [Minas Gerais episode guide](https://www.explorepartsunknown.com/minas-gerais/eat-like-bourdain-minas-gerais/) and its linked address; the restaurant [relocated in 2025](https://soubh.uai.com.br/noticias/gastronomia/antes-de-birosca-s2-mudar-de-bairro-soubh-conhece-restaurante-no-santa-tereza-confira/) to [Rua São Paulo 2003](https://portalbelohorizonte.com.br/o-que-fazer/comer-e-beber/restaurante/birosca-s2). The former property is a historical pin, not the current restaurant. Episode numbers follow the [complete series listing](https://play.google.com/store/tv/show/Anthony_Bourdain_Parts_Unknown?cdid=tvseason-YR9_WxruaYZ2TWdomwn1xA&gdid=tvepisode-glZRflIqWpc&id=DB-l_rRRnR8), with Minas Gerais as S08E08; some platforms list it as S08E07 due to alternate episode ordering.
+
 ## Coverage
 
 | Season | Points in this snapshot |
@@ -102,8 +105,8 @@ The audit considers the episode-specific eating lists and other distinguishable 
 | 4 | 50 |
 | 5 | 41 |
 | 6 | 35 |
-| 7 | 46 |
-| 8 | 46 |
+| 7 | 48 |
+| 8 | 47 |
 | 9 | 38 |
 | 10 | 44 |
 | 11 | 36 |
