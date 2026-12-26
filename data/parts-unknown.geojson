@@ -4384,8 +4384,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          126.99934,
-          37.570153
+          126.99951,
+          37.57022
         ]
       },
       "properties": {
@@ -4393,12 +4393,12 @@
         "season": 5,
         "name": "Gwangjang Market",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "episode_guide_named_public_place",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=37.570153%2C126.99934",
+        "coordinate_status": "external_public_market_area_coordinate_approximate",
+        "match_status": "official_episode_public_venue_address_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=37.57022%2C126.99951",
         "episode": "S05E01",
         "episode_evidence_url": "https://www.explorepartsunknown.com/korea/korea-episode-facts/",
-        "coordinate_evidence_url": ""
+        "coordinate_evidence_url": "https://mapcarta.com/W607083156"
       }
     },
     {
@@ -4406,8 +4406,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          126.951111,
-          37.541944
+          126.95114,
+          37.54198
         ]
       },
       "properties": {
@@ -4415,12 +4415,12 @@
         "season": 5,
         "name": "Jeongdaepo (Mapo)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "episode_guide_named_public_place",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=37.541944%2C126.951111",
+        "coordinate_status": "external_public_venue_coordinate_approximate",
+        "match_status": "official_episode_public_venue_address_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=37.54198%2C126.95114",
         "episode": "S05E01",
         "episode_evidence_url": "https://www.explorepartsunknown.com/korea/korea-episode-facts/",
-        "coordinate_evidence_url": ""
+        "coordinate_evidence_url": "https://bizsurfing.com/n/751088/마포정대포-본점"
       }
     },
     {
@@ -4428,8 +4428,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          127.114868,
-          37.492857
+          127.1112,
+          37.49327
         ]
       },
       "properties": {
@@ -4437,12 +4437,12 @@
         "season": 5,
         "name": "Garak Market",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "episode_guide_named_public_place",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=37.492857%2C127.114868",
+        "coordinate_status": "external_public_market_area_coordinate_approximate",
+        "match_status": "official_episode_public_venue_address_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=37.49327%2C127.1112",
         "episode": "S05E01",
         "episode_evidence_url": "https://www.explorepartsunknown.com/korea/korea-episode-facts/",
-        "coordinate_evidence_url": ""
+        "coordinate_evidence_url": "https://mapcarta.com/W169915116"
       }
     },
     {
