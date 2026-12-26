@@ -2162,21 +2162,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          139.699521,
-          35.693121
+          139.69939642967114,
+          35.69312345912863
         ]
       },
       "properties": {
         "id": "S02-049",
         "season": 2,
-        "name": "Bar Albatros",
+        "name": "Bar Albatross (Omoide Yokocho, 1-2-11 Nishi-Shinjuku)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "official_episode_named_venue_coordinate_pending_independent_verification",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=35.693121%2C139.699521",
+        "coordinate_status": "external_public_property_coordinate_approximate",
+        "match_status": "official_episode_named_exact_branch_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=35.69312345912863%2C139.69939642967114",
         "episode": "S02E07",
         "episode_evidence_url": "https://www.explorepartsunknown.com/tokyo/eat-like-bourdain-tokyo/",
-        "coordinate_evidence_url": ""
+        "coordinate_evidence_url": "https://www.tokuinfo.com/gourmet/13/5/gaaambkeom.htm"
       }
     },
     {
@@ -2228,21 +2228,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          139.774869,
-          35.710364
+          139.77493073,
+          35.71036
         ]
       },
       "properties": {
         "id": "S02-052",
         "season": 2,
-        "name": "Daitoryo",
+        "name": "Daitoryo (original main shop, 6-10-14 Ueno)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "official_episode_named_venue_coordinate_pending_independent_verification",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=35.710364%2C139.774869",
+        "coordinate_status": "external_public_property_coordinate_approximate",
+        "match_status": "official_episode_named_exact_branch_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=35.71036%2C139.77493073",
         "episode": "S02E07",
         "episode_evidence_url": "https://www.explorepartsunknown.com/tokyo/eat-like-bourdain-tokyo/",
-        "coordinate_evidence_url": ""
+        "coordinate_evidence_url": "https://www.mapion.co.jp/m2/15.00/35.71036/139.77493073/0/0?poi=21331808462"
       }
     },
     {
@@ -2272,21 +2272,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          139.697236,
-          35.646906
+          139.69725098,
+          35.64694566
         ]
       },
       "properties": {
         "id": "S02-054",
         "season": 2,
-        "name": "Mahakala",
+        "name": "Mahakala (Maison Aoba 102, 1-17-5 Aobadai)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "official_episode_named_venue_coordinate_pending_independent_verification",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=35.646906%2C139.697236",
+        "coordinate_status": "external_public_property_coordinate_approximate",
+        "match_status": "official_episode_named_exact_branch_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=35.64694566%2C139.69725098",
         "episode": "S02E07",
         "episode_evidence_url": "https://www.explorepartsunknown.com/tokyo/eat-like-bourdain-tokyo/",
-        "coordinate_evidence_url": ""
+        "coordinate_evidence_url": "https://www.mapion.co.jp/m2/15.00/35.64694566/139.69725098/0/0?poi=21399222385"
       }
     },
     {
