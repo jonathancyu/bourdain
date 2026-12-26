@@ -2,7 +2,7 @@
 
 A work-in-progress, importable index of public places appearing in Anthony Bourdain: Parts Unknown. This is an independent fan project, not an official show resource.
 
-**Current snapshot (December 25, 2026): 508 public map points across all 12 seasons. First search pass and initial audit of all 93 official destination guides complete; 46 missing or misidentified source references have been identified. Corrections and historical location verification are in progress.** A map match is not independent proof that Bourdain visited the exact point. The collection includes public restaurants, markets, hotels, bars, cultural sites and geographic references, not just restaurants.
+**Current snapshot (December 25, 2026): 509 public map points across all 12 seasons. First search pass and initial audit of all 93 official destination guides complete; 46 missing or misidentified source references have been identified. Corrections and historical location verification are in progress.** A map match is not independent proof that Bourdain visited the exact point. The collection includes public restaurants, markets, hotels, bars, cultural sites and geographic references, not just restaurants.
 
 ## Download & import
 
@@ -86,12 +86,14 @@ The audit considers the episode-specific eating lists and other distinguishable 
 
 - Tokyo: Mienoumi's episode-era restaurant was at 2-8-9 Monzennakacho, Teito Fukagawa Building 2F ([2014 TV Tokyo listing](https://www.tv-tokyo.co.jp/adomachi/backnumber/20141122/108398.html), [historical restaurant listing](https://tabelog.com/tokyo/A1313/A131303/13018061/)). It moved in 2017 to 1-13-8 Tomioka; the original property is now [Keisei Richmond Hotel](https://richmondhotel.jp/monzennakacho/), whose embedded map provides the historical property coordinate. The pin does not represent an operating restaurant at the hotel.
 
+- Added New York Grill on the 52nd floor of Park Hyatt Tokyo, a guide-confirmed stop at 3-7-1-2 Nishi-Shinjuku. The [restaurant's official website](https://restaurants.tokyo.park.hyatt.co.jp/en/newyorkgrill/) confirms the venue and floor; independent mapped coordinate is approximate. Added explicit episode references for 17 existing places in Tokyo, Chicago, Québec and Myanmar whose names are directly identified in the official guides. These additional episode references do **not** mark their original coordinates as independently verified.
+
 ## Coverage
 
 | Season | Points in this snapshot |
 |---:|---:|
 | 1 | 57 |
-| 2 | 47 |
+| 2 | 48 |
 | 3 | 46 |
 | 4 | 50 |
 | 5 | 41 |
