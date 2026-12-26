@@ -336,6 +336,28 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -71.95148,
+          1.33692
+        ]
+      },
+      "properties": {
+        "id": "S01-025",
+        "season": 1,
+        "name": "Miraflores, Guaviare (town area)",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
+        "coordinate_status": "external_public_area_coordinate_corrected",
+        "match_status": "official_episode_named_area_not_exact_scene",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=1.33692%2C-71.95148",
+        "episode": "S01E03",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/colombia/field-notes-from-colombia/",
+        "coordinate_evidence_url": "https://mapcarta.com/19695158"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -74.083873,
           4.614802
         ]
@@ -5880,6 +5902,28 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -75.82569,
+          20.02149
+        ]
+      },
+      "properties": {
+        "id": "S06-X001",
+        "season": 6,
+        "name": "La Taberna de Dolores (historical site)",
+        "source_map": "https://www.explorepartsunknown.com/cuba/bourdain-restaurants-food-cuba/",
+        "coordinate_status": "external_public_historical_property_coordinate_approximate",
+        "match_status": "official_episode_historical_venue_current_operation_unconfirmed",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=20.02149%2C-75.82569",
+        "episode": "S06E01",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/cuba/bourdain-restaurants-food-cuba/",
+        "coordinate_evidence_url": "https://mapcarta.com/N604126296"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           121.0305,
           14.562349
         ]
@@ -6027,6 +6071,28 @@
         "episode": "",
         "episode_evidence_url": "",
         "coordinate_evidence_url": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -87.63489,
+          41.91161
+        ]
+      },
+      "properties": {
+        "id": "S07-010",
+        "season": 7,
+        "name": "Second City Main Stage (Chicago)",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
+        "coordinate_status": "external_public_venue_coordinate_corrected",
+        "match_status": "official_episode_named_venue_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=41.91161%2C-87.63489",
+        "episode": "S07E02",
+        "episode_evidence_url": "https://cnnpressroom.blogs.cnn.com/2016/04/06/season-seven-of-anthony-bourdain-parts-unknown-the-peabody-emmy-award-winning-cnn-original-series-premieres-sunday-april-24-with-a-trip-to-manila/",
+        "coordinate_evidence_url": "https://mapcarta.com/N2110031965"
       }
     },
     {
@@ -7552,6 +7618,28 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          136.3727,
+          36.247
+        ]
+      },
+      "properties": {
+        "id": "S08-045",
+        "season": 8,
+        "name": "Yamanaka Onsen (town area)",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
+        "coordinate_status": "external_public_area_coordinate_corrected",
+        "match_status": "official_episode_named_area_not_exact_scene",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=36.247%2C136.3727",
+        "episode": "S08E06",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/masas-japan/eat-like-bourdain-masas-japan/",
+        "coordinate_evidence_url": "https://nippon-atlas.com/en/s/Q3571451/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           139.761137,
           35.671328
         ]
@@ -8271,6 +8359,28 @@
         "episode": "",
         "episode_evidence_url": "",
         "coordinate_evidence_url": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.83001,
+          40.67247
+        ]
+      },
+      "properties": {
+        "id": "S09-028",
+        "season": 9,
+        "name": "Aqueduct Racecourse (venue property)",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
+        "coordinate_status": "external_public_property_coordinate_corrected_approximate",
+        "match_status": "official_episode_named_venue_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=40.67247%2C-73.83001",
+        "episode": "S09E04",
+        "episode_evidence_url": "https://explorepartsunknown.com/queens/episode-intel-from-queens/",
+        "coordinate_evidence_url": "https://mapcarta.com/29103812"
       }
     },
     {
@@ -10317,6 +10427,28 @@
         "episode": "",
         "episode_evidence_url": "",
         "coordinate_evidence_url": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          90.812464,
+          27.539711
+        ]
+      },
+      "properties": {
+        "id": "S11-055",
+        "season": 11,
+        "name": "Mebartsho (Burning Lake)",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
+        "coordinate_status": "external_public_area_coordinate_corrected",
+        "match_status": "fan_map_named_area_identity_matched_not_exact_scene",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=27.539711%2C90.812464",
+        "episode": "",
+        "episode_evidence_url": "",
+        "coordinate_evidence_url": "https://places.kmaps.virginia.edu/features/69951"
       }
     },
     {
