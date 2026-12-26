@@ -3746,6 +3746,28 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -73.8488212,
+          40.8908697
+        ]
+      },
+      "properties": {
+        "id": "S04-011",
+        "season": 4,
+        "name": "Lammy’s Restaurant & Lounge (historical storefront)",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
+        "coordinate_status": "external_historical_storefront_property_coordinate_approximate",
+        "match_status": "official_episode_venue_confirmed_with_2014_streetview_corrected_address",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=40.8908697%2C-73.8488212",
+        "episode": "S04E03",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/the-bronx/episode-intel-from-the-bronx/",
+        "coordinate_evidence_url": "https://www.google.com/maps/@40.8907513,-73.8488974,40a,75y,35.51h,90t/data=!3m8!1e1!3m6!1st4WKx0dVJgpuz6iZ7T9kog!2e0!5s20141001T000000!6shttps:%2F%2Fstreetviewpixels-pa.clients6.google.com%2Fv1%2Fthumbnail%3Fcb_client%3Dmaps_sv.tactile%26w%3D900%26h%3D600%26pitch%3D0%26panoid%3Dt4WKx0dVJgpuz6iZ7T9kog%26yaw%3D35.510834!7i13312!8i6656"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -73.790913,
           40.8542
         ]
@@ -3783,6 +3805,28 @@
         "episode": "",
         "episode_evidence_url": "",
         "coordinate_evidence_url": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.862309,
+          40.865605
+        ]
+      },
+      "properties": {
+        "id": "S04-014",
+        "season": 4,
+        "name": "White Castle (2701 Boston Road)",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
+        "coordinate_status": "external_public_property_coordinate_approximate",
+        "match_status": "official_episode_named_venue_exact_branch_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=40.865605%2C-73.862309",
+        "episode": "S04E03",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/the-bronx/episode-intel-from-the-bronx/",
+        "coordinate_evidence_url": "https://bronx.lehman.cuny.edu/api/views/mt6q-sf39/rows.pdf?accessType=DOWNLOAD#page=541"
       }
     },
     {
@@ -8843,6 +8887,28 @@
         "episode": "",
         "episode_evidence_url": "",
         "coordinate_evidence_url": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.8188396,
+          40.7499717
+        ]
+      },
+      "properties": {
+        "id": "S09-023",
+        "season": 9,
+        "name": "Yu Garden Dumpling House (closed; historical property)",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
+        "coordinate_status": "external_historical_commercial_property_coordinate_approximate",
+        "match_status": "official_episode_named_venue_historical_property_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=40.7499717%2C-73.8188396",
+        "episode": "S09E04",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/queens/episode-intel-from-queens/",
+        "coordinate_evidence_url": "https://www.google.com/maps/place/46-20+Kissena+Boulevard,+Flushing,+NY/data=!4m5!3m4!1s0x89c2606a993e4af3:0x3c3171ddab1a4291!8m2!3d40.7499717!4d-73.8188396"
       }
     },
     {
