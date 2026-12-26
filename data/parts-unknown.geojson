@@ -2052,6 +2052,28 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          139.70283,
+          35.69436
+        ]
+      },
+      "properties": {
+        "id": "S02-048",
+        "season": 2,
+        "name": "Robot Restaurant (original historical site; closed)",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
+        "coordinate_status": "external_public_historical_property_coordinate_approximate",
+        "match_status": "official_episode_historical_venue_permanently_closed",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=35.69436%2C139.70283",
+        "episode": "S02E07",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/tokyo/bourdain-off-the-cuff-tokyo/",
+        "coordinate_evidence_url": "https://tripomatic.com/en/pdf-travel-guides/japan-pdf-travel-guide-v1.pdf#page=14"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           139.699521,
           35.693121
         ]
@@ -2089,6 +2111,28 @@
         "episode": "",
         "episode_evidence_url": "",
         "coordinate_evidence_url": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.7204101,
+          35.6659245
+        ]
+      },
+      "properties": {
+        "id": "S02-051",
+        "season": 2,
+        "name": "Sushi Bar Yasuda (historical property; closed)",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
+        "coordinate_status": "external_public_historical_property_coordinate_approximate",
+        "match_status": "official_episode_historical_venue_permanently_closed",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=35.6659245%2C139.7204101",
+        "episode": "S02E07",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/tokyo/eat-like-bourdain-tokyo/",
+        "coordinate_evidence_url": "https://www.ekiten.jp/shop_89875010/"
       }
     },
     {
@@ -6291,6 +6335,28 @@
         "episode": "S07E02",
         "episode_evidence_url": "https://www.explorepartsunknown.com/chicago/eat-like-bourdain-chicago/",
         "coordinate_evidence_url": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -87.63219,
+          41.84865
+        ]
+      },
+      "properties": {
+        "id": "S07-012",
+        "season": 7,
+        "name": "Sze Chuan Cuisine (historical property; now Hunan Bistro)",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
+        "coordinate_status": "external_public_historical_property_coordinate_approximate",
+        "match_status": "official_episode_historical_venue_permanently_closed",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=41.84865%2C-87.63219",
+        "episode": "S07E02",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/chicago/eat-like-bourdain-chicago/",
+        "coordinate_evidence_url": "https://maps.roadtrippers.com/us/chicago-il/food-drink/hunan-bistro-chicago"
       }
     },
     {
