@@ -711,20 +711,20 @@
         "type": "Point",
         "coordinates": [
           -5.810855,
-          35.785556
+          35.7855561
         ]
       },
       "properties": {
         "id": "S01-044",
         "season": 1,
-        "name": "Café Tinjis",
+        "name": "Café Tingis",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=35.785556%2C-5.810855",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "external_public_property_coordinate_approximate",
+        "match_status": "official_episode_named_venue_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=35.7855561%2C-5.810855",
+        "episode": "S01E05",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/morocco/eat-like-bourdain-morocco/",
+        "coordinate_evidence_url": "https://www.google.com/maps/place/Caf%C3%A9%2BTinjis/@35.7855561,-5.810855,16z/data=!4m5!3m4!1s0xd0c7f5270ddb443:0x61ae6bf8c42048c9!8m2!3d35.7855561!4d-5.810855"
       }
     },
     {
@@ -732,8 +732,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -5.812453,
-          35.782551
+          -5.8124409,
+          35.7825295
         ]
       },
       "properties": {
@@ -741,12 +741,12 @@
         "season": 1,
         "name": "Saveur de Poisson",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=35.782551%2C-5.812453",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "external_public_property_coordinate_approximate",
+        "match_status": "official_episode_named_venue_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=35.7825295%2C-5.8124409",
+        "episode": "S01E05",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/morocco/eat-like-bourdain-morocco/",
+        "coordinate_evidence_url": "https://www.google.com/maps/place/Saveur%2Bde%2BPoisson/@35.7824383,-5.8124998,17z/data=!4m5!3m4!1s0xd0c7f531a07f51f:0x79b9d09c9bfcf17a!8m2!3d35.7825295!4d-5.8124409"
       }
     },
     {
@@ -754,21 +754,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -5.811535,
-          35.787991
+          -5.8115352,
+          35.7879908
         ]
       },
       "properties": {
         "id": "S01-046",
         "season": 1,
-        "name": "Café Baba",
+        "name": "Café Baba (secondary episode attribution)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=35.787991%2C-5.811535",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "external_public_property_coordinate_approximate",
+        "match_status": "secondary_episode_named_venue_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=35.7879908%2C-5.8115352",
+        "episode": "S01E05",
+        "episode_evidence_url": "https://www.continentscondiments.com/tangier-all-of-the-restaurants-picked-by-anthony-bourdain-on-parts-unknown/",
+        "coordinate_evidence_url": "https://www.google.com/maps/place/Caf%C3%A9+Baba/@35.7879951,-5.8137239,17z/data=!3m1!4b1!4m5!3m4!1s0xd0c7f4dcb918a2f:0xc926c0b52bb099de!8m2!3d35.7879908!4d-5.8115352?shorturl=1"
       }
     },
     {
@@ -776,21 +776,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -5.813135,
-          35.784332
+          -5.8131351,
+          35.7843316
         ]
       },
       "properties": {
         "id": "S01-047",
         "season": 1,
-        "name": "Grand Socco",
+        "name": "Grand Socco (market area)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=35.784332%2C-5.813135",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "external_public_area_coordinate_approximate",
+        "match_status": "official_episode_named_area_not_exact_scene",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=35.7843316%2C-5.8131351",
+        "episode": "S01E05",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/morocco/eat-like-bourdain-morocco/",
+        "coordinate_evidence_url": "https://www.google.com/maps/place/Place%2BApril%2B9,%2B1947/@35.7843316,-5.8131351,15z/data=!4m5!3m4!1s0x0:0x596950994ba00cee!8m2!3d35.7843316!4d-5.8131351"
       }
     },
     {
@@ -813,6 +813,28 @@
         "episode": "",
         "episode_evidence_url": "",
         "coordinate_evidence_url": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.8104184,
+          35.7857228
+        ]
+      },
+      "properties": {
+        "id": "S01-049",
+        "season": 1,
+        "name": "Restaurant Andalus (old medina; secondary episode attribution)",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
+        "coordinate_status": "external_public_property_coordinate_approximate",
+        "match_status": "secondary_episode_named_venue_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=35.7857228%2C-5.8104184",
+        "episode": "S01E05",
+        "episode_evidence_url": "https://www.continentscondiments.com/tangier-all-of-the-restaurants-picked-by-anthony-bourdain-on-parts-unknown/",
+        "coordinate_evidence_url": "https://www.google.com/maps/place/Restaurant+Andalus/@35.7857271,-5.8126071,17z/data=!3m1!4b1!4m5!3m4!1s0xd0c7f520a0d9a51:0x6f9f5a7acdc1b131!8m2!3d35.7857228!4d-5.8104184?shorturl=1"
       }
     },
     {
