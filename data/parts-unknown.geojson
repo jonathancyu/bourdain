@@ -11204,21 +11204,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -92.107997,
-          30.244106
+          -92.108055,
+          30.2441083
         ]
       },
       "properties": {
         "id": "S11-045",
         "season": 11,
-        "name": "Billy's Boudin and Cracklin",
+        "name": "Billy's Boudin & Cracklins (Scott, 523 Apollo Rd / 1815 Saint Mary St)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=30.244106%2C-92.107997",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "external_public_building_coordinate_approximate",
+        "match_status": "official_episode_named_venue_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=30.2441083%2C-92.108055",
+        "episode": "S11E07",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/southern-louisiana/louisiana-what-to-eat/",
+        "coordinate_evidence_url": "https://www.openstreetmap.org/way/482119706"
       }
     },
     {
@@ -11226,21 +11226,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -92.03107,
-          30.230771
+          -92.0310151,
+          30.2307858
         ]
       },
       "properties": {
         "id": "S11-048",
         "season": 11,
-        "name": "Laura's Two",
+        "name": "Laura’s II (1904 W University Ave, Lafayette)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=30.230771%2C-92.03107",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "external_public_building_coordinate_approximate",
+        "match_status": "official_episode_named_venue_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=30.2307858%2C-92.0310151",
+        "episode": "S11E07",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/southern-louisiana/louisiana-what-to-eat/",
+        "coordinate_evidence_url": "https://www.openstreetmap.org/way/1126845050"
       }
     },
     {
@@ -11248,21 +11248,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -92.28297,
-          29.94796
+          -92.2829702,
+          29.9479603
         ]
       },
       "properties": {
         "id": "S11-049",
         "season": 11,
-        "name": "Suire's Grocery & Restaurant",
+        "name": "Suire’s Grocery & Restaurant (13923 LA-35, Kaplan)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=29.94796%2C-92.28297",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "official_episode_direct_point_regional_tourism_coordinate_nearby_approximate",
+        "match_status": "official_episode_named_venue_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=29.9479603%2C-92.2829702",
+        "episode": "S11E07",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/southern-louisiana/louisiana-what-to-eat/",
+        "coordinate_evidence_url": "https://mostcajun.com/dinings/suires-grocery-restaurant/"
       }
     },
     {
