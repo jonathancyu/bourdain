@@ -2,7 +2,7 @@
 
 A work-in-progress, importable index of public places appearing in Anthony Bourdain: Parts Unknown. This is an independent fan project, not an official show resource.
 
-**Current snapshot (December 26, 2026): 527 public map points across all 12 seasons. First search pass and initial audit of all 93 official destination guides complete; 46 missing or misidentified source references have been identified. Corrections and historical location verification are in progress.** A map match is not independent proof that Bourdain visited the exact point. The collection includes public restaurants, markets, hotels, bars, cultural sites and geographic references, not just restaurants.
+**Current snapshot (December 26, 2026): 528 public map points across all 12 seasons. First search pass and initial audit of all 93 official destination guides complete; 46 missing or misidentified source references have been identified. Corrections and historical location verification are in progress.** A map match is not independent proof that Bourdain visited the exact point. The collection includes public restaurants, markets, hotels, bars, cultural sites and geographic references, not just restaurants.
 
 ## Download & import
 
@@ -107,6 +107,8 @@ The audit considers the episode-specific eating lists and other distinguishable 
 
 - Laos (S09E03): [Phosy Market](https://www.explorepartsunknown.com/laos/episode-intel-from-laos/) is explicitly named in the official guide; the mapped market area is not an exact noodle stall. The historic Villa Ban Lao Hotel meal is named in the [2017 Eater episode recap](https://www.eater.com/2017/5/14/15634456/anthony-bourdain-parts-unknown-laos-recap); [Vientiane Times](https://vientianetimes.org.la/freeContent/FreeConten2023_Mybanlao45.php) corroborates transformation of the same hotel property into MyBanLao after 2018. UXO visitor-center and Mekong Khem Kong exact filmed venue identities remain unresolved; do not substitute unrelated visitor centers or street pins.
 
+- Southern Italy (S10E08): the [official episode eating guide](https://www.explorepartsunknown.com/southern-italy/eat-like-bourdain-8/) identifies all four named public food venues. Verified Ricciolandia as the [SP90 seafood restaurant](https://mapcarta.com/N2442972872), not the unrelated accommodation at Via Accademia Navale 61, and independently located Palazzo Margherita Hotel and Masseria Spina Resort at the guide’s exact addresses. Ricciolandia is currently marked temporarily closed in Google Maps; confirm opening before visiting. Alle Due Corti and the Monopoli port-area reference were already published with evidence. Private residence and unidentified beach picnic remain excluded.
+
 ## Coverage
 
 | Season | Points in this snapshot |
@@ -120,7 +122,7 @@ The audit considers the episode-specific eating lists and other distinguishable 
 | 7 | 48 |
 | 8 | 47 |
 | 9 | 39 |
-| 10 | 44 |
+| 10 | 45 |
 | 11 | 36 |
 | 12 | 24 |
 
