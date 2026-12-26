@@ -9334,6 +9334,28 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          102.13739,
+          19.8941
+        ]
+      },
+      "properties": {
+        "id": "S09-X001",
+        "season": 9,
+        "name": "Mekong Khem Kong Restaurant / View Khem Khong (historical approximate restaurant area)",
+        "source_map": "https://www.explorepartsunknown.com/laos/episode-intel-from-laos/",
+        "coordinate_status": "external_public_historical_venue_coordinate_approximate",
+        "match_status": "official_episode_named_venue_and_historical_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=19.8941%2C102.13739",
+        "episode": "S09E03",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/laos/episode-intel-from-laos/",
+        "coordinate_evidence_url": "https://mapcarta.com/N689779427"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           103.85045,
           1.30585
         ]
