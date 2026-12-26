@@ -2,7 +2,7 @@
 
 A work-in-progress, importable index of public places appearing in Anthony Bourdain: Parts Unknown. This is an independent fan project, not an official show resource.
 
-**Current snapshot (December 26, 2026): 519 public map points across all 12 seasons. First search pass and initial audit of all 93 official destination guides complete; 46 missing or misidentified source references have been identified. Corrections and historical location verification are in progress.** A map match is not independent proof that Bourdain visited the exact point. The collection includes public restaurants, markets, hotels, bars, cultural sites and geographic references, not just restaurants.
+**Current snapshot (December 26, 2026): 520 public map points across all 12 seasons. First search pass and initial audit of all 93 official destination guides complete; 46 missing or misidentified source references have been identified. Corrections and historical location verification are in progress.** A map match is not independent proof that Bourdain visited the exact point. The collection includes public restaurants, markets, hotels, bars, cultural sites and geographic references, not just restaurants.
 
 ## Download & import
 
@@ -99,11 +99,13 @@ The audit considers the episode-specific eating lists and other distinguishable 
 
 - Myanmar: the [episode guide](https://www.explorepartsunknown.com/myanmar/eat-like-bourdain-myanmar/) identifies the original [Sarabha restaurant](https://mapcarta.com/N3147754112) near Tharabar Gate, distinct from Sarabha II; present operation is unconfirmed. Corrected Feel Myanmar Food from the original source coordinate near the airport to the [operator's confirmed 124 Pyidaungzu Yeiktha Street branch](https://www.feelrestaurant.com/Restaurant8) ([mapped point](https://mapcarta.com/N4515079792)); independently located [Min Lan at Parami](https://mapcarta.com/N2579929260) and [Seit Taing Kya at 44 Ma Po Street](https://walks.i-discoverasia.com/walks/sanchaung/locations/seik-taing-kya-teashop/). Morning Star Tea House is documented at [65 Saya San Road](https://www.myanmaryp.com/company/57434/MORNING_STAR_CAFE), but its exact location is imprecise and remains held from the public point export. [Kaung Myat](https://directory.coconuts.co/venues/yangon/restaurants/kaung-myat/) is confirmed at 110 19th Street by the official guide and a local directory; the public Google Maps restaurant coordinate is approximate, since other directories show slightly different locations on the same street. The unrelated Taung Htate Pan Street (S01-004) was removed; the official guide specifies the Wharf Bar at Aung Yadanat and Hledan Street in the downtown waterfront area, but the exact restaurant site remains unresolved. Other Myanmar leads are still under review.
 
+- Tangier (S01E05): the [official episode eating guide](https://www.explorepartsunknown.com/morocco/eat-like-bourdain-morocco/) directly links Café Tingis, Saveur de Poisson and Grand Socco (market area). [Continents & Condiments](https://www.continentscondiments.com/tangier-all-of-the-restaurants-picked-by-anthony-bourdain-on-parts-unknown/) names and directly links Café Baba and Restaurant Andalus, so these two are labeled secondary episode attributions rather than primary-guide confirmed. The actual Andalus is in the old medina on Rue du Commerce near Petit Socco, corroborated by [a 2017 academic book](https://www.jstor.org/stable/j.ctv24trb65), not the unrelated Restaurant Al Andalous on Avenue Hafid Ibn Abdelbar. Other Tangier source entries have not all been episode-verified.
+
 ## Coverage
 
 | Season | Points in this snapshot |
 |---:|---:|
-| 1 | 58 |
+| 1 | 59 |
 | 2 | 51 |
 | 3 | 47 |
 | 4 | 50 |
