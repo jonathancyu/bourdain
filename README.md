@@ -2,7 +2,7 @@
 
 A work-in-progress, importable index of public places appearing in Anthony Bourdain: Parts Unknown. This is an independent fan project, not an official show resource.
 
-**Current snapshot (December 26, 2026): 520 public map points across all 12 seasons. First search pass and initial audit of all 93 official destination guides complete; 46 missing or misidentified source references have been identified. Corrections and historical location verification are in progress.** A map match is not independent proof that Bourdain visited the exact point. The collection includes public restaurants, markets, hotels, bars, cultural sites and geographic references, not just restaurants.
+**Current snapshot (December 26, 2026): 523 public map points across all 12 seasons. First search pass and initial audit of all 93 official destination guides complete; 46 missing or misidentified source references have been identified. Corrections and historical location verification are in progress.** A map match is not independent proof that Bourdain visited the exact point. The collection includes public restaurants, markets, hotels, bars, cultural sites and geographic references, not just restaurants.
 
 ## Download & import
 
@@ -101,6 +101,8 @@ The audit considers the episode-specific eating lists and other distinguishable 
 
 - Tangier (S01E05): the [official episode eating guide](https://www.explorepartsunknown.com/morocco/eat-like-bourdain-morocco/) directly links Café Tingis, Saveur de Poisson and Grand Socco (market area). [Continents & Condiments](https://www.continentscondiments.com/tangier-all-of-the-restaurants-picked-by-anthony-bourdain-on-parts-unknown/) names and directly links Café Baba and Restaurant Andalus, so these two are labeled secondary episode attributions rather than primary-guide confirmed. The actual Andalus is in the old medina on Rue du Commerce near Petit Socco, corroborated by [a 2017 academic book](https://www.jstor.org/stable/j.ctv24trb65), not the unrelated Restaurant Al Andalous on Avenue Hafid Ibn Abdelbar. Other Tangier source entries have not all been episode-verified.
 
+- Hawaii (S05E07): all three restaurant venues named in the [official episode guide](https://www.explorepartsunknown.com/hawaii/episode-intel-from-hawaii/) now have independently mapped properties: Town at 3435 Waialae Avenue (closed [November 21, 2020](https://www.bizjournals.com/pacific/news/2020/11/03/ed-kenneys-town-restaurant-to-permanently-close.html)); Ethel’s Grill at 232 Kalihi Street ([closed November 2024](https://www.honolulumagazine.com/ethels-grill-why-it-closed/)); and [Tasty Crust](https://www.tastycrustrestaurant.com/contact) at 1770 Mill Street. Keawanui Fishpond is a [national historic landmark](https://home.nps.gov/places/hokukano-ualapue-complex.htm) and cultural reference, not the exact meal position; [state tourism guidance](https://media.gohawaii.com/molokai/media-support/media-tips) states the land is private and permission is required. The source-map Kalaeloa Harbor is the [USGS-confirmed bay in southeast Molokai](https://edits.nationalmap.gov/apps/gaz-domestic/public/summary/359987), not Kaunakakai Harbor or Oahu’s port; the episode scene itself remains unverified, so the location is explicitly a geographic candidate, not a confirmed filming site. Private residences remain excluded.
+
 ## Coverage
 
 | Season | Points in this snapshot |
@@ -109,7 +111,7 @@ The audit considers the episode-specific eating lists and other distinguishable 
 | 2 | 51 |
 | 3 | 47 |
 | 4 | 50 |
-| 5 | 41 |
+| 5 | 44 |
 | 6 | 35 |
 | 7 | 48 |
 | 8 | 47 |
