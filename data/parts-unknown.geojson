@@ -10126,21 +10126,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          16.687191,
-          40.407438
+          17.44495,
+          40.85432
         ]
       },
       "properties": {
-        "id": "S10-058",
+        "id": "S10-057",
         "season": 10,
-        "name": "Palazzo Margherita Hotel",
+        "name": "Ricciolandia seafood restaurant (verify current opening)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=40.407438%2C16.687191",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "external_public_property_coordinate_approximate",
+        "match_status": "official_episode_named_venue_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=40.85432%2C17.44495",
+        "episode": "S10E08",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/southern-italy/eat-like-bourdain-8/",
+        "coordinate_evidence_url": "https://mapcarta.com/N2442972872"
       }
     },
     {
@@ -10148,8 +10148,30 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          17.269232,
-          40.964303
+          16.6871,
+          40.4074
+        ]
+      },
+      "properties": {
+        "id": "S10-058",
+        "season": 10,
+        "name": "Palazzo Margherita Hotel",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
+        "coordinate_status": "external_public_property_coordinate_approximate",
+        "match_status": "official_episode_named_venue_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=40.4074%2C16.6871",
+        "episode": "S10E08",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/southern-italy/eat-like-bourdain-8/",
+        "coordinate_evidence_url": "https://impt.io/hotels/italy/bernalda/palazzo-margherita/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.26929,
+          40.9646
         ]
       },
       "properties": {
@@ -10157,12 +10179,12 @@
         "season": 10,
         "name": "Masseria Spina Resort",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=40.964303%2C17.269232",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "external_public_property_coordinate_approximate",
+        "match_status": "official_episode_named_venue_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=40.9646%2C17.26929",
+        "episode": "S10E08",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/southern-italy/eat-like-bourdain-8/",
+        "coordinate_evidence_url": "https://www.gites.fr/gites_masseria-spina-resort_monopoli_h620334_en.htm"
       }
     },
     {
