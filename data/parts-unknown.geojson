@@ -5990,21 +5990,43 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -122.411252,
-          37.776814
+          -122.391933,
+          37.794665
+        ]
+      },
+      "properties": {
+        "id": "S06-019",
+        "season": 6,
+        "name": "Sinbad's Pier 2 Restaurant (historical 141 Embarcadero; demolished)",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
+        "coordinate_status": "historical_osm_2014_venue_point_approximate",
+        "match_status": "official_episode_historical_venue_confirmed",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=37.794665%2C-122.391933",
+        "episode": "S06E04",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/bay-area/eat-like-bourdain-9/",
+        "coordinate_evidence_url": "https://www.openstreetmap.org/node/1214057925/history"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.4111195,
+          37.776861
         ]
       },
       "properties": {
         "id": "S06-020",
         "season": 6,
-        "name": "Ralph Gracie Jiu Jitsu (San Francisco academy)",
+        "name": "Ralph Gracie Jiu Jitsu (1166 Howard St, San Francisco academy)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "official_episode_academy_current_address_match_filming_property_pending",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=37.776814%2C-122.411252",
+        "coordinate_status": "official_city_business_location_point_approximate",
+        "match_status": "official_episode_academy_historical_address_corroborated",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=37.776861%2C-122.4111195",
         "episode": "S06E04",
         "episode_evidence_url": "https://www.explorepartsunknown.com/bay-area/bourdain-off-the-cuff-bay-area/",
-        "coordinate_evidence_url": ""
+        "coordinate_evidence_url": "https://data.sfgov.org/resource/g8m3-pdis.json?uniqueid=0319730-01-001-0319730"
       }
     },
     {
@@ -6144,8 +6166,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -122.403411,
-          37.798052
+          -122.403378591,
+          37.798091972
         ]
       },
       "properties": {
@@ -6153,12 +6175,12 @@
         "season": 6,
         "name": "Coi (historical 373 Broadway; closed)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
-        "coordinate_status": "historical_property_source_coordinate_conflict_pending",
-        "match_status": "official_episode_historical_venue_confirmed_coordinate_pending",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=37.798052%2C-122.403411",
+        "coordinate_status": "official_city_address_point_approximate",
+        "match_status": "official_episode_historical_venue_confirmed",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=37.798091972%2C-122.403378591",
         "episode": "S06E04",
         "episode_evidence_url": "https://www.explorepartsunknown.com/bay-area/eat-like-bourdain-9/",
-        "coordinate_evidence_url": ""
+        "coordinate_evidence_url": "https://data.sfgov.org/resource/ramy-di5m.json?address_number=373&street_name=BROADWAY"
       }
     },
     {
