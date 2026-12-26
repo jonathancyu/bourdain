@@ -2,7 +2,7 @@
 
 A work-in-progress, importable index of public places appearing in Anthony Bourdain: Parts Unknown. This is an independent fan project, not an official show resource.
 
-**Current snapshot (December 26, 2026): 533 public map points across all 12 seasons. First search pass and initial audit of all 93 official destination guides complete; 46 missing or misidentified source references have been identified. Corrections and historical location verification are in progress.** A map match is not independent proof that Bourdain visited the exact point. The collection includes public restaurants, markets, hotels, bars, cultural sites and geographic references, not just restaurants.
+**Current snapshot (December 26, 2026): 536 public map points across all 12 seasons. First search pass and initial audit of all 93 official destination guides complete; 46 missing or misidentified source references have been identified. Corrections and historical location verification are in progress.** A map match is not independent proof that Bourdain visited the exact point. The collection includes public restaurants, markets, hotels, bars, cultural sites and geographic references, not just restaurants.
 
 ## Download & import
 
@@ -122,6 +122,8 @@ The audit considers the episode-specific eating lists and other distinguishable 
 
 - Detroit (S02E08): the [official episode guide](https://explorepartsunknown.com/detroit/eat-like-bourdain-detroit/) identifies Duly's Place at 5458 Vernor Highway and Cutter's Bar & Grill at 2638 Orleans Street, corroborated by [local venue reporting](https://www.clickondetroit.com/live-in-the-d/2023/02/10/this-eastern-market-bar-has-a-long-history/) and [Cutter's operator](https://cuttersdetroit.com/). The guide names the public Pupuseria y Restaurante Salvadoreño at 3149 Livernois, confirmed by [city restaurant inspections](https://cityofdetroit.github.io/restaurant-inspections/establishment/4069/); however, [contemporaneous reporting](https://www.metrotimes.com/food-drink/recap-of-anthony-bourdain-parts-unknown-detroit-episode-2142297/) describes a home-based meal. The public restaurant is the published guide reference, not confirmed exact filming room or a private address. Squad 3 Fire Hall is an institutional reference at 1818 East Grand Boulevard ([city environmental assessment](https://detroitmi.gov/sites/detroitmi.localhost/files/2022-11/EA%20-%20Woodward%20Avenue%20Apartments.pdf#page=248)); not a restaurant or visitor attraction. Packard Plant is a historic area shown in the episode; the [EPA property reference](https://cumulis.epa.gov/supercpad/CurSites/csitinfo.cfm?id=0510528) and [city redevelopment record](https://detroitmi.gov/news/city-detroit-and-detroit-economic-growth-corporation-announce-request-proposals-redevelopment-former) identify the site, not an exact scene or public entrance. Greedy Greg’s home-based former pop-up remains excluded from exact coordinates. Guns + Butter's on-camera dinner occurred at the Library Street Collective gallery in 2013 ([contemporary account](https://www.deadlinedetroit.com/articles/5548/pop-up_dinner_with_anthony_bourdain_6_courses_in_an_urban_chic_setting)); 1301 Broadway was reported as a proposed permanent venue in 2014 and is not a confirmed filming property.
 
+- New York: the [Bronx episode guide](https://www.explorepartsunknown.com/the-bronx/episode-intel-from-the-bronx/) names White Castle at **2701 Boston Road**, corroborated by the [operator](https://www.whitecastle.com/locations/319/) and [NYC restaurant inspection coordinates](https://bronx.lehman.cuny.edu/api/views/mt6q-sf39/rows.pdf?accessType=DOWNLOAD#page=541), not the other Boston Road branch. The guide lists Lammy's as 975 East 233rd Street, but [October 2014 Street View](https://www.google.com/maps/@40.8907513,-73.8488974,40a,75y,35.51h,90t/data=!3m8!1e1!3m6!1st4WKx0dVJgpuz6iZ7T9kog!2e0!5s20141001T000000!6shttps:%2F%2Fstreetviewpixels-pa.clients6.google.com%2Fv1%2Fthumbnail%3Fcb_client%3Dmaps_sv.tactile%26w%3D900%26h%3D600%26pitch%3D0%26panoid%3Dt4WKx0dVJgpuz6iZ7T9kog%26yaw%3D35.510834!7i13312!8i6656) at **987 East 233rd Street** visibly shows the original Lammy's awning with the exact same phone number reported in the guide; a [historical restaurant directory](https://businessyab.com/explore/united_states/new_york/bronx_county/the_bronx/east_bronx/east_233rd_street/987/lammys-347-602-7077.html) corroborates 987. The property is now listed with a different food business; the pin is historical, not an operating Lammy's. The [Queens episode guide](https://www.explorepartsunknown.com/queens/episode-intel-from-queens/) and [contemporaneous Eater recap](https://ny.eater.com/maps/anthony-bourdain-queens-parts-unknown-restaurants-season-9) identify Yu Garden Dumpling House at 46-20 Kissena Boulevard, Flushing, now [reported closed](https://www.restaurantji.com/ny/flushing/yu-garden-dumpling-house-/); the historical property pin is distinct from the later Shanghai You Garden location and current tenants.
+
 ## Coverage
 
 | Season | Points in this snapshot |
@@ -129,12 +131,12 @@ The audit considers the episode-specific eating lists and other distinguishable 
 | 1 | 59 |
 | 2 | 54 |
 | 3 | 47 |
-| 4 | 50 |
+| 4 | 52 |
 | 5 | 44 |
 | 6 | 35 |
 | 7 | 49 |
 | 8 | 47 |
-| 9 | 40 |
+| 9 | 41 |
 | 10 | 45 |
 | 11 | 38 |
 | 12 | 25 |
