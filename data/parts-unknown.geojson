@@ -72,28 +72,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          96.176664,
-          16.879614
-        ]
-      },
-      "properties": {
-        "id": "S01-004",
-        "season": 1,
-        "name": "Taung Htate Pan Street",
-        "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=16.879614%2C96.176664",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           96.173526,
           16.840939
         ]
@@ -204,21 +182,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          96.14958,
-          16.775582
+          96.1490781,
+          16.7753625
         ]
       },
       "properties": {
         "id": "S01-011",
         "season": 1,
-        "name": "Kaung Myat Restaurant",
+        "name": "Kaung Myat Restaurant (19th Street)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "official_episode_named_venue_coordinate_pending_independent_verification",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=16.775582%2C96.14958",
+        "coordinate_status": "external_public_property_coordinate_approximate",
+        "match_status": "official_episode_named_venue_and_locality_matched_exact_storefront_approximate",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=16.7753625%2C96.1490781",
         "episode": "S01E01",
         "episode_evidence_url": "https://www.explorepartsunknown.com/myanmar/eat-like-bourdain-myanmar/",
-        "coordinate_evidence_url": ""
+        "coordinate_evidence_url": "https://www.google.com/maps/place/Kaung+Myat+Restaurant/@16.7753625,96.1490781,17z/data=!3m5!1s0x30c1eb7ef061e2a5:0x3c15cd8f96259356!8m2!3d16.7753625!4d96.1490781!16s%2Fg%2F11c2pknxgc?entry=ttu"
       }
     },
     {
