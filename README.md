@@ -2,7 +2,7 @@
 
 A work-in-progress, importable index of public places appearing in Anthony Bourdain: Parts Unknown. This is an independent fan project, not an official show resource.
 
-**Current snapshot (December 25, 2026): 477 public map points across all 12 seasons. First search pass and initial audit of all 93 official destination guides complete; 46 missing or misidentified source references have been identified. Corrections and historical location verification are in progress.** A map match is not independent proof that Bourdain visited the exact point. The collection includes public restaurants, markets, hotels, bars, cultural sites and geographic references, not just restaurants.
+**Current snapshot (December 25, 2026): 495 public map points across all 12 seasons. First search pass and initial audit of all 93 official destination guides complete; 46 missing or misidentified source references have been identified. Corrections and historical location verification are in progress.** A map match is not independent proof that Bourdain visited the exact point. The collection includes public restaurants, markets, hotels, bars, cultural sites and geographic references, not just restaurants.
 
 ## Download & import
 
@@ -68,21 +68,26 @@ The audit considers the episode-specific eating lists and other distinguishable 
 - Added 545 Whampoa Prawn Noodles at the Tekka Centre branch named in the official Singapore guide, rather than the original Whampoa-area coordinate (S10-000).
 - Added four verified public source matches in Indonesia and Mexico, plus three official-guide supplemental points: Kesar Da Dhaba, Himalaya Restaurant, and 12 Gage Restaurant (hotel property coordinate). Other audited additions remain pending precise independent coordinates.
 
+### Additional reconciliation
+
+- Added five season 1 source matches, and 13 official-guide supplemental references with independent coordinate evidence. Historical and broad-area pins are explicitly labeled; the Po’ Monkey’s marker is not an operating venue. Coordinates are derived from mapped public features, not scene surveys.
+- Seoul: Ggu Da Dak (꾸다닭) historical property, 2615 Nambusunhwan-ro, Gangnam, first floor units 112–114. [Episode guide](https://www.explorepartsunknown.com/korea/korea-episode-facts/), [storefront licensing-data mirror](https://bizsurfing.com/l/64933778/말죽거리-옛날통닭), and [current storefront listing](https://polle.com/place/3xrivH/말죽거리%20옛날통닭). Current listing names 말죽거리 옛날통닭; historical identity, operator continuity and exact filming position are not established. Property-level geographic reference only.
+
 ## Coverage
 
 | Season | Points in this snapshot |
 |---:|---:|
-| 1 | 46 |
+| 1 | 52 |
 | 2 | 45 |
-| 3 | 45 |
-| 4 | 47 |
-| 5 | 40 |
+| 3 | 46 |
+| 4 | 50 |
+| 5 | 41 |
 | 6 | 33 |
-| 7 | 43 |
+| 7 | 44 |
 | 8 | 45 |
 | 9 | 37 |
-| 10 | 39 |
-| 11 | 33 |
+| 10 | 43 |
+| 11 | 35 |
 | 12 | 24 |
 
 Contributions and corrections welcome: include the season/episode, place name, location, and a source supporting the correction. A zero count does not mean a season has no places; it means it hasn't been processed in this snapshot.
