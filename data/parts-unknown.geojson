@@ -6,21 +6,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          96.090663,
-          16.95831
+          96.14364,
+          16.79074
         ]
       },
       "properties": {
         "id": "S01-000",
         "season": 1,
-        "name": "Feel Myanmar Food",
+        "name": "Feel Myanmar Food (124 Pyidaungzu Yeiktha Street)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "official_episode_named_venue_coordinate_pending_independent_verification",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=16.95831%2C96.090663",
+        "coordinate_status": "external_public_property_coordinate_corrected",
+        "match_status": "official_episode_named_venue_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=16.79074%2C96.14364",
         "episode": "S01E01",
         "episode_evidence_url": "https://www.explorepartsunknown.com/myanmar/eat-like-bourdain-myanmar/",
-        "coordinate_evidence_url": ""
+        "coordinate_evidence_url": "https://mapcarta.com/N4515079792"
       }
     },
     {
@@ -28,8 +28,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          96.139451,
-          16.854015
+          96.13929,
+          16.854
         ]
       },
       "properties": {
@@ -37,12 +37,12 @@
         "season": 1,
         "name": "Min Lan Seafood (Parami Branch)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "official_episode_named_venue_coordinate_pending_independent_verification",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=16.854015%2C96.139451",
+        "coordinate_status": "external_public_property_coordinate_approximate",
+        "match_status": "official_episode_named_venue_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=16.854%2C96.13929",
         "episode": "S01E01",
         "episode_evidence_url": "https://www.explorepartsunknown.com/myanmar/eat-like-bourdain-myanmar/",
-        "coordinate_evidence_url": ""
+        "coordinate_evidence_url": "https://mapcarta.com/N2579929260"
       }
     },
     {
@@ -50,21 +50,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          96.138643,
-          16.808456
+          96.13861,
+          16.80832
         ]
       },
       "properties": {
         "id": "S01-003",
         "season": 1,
-        "name": "Seit Tine Kya",
+        "name": "Seit Taing Kya Tea Shop (44 Ma Po Street)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "official_episode_named_venue_coordinate_pending_independent_verification",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=16.808456%2C96.138643",
+        "coordinate_status": "external_public_property_coordinate_approximate",
+        "match_status": "official_episode_named_venue_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=16.80832%2C96.13861",
         "episode": "S01E01",
         "episode_evidence_url": "https://www.explorepartsunknown.com/myanmar/eat-like-bourdain-myanmar/",
-        "coordinate_evidence_url": ""
+        "coordinate_evidence_url": "https://walks.i-discoverasia.com/walks/sanchaung/locations/seik-taing-kya-teashop/"
       }
     },
     {
@@ -131,6 +131,28 @@
         "episode": "",
         "episode_evidence_url": "",
         "coordinate_evidence_url": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          94.86519,
+          21.17265
+        ]
+      },
+      "properties": {
+        "id": "S01-008",
+        "season": 1,
+        "name": "Sarabha Restaurant (historical original site)",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
+        "coordinate_status": "external_public_historical_property_coordinate_approximate",
+        "match_status": "official_episode_named_venue_historical_property_current_operation_unverified",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=21.17265%2C94.86519",
+        "episode": "S01E01",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/myanmar/eat-like-bourdain-myanmar/",
+        "coordinate_evidence_url": "https://mapcarta.com/N3147754112"
       }
     },
     {
