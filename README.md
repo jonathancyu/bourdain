@@ -2,7 +2,7 @@
 
 A work-in-progress, importable index of public places appearing in Anthony Bourdain: Parts Unknown. This is an independent fan project, not an official show resource.
 
-**Current snapshot (December 25, 2026): 512 public map points across all 12 seasons. First search pass and initial audit of all 93 official destination guides complete; 46 missing or misidentified source references have been identified. Corrections and historical location verification are in progress.** A map match is not independent proof that Bourdain visited the exact point. The collection includes public restaurants, markets, hotels, bars, cultural sites and geographic references, not just restaurants.
+**Current snapshot (December 25, 2026): 516 public map points across all 12 seasons. First search pass and initial audit of all 93 official destination guides complete; 46 missing or misidentified source references have been identified. Corrections and historical location verification are in progress.** A map match is not independent proof that Bourdain visited the exact point. The collection includes public restaurants, markets, hotels, bars, cultural sites and geographic references, not just restaurants.
 
 ## Download & import
 
@@ -90,20 +90,22 @@ The audit considers the episode-specific eating lists and other distinguishable 
 
 - Recovered historical locations for temporarily unavailable or closed POIs by independently sourcing their former properties: original Robot Restaurant in Kabukicho (not the new show), Sushi Bar Yasuda at 4-2-6 Minamiaoyama, and Sze Chuan Cuisine at 2414 S Wentworth Ave, Chicago. [Yasuda closure listing](https://tabelog.com/en/tokyo/A1307/A130701/13134616/), [original Robot Restaurant address](https://www.hisgo.com/sg/static/contents/en/visitjapan/sp/jphn_his046.html), [Chicago historical restaurant report](https://chicago.eater.com/venue/23751/sze-chuan-cuisine), and [later Hunan Bistro tenant](https://hunanbistroil.com/). These are historical property-level points, not operating restaurant recommendations or exact scene coordinates.
 
+- Added four guide-confirmed historical points: Sevichería Guapi (Cali, [municipal seafood directory](https://www.cali.gov.co/cali/publicaciones/47621/cocina-de-mar/) and [historical address listing](https://www.degusta.com.co/cali/restaurante/sevicheria-guapi_768.html)); El Tabernáculo (Granada, [historical venue directory](https://unilocal.es/espana/granada/el-tabernaculo)); Senator’s Place (Cleveland, Mississippi, [former restaurant property](https://www.partnershipprop.com/listings-entry/1028sdavis)); and Stella’s Kitchen (Ikeja, Lagos, [historic Ofadaa directory linked by the official episode guide](https://ofadaa.com/lagos/restaurants/stellas-kitchen)). Stella’s pin is the historical directory coordinate near Otigba Street, not the unsupported Francis Oremeji Street address. Exact storefronts and present operation remain unconfirmed. The Mississippi episode is S03E06, as confirmed by [the official streaming listing](https://www.hbomax.com/show/ddf35f20-7bc1-4b79-9133-4d1e3ff8ff55/s3/e6-mississippi/0e572b4d-23e3-4679-b4ca-dd29b99ae059).
+
 ## Coverage
 
 | Season | Points in this snapshot |
 |---:|---:|
-| 1 | 57 |
-| 2 | 50 |
-| 3 | 46 |
+| 1 | 58 |
+| 2 | 51 |
+| 3 | 47 |
 | 4 | 50 |
 | 5 | 41 |
 | 6 | 35 |
 | 7 | 46 |
 | 8 | 46 |
 | 9 | 38 |
-| 10 | 43 |
+| 10 | 44 |
 | 11 | 36 |
 | 12 | 24 |
 
