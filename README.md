@@ -2,7 +2,7 @@
 
 A work-in-progress, importable index of public places appearing in Anthony Bourdain: Parts Unknown. This is an independent fan project, not an official show resource.
 
-**Current snapshot (December 26, 2026): 519 public map points across all 12 seasons. First search pass and initial audit of all 93 official destination guides complete; 46 missing or misidentified source references have been identified. Corrections and historical location verification are in progress.** A map match is not independent proof that Bourdain visited the exact point. The collection includes public restaurants, markets, hotels, bars, cultural sites and geographic references, not just restaurants.
+**Current snapshot (December 26, 2026): 520 public map points across all 12 seasons. First search pass and initial audit of all 93 official destination guides complete; 46 missing or misidentified source references have been identified. Corrections and historical location verification are in progress.** A map match is not independent proof that Bourdain visited the exact point. The collection includes public restaurants, markets, hotels, bars, cultural sites and geographic references, not just restaurants.
 
 ## Download & import
 
@@ -97,11 +97,13 @@ The audit considers the episode-specific eating lists and other distinguishable 
 
 - Completed reconciliation of the four named public eating venues in the [Minas Gerais guide](https://www.explorepartsunknown.com/minas-gerais/eat-like-bourdain-minas-gerais/): [Bar da Lora](https://portalbelohorizonte.com.br/o-que-fazer/comer-e-beber/bar/bar-da-lora-mercado-central) at Mercado Central, loja 115; [Bar do Careca](https://portalbelohorizonte.com.br/o-que-fazer/comer-e-beber/bar/bar-do-careca) at Rua Simão Tamm 395; the historical Birosca property; and [Nonô](https://portalbelohorizonte.com.br/virada/2021/noticias/nono-o-rei-do-caldo-de-mocoto) at Avenida Amazonas 840, which city tourism independently confirms as Bourdain's stop. Mercado Central is a separately marked market-area reference, not a second distinct meal or a guarantee of an exact stall coordinate. Private home and family-farm meals are excluded from these public venue claims.
 
+- Myanmar: the [episode guide](https://www.explorepartsunknown.com/myanmar/eat-like-bourdain-myanmar/) identifies the original [Sarabha restaurant](https://mapcarta.com/N3147754112) near Tharabar Gate, distinct from Sarabha II; present operation is unconfirmed. Corrected Feel Myanmar Food from the original source coordinate near the airport to the [operator's confirmed 124 Pyidaungzu Yeiktha Street branch](https://www.feelrestaurant.com/Restaurant8) ([mapped point](https://mapcarta.com/N4515079792)); independently located [Min Lan at Parami](https://mapcarta.com/N2579929260) and [Seit Taing Kya at 44 Ma Po Street](https://walks.i-discoverasia.com/walks/sanchaung/locations/seik-taing-kya-teashop/). Morning Star Tea House is documented at [65 Saya San Road](https://www.myanmaryp.com/company/57434/MORNING_STAR_CAFE), but its exact location is imprecise and remains held from the public point export. Other Myanmar leads are still under review.
+
 ## Coverage
 
 | Season | Points in this snapshot |
 |---:|---:|
-| 1 | 58 |
+| 1 | 59 |
 | 2 | 51 |
 | 3 | 47 |
 | 4 | 50 |
