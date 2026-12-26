@@ -4670,6 +4670,28 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          127.02402077,
+          37.50168133
+        ]
+      },
+      "properties": {
+        "id": "S05-001",
+        "season": 5,
+        "name": "Junco Music Town Gangnam Branch 1 (준코 강남1호점)",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
+        "coordinate_status": "external_public_building_coordinate_approximate",
+        "match_status": "production_diary_filming_venue_and_licensed_branch_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=37.50168133%2C127.02402077",
+        "episode": "S05E01",
+        "episode_evidence_url": "https://www.foodrepublic.com/2015/04/27/what-its-like-to-film-anthony-bourdains-parts-unknown-in-korea-soju-consumed/",
+        "coordinate_evidence_url": "https://commercial.platformdodam.com/stores/1640492"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           126.99951,
           37.57022
         ]
@@ -5631,6 +5653,50 @@
         "episode": "S05E01",
         "episode_evidence_url": "https://www.explorepartsunknown.com/korea/korea-episode-facts/",
         "coordinate_evidence_url": "https://bizsurfing.com/l/64933778/말죽거리-옛날통닭"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          127.0269474,
+          37.5023494
+        ]
+      },
+      "properties": {
+        "id": "S05-X002",
+        "season": 5,
+        "name": "Gol Mok Jib (골목집; production-listed, scene unconfirmed)",
+        "source_map": "https://www.foodrepublic.com/2015/04/27/what-its-like-to-film-anthony-bourdains-parts-unknown-in-korea-soju-consumed/",
+        "coordinate_status": "external_public_building_coordinate_approximate",
+        "match_status": "production_listed_exact_historical_address_likely_scene_not_confirmed",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=37.5023494%2C127.0269474",
+        "episode": "S05E01",
+        "episode_evidence_url": "https://www.foodrepublic.com/2015/04/27/what-its-like-to-film-anthony-bourdains-parts-unknown-in-korea-soju-consumed/",
+        "coordinate_evidence_url": "https://ko.findby.co.kr/details/06123-116804166357-st-652b055d8c641f9e38850bb5"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          127.0254743,
+          37.5034185
+        ]
+      },
+      "properties": {
+        "id": "S05-X003",
+        "season": 5,
+        "name": "Game in Me PC Bang (crew-listed historical property; operator uncertain)",
+        "source_map": "https://www.foodrepublic.com/2015/04/27/what-its-like-to-film-anthony-bourdains-parts-unknown-in-korea-soju-consumed/",
+        "coordinate_status": "external_historical_commercial_building_coordinate_approximate",
+        "match_status": "production_listed_historical_address_operator_and_scene_unverified",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=37.5034185%2C127.0254743",
+        "episode": "S05E01",
+        "episode_evidence_url": "https://www.foodrepublic.com/2015/04/27/what-its-like-to-film-anthony-bourdains-parts-unknown-in-korea-soju-consumed/",
+        "coordinate_evidence_url": "https://ko.findby.co.kr/details/06123-116802102001-st-652b05bb8c641f9e38859205"
       }
     },
     {
