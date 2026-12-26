@@ -1,0 +1,5667 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          96.090663,
+          16.95831
+        ]
+      },
+      "properties": {
+        "id": "S01-000",
+        "season": 1,
+        "name": "Feel Myanmar Food",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
+        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
+        "match_status": "public_place_name_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=16.95831%2C96.090663"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          96.139451,
+          16.854015
+        ]
+      },
+      "properties": {
+        "id": "S01-001",
+        "season": 1,
+        "name": "Min Lan Seafood (Parami Branch)",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
+        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
+        "match_status": "public_place_name_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=16.854015%2C96.139451"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          96.138643,
+          16.808456
+        ]
+      },
+      "properties": {
+        "id": "S01-003",
+        "season": 1,
+        "name": "Seit Tine Kya",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
+        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
+        "match_status": "public_place_name_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=16.808456%2C96.138643"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          96.176664,
+          16.879614
+        ]
+      },
+      "properties": {
+        "id": "S01-004",
+        "season": 1,
+        "name": "Taung Htate Pan Street",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
+        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
+        "match_status": "public_place_name_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=16.879614%2C96.176664"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          96.173526,
+          16.840939
+        ]
+      },
+      "properties": {
+        "id": "S01-005",
+        "season": 1,
+        "name": "Yangon",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
+        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
+        "match_status": "public_place_name_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=16.840939%2C96.173526"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          94.858546,
+          21.171727
+        ]
+      },
+      "properties": {
+        "id": "S01-007",
+        "season": 1,
+        "name": "Old Bagan",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
+        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
+        "match_status": "public_place_name_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=21.171727%2C94.858546"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          96.149505,
+          16.777221
+        ]
+      },
+      "properties": {
+        "id": "S01-010",
+        "season": 1,
+        "name": "19th Street Night Market",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
+        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
+        "match_status": "public_place_name_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=16.777221%2C96.149505"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          96.14958,
+          16.775582
+        ]
+      },
+      "properties": {
+        "id": "S01-011",
+        "season": 1,
+        "name": "Kaung Myat Restaurant",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
+        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
+        "match_status": "public_place_name_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=16.775582%2C96.14958"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.308815,
+          34.05513
+        ]
+      },
+      "properties": {
+        "id": "S01-012",
+        "season": 1,
+        "name": "Koreatown Plaza",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
+        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
+        "match_status": "public_place_name_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=34.05513%2C-118.308815"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.303501,
+          34.052878
+        ]
+      },
+      "properties": {
+        "id": "S01-021",
+        "season": 1,
+        "name": "Myung In Dumplings",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
+        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
+        "match_status": "public_place_name_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=34.052878%2C-118.303501"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.29224,
+          34.068868
+        ]
+      },
+      "properties": {
+        "id": "S01-022",
+        "season": 1,
+        "name": "Monte Carlo Bar",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
+        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
+        "match_status": "public_place_name_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=34.068868%2C-118.29224"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.612168,
+          4.168983
+        ]
+      },
+      "properties": {
+        "id": "S01-024",
+        "season": 1,
+        "name": "La Vanguardia Airport",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
+        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
+        "match_status": "public_place_name_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=4.168983%2C-73.612168"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.083873,
+          4.614802
+        ]
+      },
+      "properties": {
+        "id": "S01-026",
+        "season": 1,
+        "name": "Paloquemao",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
+        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
+        "match_status": "public_place_name_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=4.614802%2C-74.083873"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.074814,
+          4.598013
+        ]
+      },
+      "properties": {
+        "id": "S01-027",
+        "season": 1,
+        "name": "La Puerta Falsa",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
+        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
+        "match_status": "public_place_name_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=4.598013%2C-74.074814"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.067464,
+          4.615786
+        ]
+      },
+      "properties": {
+        "id": "S01-028",
+        "season": 1,
+        "name": "Tábula",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
+        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
+        "match_status": "public_place_name_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=4.615786%2C-74.067464"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -72.76679,
+          11.679219
+        ]
+      },
+      "properties": {
+        "id": "S01-032",
+        "season": 1,
+        "name": "Mayapo beaches",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
+        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
+        "match_status": "public_place_name_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=11.679219%2C-72.76679"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.576069,
+          45.483886
+        ]
+      },
+      "properties": {
+        "id": "S01-035",
+        "season": 1,
+        "name": "Vinet Park",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
+        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
+        "match_status": "public_place_name_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=45.483886%2C-73.576069"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.566522,
+          45.500112
+        ]
+      },
+      "properties": {
+        "id": "S01-036",
+        "season": 1,
+        "name": "Gare Centrale Train Station",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
+        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
+        "match_status": "public_place_name_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=45.500112%2C-73.566522"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.206962,
+          46.811897
+        ]
+      },
+      "properties": {
+        "id": "S01-037",
+        "season": 1,
+        "name": "Le Continental",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
+        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
+        "match_status": "public_place_name_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=46.811897%2C-71.206962"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.230514,
+          46.812439
+        ]
+      },
+      "properties": {
+        "id": "S01-038",
+        "season": 1,
+        "name": "L'Affaire est Ketchup",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
+        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
+        "match_status": "public_place_name_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=46.812439%2C-71.230514"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.594783,
+          45.523362
+        ]
+      },
+      "properties": {
+        "id": "S01-040",
+        "season": 1,
+        "name": "Wilensky's Light Lunch Inc",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
+        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
+        "match_status": "public_place_name_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=45.523362%2C-73.594783"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.0528,
+          45.572234
+        ]
+      },
+      "properties": {
+        "id": "S01-041",
+        "season": 1,
+        "name": "Cabane à Sucre Au Pied De Cochon",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
+        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
+        "match_status": "public_place_name_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=45.572234%2C-74.0528"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.575425,
+          45.482999
+        ]
+      },
+      "properties": {
+        "id": "S01-042",
+        "season": 1,
+        "name": "Liverpool House",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
+        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
+        "match_status": "public_place_name_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=45.482999%2C-73.575425"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.569404,
+          45.496156
+        ]
+      },
+      "properties": {
+        "id": "S01-043",
+        "season": 1,
+        "name": "Canadiens de Montréal",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
+        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
+        "match_status": "public_place_name_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=45.496156%2C-73.569404"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.810855,
+          35.785556
+        ]
+      },
+      "properties": {
+        "id": "S01-044",
+        "season": 1,
+        "name": "Café Tinjis",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
+        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
+        "match_status": "public_place_name_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=35.785556%2C-5.810855"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.812453,
+          35.782551
+        ]
+      },
+      "properties": {
+        "id": "S01-045",
+        "season": 1,
+        "name": "Saveur de Poisson",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
+        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
+        "match_status": "public_place_name_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=35.782551%2C-5.812453"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.811535,
+          35.787991
+        ]
+      },
+      "properties": {
+        "id": "S01-046",
+        "season": 1,
+        "name": "Café Baba",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
+        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
+        "match_status": "public_place_name_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=35.787991%2C-5.811535"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.813135,
+          35.784332
+        ]
+      },
+      "properties": {
+        "id": "S01-047",
+        "season": 1,
+        "name": "Grand Socco",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
+        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
+        "match_status": "public_place_name_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=35.784332%2C-5.813135"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.810791,
+          35.786707
+        ]
+      },
+      "properties": {
+        "id": "S01-048",
+        "season": 1,
+        "name": "Boutique Majid",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
+        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
+        "match_status": "public_place_name_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=35.786707%2C-5.810791"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.833954,
+          35.759465
+        ]
+      },
+      "properties": {
+        "id": "S01-050",
+        "season": 1,
+        "name": "Tangier",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
+        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
+        "match_status": "public_place_name_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=35.759465%2C-5.833954"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.191338,
+          32.887209
+        ]
+      },
+      "properties": {
+        "id": "S01-054",
+        "season": 1,
+        "name": "Tripoli",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
+        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
+        "match_status": "public_place_name_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=32.887209%2C13.191338"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.172593,
+          32.871212
+        ]
+      },
+      "properties": {
+        "id": "S01-056",
+        "season": 1,
+        "name": "Bab al-Azizia",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
+        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
+        "match_status": "public_place_name_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=32.871212%2C13.172593"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.204318,
+          32.887206
+        ]
+      },
+      "properties": {
+        "id": "S01-057",
+        "season": 1,
+        "name": "Fashloum",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
+        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
+        "match_status": "public_place_name_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=32.887206%2C13.204318"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.199821,
+          32.895943
+        ]
+      },
+      "properties": {
+        "id": "S01-058",
+        "season": 1,
+        "name": "Radisson Blu Al Mahary Hotel",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
+        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
+        "match_status": "public_place_name_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=32.895943%2C13.199821"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.099256,
+          32.325588
+        ]
+      },
+      "properties": {
+        "id": "S01-059",
+        "season": 1,
+        "name": "Misrata",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
+        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
+        "match_status": "public_place_name_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=32.325588%2C15.099256"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.294835,
+          32.634302
+        ]
+      },
+      "properties": {
+        "id": "S01-060",
+        "season": 1,
+        "name": "Leptis Magna",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
+        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
+        "match_status": "public_place_name_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=32.634302%2C14.294835"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.773382,
+          -12.482609
+        ]
+      },
+      "properties": {
+        "id": "S01-061",
+        "season": 1,
+        "name": "Pucusana",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
+        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
+        "match_status": "public_place_name_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=-12.482609%2C-76.773382"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.070841,
+          -12.072503
+        ]
+      },
+      "properties": {
+        "id": "S01-064",
+        "season": 1,
+        "name": "Larco Museum",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
+        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
+        "match_status": "public_place_name_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=-12.072503%2C-77.070841"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.032206,
+          -12.086993
+        ]
+      },
+      "properties": {
+        "id": "S01-065",
+        "season": 1,
+        "name": "Anticuchos Doña Pochita",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
+        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
+        "match_status": "public_place_name_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=-12.086993%2C-77.032206"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.854991,
+          -6.77008
+        ]
+      },
+      "properties": {
+        "id": "S01-066",
+        "season": 1,
+        "name": "Chiclayo",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
+        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
+        "match_status": "public_place_name_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=-6.77008%2C-79.854991"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.838947,
+          -6.766302
+        ]
+      },
+      "properties": {
+        "id": "S01-067",
+        "season": 1,
+        "name": "Mercado Modelo De Chiclayo",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
+        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
+        "match_status": "public_place_name_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=-6.766302%2C-79.838947"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.039379,
+          -8.677185
+        ]
+      },
+      "properties": {
+        "id": "S01-068",
+        "season": 1,
+        "name": "Marañón Province",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
+        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
+        "match_status": "public_place_name_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=-8.677185%2C-77.039379"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.148669,
+          -8.60565
+        ]
+      },
+      "properties": {
+        "id": "S01-069",
+        "season": 1,
+        "name": "Mercado Municipal Huacrachuco",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
+        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
+        "match_status": "public_place_name_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=-8.60565%2C-77.148669"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.200773,
+          0.51853
+        ]
+      },
+      "properties": {
+        "id": "S01-072",
+        "season": 1,
+        "name": "Kisangani",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
+        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
+        "match_status": "public_place_name_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=0.51853%2C25.200773"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.765122,
+          -0.602837
+        ]
+      },
+      "properties": {
+        "id": "S01-075",
+        "season": 1,
+        "name": "Congo River",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
+        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
+        "match_status": "public_place_name_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=-0.602837%2C17.765122"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.452979,
+          0.807069
+        ]
+      },
+      "properties": {
+        "id": "S01-076",
+        "season": 1,
+        "name": "Yangambi",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
+        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
+        "match_status": "public_place_name_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=0.807069%2C24.452979"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.21371,
+          31.768319
+        ]
+      },
+      "properties": {
+        "id": "S02-000",
+        "season": 2,
+        "name": "Western Wall",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
+        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
+        "match_status": "public_place_name_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=31.768319%2C35.21371"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.230408,
+          31.781626
+        ]
+      },
+      "properties": {
+        "id": "S02-001",
+        "season": 2,
+        "name": "Damascus Gate",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
+        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
+        "match_status": "public_place_name_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=31.781626%2C35.230408"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.302723,
+          31.94657
+        ]
+      },
+      "properties": {
+        "id": "S02-002",
+        "season": 2,
+        "name": "West Bank",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
+        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
+        "match_status": "public_place_name_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=31.94657%2C35.302723"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.203418,
+          31.903764
+        ]
+      },
+      "properties": {
+        "id": "S02-005",
+        "season": 2,
+        "name": "Ramallah",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
+        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
+        "match_status": "public_place_name_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=31.903764%2C35.203418"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.197358,
+          31.71962
+        ]
+      },
+      "properties": {
+        "id": "S02-006",
+        "season": 2,
+        "name": "Alrowwad Cultural and Arts Societyجمعية الرواد للثقافة والفنون‎",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
+        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
+        "match_status": "public_place_name_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=31.71962%2C35.197358"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.202442,
+          31.705382
+        ]
+      },
+      "properties": {
+        "id": "S02-007",
+        "season": 2,
+        "name": "Bethlehem",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
+        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
+        "match_status": "public_place_name_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=31.705382%2C35.202442"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.466845,
+          31.501695
+        ]
+      },
+      "properties": {
+        "id": "S02-009",
+        "season": 2,
+        "name": "Gaza",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
+        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
+        "match_status": "public_place_name_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=31.501695%2C34.466845"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.591332,
+          37.182627
+        ]
+      },
+      "properties": {
+        "id": "S02-011",
+        "season": 2,
+        "name": "Bar Aliatar Los Caracoles",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
+        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
+        "match_status": "public_place_name_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=37.182627%2C-3.591332"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.548005,
+          38.151461
+        ]
+      },
+      "properties": {
+        "id": "S02-012",
+        "season": 2,
+        "name": "Hacienda La Marquesa",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
+        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
+        "match_status": "public_place_name_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=38.151461%2C-3.548005"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.584185,
+          37.18184
+        ]
+      },
+      "properties": {
+        "id": "S02-014",
+        "season": 2,
+        "name": "Museo de La Zambra - Cueva de Curro",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
+        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
+        "match_status": "public_place_name_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=37.18184%2C-3.584185"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.596117,
+          37.172735
+        ]
+      },
+      "properties": {
+        "id": "S02-015",
+        "season": 2,
+        "name": "Taberna La Tana",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
+        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
+        "match_status": "public_place_name_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=37.172735%2C-3.596117"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.60048,
+          37.175958
+        ]
+      },
+      "properties": {
+        "id": "S02-016",
+        "season": 2,
+        "name": "Restaurante Oliver",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
+        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
+        "match_status": "public_place_name_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=37.175958%2C-3.60048"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.608444,
+          37.177861
+        ]
+      },
+      "properties": {
+        "id": "S02-017",
+        "season": 2,
+        "name": "Bar Gallardo",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
+        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
+        "match_status": "public_place_name_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=37.177861%2C-3.608444"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.593515,
+          37.182687
+        ]
+      },
+      "properties": {
+        "id": "S02-019",
+        "season": 2,
+        "name": "Casa Pasteles Albayzin",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
+        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
+        "match_status": "public_place_name_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=37.182687%2C-3.593515"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -106.481966,
+          36.313713
+        ]
+      },
+      "properties": {
+        "id": "S02-022",
+        "season": 2,
+        "name": "Ghost Ranch",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
+        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
+        "match_status": "public_place_name_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=36.313713%2C-106.481966"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -105.938512,
+          35.687428
+        ]
+      },
+      "properties": {
+        "id": "S02-023",
+        "season": 2,
+        "name": "Santa Fe Plaza",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
+        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
+        "match_status": "public_place_name_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=35.687428%2C-105.938512"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -105.939154,
+          35.687156
+        ]
+      },
+      "properties": {
+        "id": "S02-024",
+        "season": 2,
+        "name": "Five & Dime General Store",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
+        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
+        "match_status": "public_place_name_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=35.687156%2C-105.939154"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -106.020068,
+          35.632864
+        ]
+      },
+      "properties": {
+        "id": "S02-025",
+        "season": 2,
+        "name": "Horseman's Haven Cafe",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
+        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
+        "match_status": "public_place_name_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=35.632864%2C-106.020068"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -106.511271,
+          35.01284
+        ]
+      },
+      "properties": {
+        "id": "S02-026",
+        "season": 2,
+        "name": "Kirtland Air Force Base",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
+        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
+        "match_status": "public_place_name_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=35.01284%2C-106.511271"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.610481,
+          55.682827
+        ]
+      },
+      "properties": {
+        "id": "S02-028",
+        "season": 2,
+        "name": "Noma",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
+        "coordinate_status": "historical_or_relocated_check",
+        "match_status": "public_place_name_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=55.682827%2C12.610481"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.568147,
+          55.673684
+        ]
+      },
+      "properties": {
+        "id": "S02-029",
+        "season": 2,
+        "name": "Tivoli Gardens",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
+        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
+        "match_status": "public_place_name_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=55.673684%2C12.568147"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.56742,
+          55.684482
+        ]
+      },
+      "properties": {
+        "id": "S02-030",
+        "season": 2,
+        "name": "Funchs Vinstue",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
+        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
+        "match_status": "public_place_name_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=55.684482%2C12.56742"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.565799,
+          55.673062
+        ]
+      },
+      "properties": {
+        "id": "S02-031",
+        "season": 2,
+        "name": "John's Hotdog Deli",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
+        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
+        "match_status": "public_place_name_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=55.673062%2C12.565799"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.107812,
+          37.672775
+        ]
+      },
+      "properties": {
+        "id": "S02-032",
+        "season": 2,
+        "name": "Monaci delle Terre Nere",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
+        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
+        "match_status": "public_place_name_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=37.672775%2C15.107812"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.300413,
+          37.852872
+        ]
+      },
+      "properties": {
+        "id": "S02-033",
+        "season": 2,
+        "name": "Spiaggia libera di Isola Bella",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
+        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
+        "match_status": "public_place_name_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=37.852872%2C15.300413"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.358481,
+          38.127476
+        ]
+      },
+      "properties": {
+        "id": "S02-035",
+        "season": 2,
+        "name": "Trattoria Piccolo Napoli",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
+        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
+        "match_status": "public_place_name_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=38.127476%2C13.358481"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.079614,
+          37.507572
+        ]
+      },
+      "properties": {
+        "id": "S02-036",
+        "season": 2,
+        "name": "D'Antone",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
+        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
+        "match_status": "public_place_name_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=37.507572%2C15.079614"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.706183,
+          37.932864
+        ]
+      },
+      "properties": {
+        "id": "S02-037",
+        "season": 2,
+        "name": "Parco dei Nebrodi",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
+        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
+        "match_status": "public_place_name_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=37.932864%2C14.706183"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.088531,
+          37.509263
+        ]
+      },
+      "properties": {
+        "id": "S02-038",
+        "season": 2,
+        "name": "Catania Market",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
+        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
+        "match_status": "public_place_name_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=37.509263%2C15.088531"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.854032,
+          -26.248538
+        ]
+      },
+      "properties": {
+        "id": "S02-040",
+        "season": 2,
+        "name": "Soweto",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
+        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
+        "match_status": "public_place_name_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=-26.248538%2C27.854032"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.06764,
+          -26.18147
+        ]
+      },
+      "properties": {
+        "id": "S02-041",
+        "season": 2,
+        "name": "The Yeoville Dinner Club",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
+        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
+        "match_status": "public_place_name_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=-26.18147%2C28.06764"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.049622,
+          -26.193635
+        ]
+      },
+      "properties": {
+        "id": "S02-042",
+        "season": 2,
+        "name": "Hillbrow",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
+        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
+        "match_status": "public_place_name_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=-26.193635%2C28.049622"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.049352,
+          -26.190721
+        ]
+      },
+      "properties": {
+        "id": "S02-043",
+        "season": 2,
+        "name": "Sympathy's Restaurant",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
+        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
+        "match_status": "public_place_name_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=-26.190721%2C28.049352"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.229271,
+          -25.747868
+        ]
+      },
+      "properties": {
+        "id": "S02-044",
+        "season": 2,
+        "name": "Pretoria",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
+        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
+        "match_status": "public_place_name_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=-25.747868%2C28.229271"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.185965,
+          -25.704907
+        ]
+      },
+      "properties": {
+        "id": "S02-045",
+        "season": 2,
+        "name": "Maders Slaghuis",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
+        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
+        "match_status": "public_place_name_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=-25.704907%2C28.185965"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.699521,
+          35.693121
+        ]
+      },
+      "properties": {
+        "id": "S02-049",
+        "season": 2,
+        "name": "Bar Albatros",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
+        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
+        "match_status": "public_place_name_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=35.693121%2C139.699521"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.716821,
+          35.726266
+        ]
+      },
+      "properties": {
+        "id": "S02-050",
+        "season": 2,
+        "name": "Toshima City",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
+        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
+        "match_status": "public_place_name_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=35.726266%2C139.716821"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.774869,
+          35.710364
+        ]
+      },
+      "properties": {
+        "id": "S02-052",
+        "season": 2,
+        "name": "Daitoryo",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
+        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
+        "match_status": "public_place_name_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=35.710364%2C139.774869"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.697236,
+          35.646906
+        ]
+      },
+      "properties": {
+        "id": "S02-054",
+        "season": 2,
+        "name": "Mahakala",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
+        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
+        "match_status": "public_place_name_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=35.646906%2C139.697236"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.028669,
+          42.379401
+        ]
+      },
+      "properties": {
+        "id": "S02-055",
+        "season": 2,
+        "name": "Packard Automotive Plant",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
+        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
+        "match_status": "public_place_name_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=42.379401%2C-83.028669"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.101735,
+          42.317968
+        ]
+      },
+      "properties": {
+        "id": "S02-056",
+        "season": 2,
+        "name": "Duly's Place Coney Island",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
+        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
+        "match_status": "public_place_name_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=42.317968%2C-83.101735"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.03769,
+          42.348386
+        ]
+      },
+      "properties": {
+        "id": "S02-057",
+        "season": 2,
+        "name": "Cutters Bar & Grill",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
+        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
+        "match_status": "public_place_name_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=42.348386%2C-83.03769"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.020843,
+          42.358668
+        ]
+      },
+      "properties": {
+        "id": "S02-058",
+        "season": 2,
+        "name": "The Heidelberg Project",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
+        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
+        "match_status": "public_place_name_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=42.358668%2C-83.020843"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.036307,
+          42.375526
+        ]
+      },
+      "properties": {
+        "id": "S02-061",
+        "season": 2,
+        "name": "Engine 23 Squad 3",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
+        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
+        "match_status": "public_place_name_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=42.375526%2C-83.036307"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.116526,
+          42.32478
+        ]
+      },
+      "properties": {
+        "id": "S02-063",
+        "season": 2,
+        "name": "Pupuseria Y Restaurante Salvadoreno",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
+        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
+        "match_status": "public_place_name_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=42.32478%2C-83.116526"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.867982,
+          31.634631
+        ]
+      },
+      "properties": {
+        "id": "S03-000",
+        "season": 3,
+        "name": "Pritam Dhaba",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
+        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
+        "match_status": "public_place_name_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=31.634631%2C74.867982"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.876474,
+          31.619962
+        ]
+      },
+      "properties": {
+        "id": "S03-001",
+        "season": 3,
+        "name": "Golden Temple",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
+        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
+        "match_status": "public_place_name_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=31.619962%2C74.876474"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.869506,
+          31.649675
+        ]
+      },
+      "properties": {
+        "id": "S03-002",
+        "season": 3,
+        "name": "All India Famous Amritsari Kulcha",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
+        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
+        "match_status": "public_place_name_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=31.649675%2C74.869506"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.884223,
+          31.642487
+        ]
+      },
+      "properties": {
+        "id": "S03-003",
+        "season": 3,
+        "name": "Beera Chicken House",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
+        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
+        "match_status": "public_place_name_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=31.642487%2C74.884223"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.173403,
+          31.104814
+        ]
+      },
+      "properties": {
+        "id": "S03-005",
+        "season": 3,
+        "name": "Shimla",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
+        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
+        "match_status": "public_place_name_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=31.104814%2C77.173403"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.178964,
+          31.108946
+        ]
+      },
+      "properties": {
+        "id": "S03-006",
+        "season": 3,
+        "name": "Chapslee",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
+        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
+        "match_status": "public_place_name_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=31.108946%2C77.178964"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -115.171664,
+          36.049265
+        ]
+      },
+      "properties": {
+        "id": "S03-007",
+        "season": 3,
+        "name": "Bootlegger Italian Bistro",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
+        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
+        "match_status": "public_place_name_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=36.049265%2C-115.171664"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -115.209819,
+          36.127039
+        ]
+      },
+      "properties": {
+        "id": "S03-008",
+        "season": 3,
+        "name": "Raku",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
+        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
+        "match_status": "public_place_name_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=36.127039%2C-115.209819"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -115.174224,
+          36.109451
+        ]
+      },
+      "properties": {
+        "id": "S03-009",
+        "season": 3,
+        "name": "Marquee Nightclub & Dayclub",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
+        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
+        "match_status": "public_place_name_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=36.109451%2C-115.174224"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -115.146565,
+          36.171779
+        ]
+      },
+      "properties": {
+        "id": "S03-010",
+        "season": 3,
+        "name": "Oscar's Steakhouse",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
+        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
+        "match_status": "public_place_name_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=36.171779%2C-115.146565"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -115.143203,
+          36.143604
+        ]
+      },
+      "properties": {
+        "id": "S03-012",
+        "season": 3,
+        "name": "Lotus of Siam",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
+        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
+        "match_status": "public_place_name_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=36.143604%2C-115.143203"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -115.175391,
+          36.109946
+        ]
+      },
+      "properties": {
+        "id": "S03-013",
+        "season": 3,
+        "name": "é by José Andrés",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
+        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
+        "match_status": "public_place_name_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=36.109946%2C-115.175391"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -115.137866,
+          36.158234
+        ]
+      },
+      "properties": {
+        "id": "S03-014",
+        "season": 3,
+        "name": "Huntridge Tavern",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
+        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
+        "match_status": "public_place_name_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=36.158234%2C-115.137866"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          4.834278,
+          45.75947
+        ]
+      },
+      "properties": {
+        "id": "S03-015",
+        "season": 3,
+        "name": "Reynon",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
+        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
+        "match_status": "public_place_name_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=45.75947%2C4.834278"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.010241,
+          45.644571
+        ]
+      },
+      "properties": {
+        "id": "S03-017",
+        "season": 3,
+        "name": "Saint-Pierre-de-Chandieu",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
+        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
+        "match_status": "public_place_name_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=45.644571%2C5.010241"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          4.825842,
+          45.754044
+        ]
+      },
+      "properties": {
+        "id": "S03-018",
+        "season": 3,
+        "name": "Café Comptoir Abel",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
+        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
+        "match_status": "public_place_name_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=45.754044%2C4.825842"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          4.837644,
+          45.763943
+        ]
+      },
+      "properties": {
+        "id": "S03-019",
+        "season": 3,
+        "name": "Bouchon Comptoir Brunet",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
+        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
+        "match_status": "public_place_name_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=45.763943%2C4.837644"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          4.847408,
+          45.815668
+        ]
+      },
+      "properties": {
+        "id": "S03-021",
+        "season": 3,
+        "name": "Paul Bocuse Restaurant",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
+        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
+        "match_status": "public_place_name_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=45.815668%2C4.847408"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.260105,
+          19.394962
+        ]
+      },
+      "properties": {
+        "id": "S03-022",
+        "season": 3,
+        "name": "Escuela de Box Rudy Perez",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
+        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
+        "match_status": "public_place_name_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=19.394962%2C-99.260105"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.127977,
+          19.446507
+        ]
+      },
+      "properties": {
+        "id": "S03-023",
+        "season": 3,
+        "name": "MIGAS La Guera",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
+        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
+        "match_status": "public_place_name_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=19.446507%2C-99.127977"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.15803,
+          19.418842
+        ]
+      },
+      "properties": {
+        "id": "S03-024",
+        "season": 3,
+        "name": "Máximo Bistrot",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
+        "coordinate_status": "historical_or_relocated_check",
+        "match_status": "public_place_name_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=19.418842%2C-99.15803"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -96.767467,
+          17.045457
+        ]
+      },
+      "properties": {
+        "id": "S03-025",
+        "season": 3,
+        "name": "Monte Albán",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
+        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
+        "match_status": "public_place_name_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=17.045457%2C-96.767467"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -96.733467,
+          17.058105
+        ]
+      },
+      "properties": {
+        "id": "S03-026",
+        "season": 3,
+        "name": "Central de Abastos Oaxaca",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
+        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
+        "match_status": "public_place_name_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=17.058105%2C-96.733467"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -96.521176,
+          17.029123
+        ]
+      },
+      "properties": {
+        "id": "S03-027",
+        "season": 3,
+        "name": "Restaurante Tlamanalli",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
+        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
+        "match_status": "public_place_name_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=17.029123%2C-96.521176"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -96.725747,
+          17.066547
+        ]
+      },
+      "properties": {
+        "id": "S03-028",
+        "season": 3,
+        "name": "Espacio Zapata",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
+        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
+        "match_status": "public_place_name_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=17.066547%2C-96.725747"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.237429,
+          18.927058
+        ]
+      },
+      "properties": {
+        "id": "S03-029",
+        "season": 3,
+        "name": "Cantina El Danubio",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
+        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
+        "match_status": "public_place_name_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=18.927058%2C-99.237429"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.621624,
+          55.75838
+        ]
+      },
+      "properties": {
+        "id": "S03-030",
+        "season": 3,
+        "name": "Metropol Hotel",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
+        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
+        "match_status": "public_place_name_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=55.75838%2C37.621624"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.564364,
+          55.764312
+        ]
+      },
+      "properties": {
+        "id": "S03-033",
+        "season": 3,
+        "name": "16 Tonn",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
+        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
+        "match_status": "public_place_name_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=55.764312%2C37.564364"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.656759,
+          55.773603
+        ]
+      },
+      "properties": {
+        "id": "S03-034",
+        "season": 3,
+        "name": "Kazansky railway station",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
+        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
+        "match_status": "public_place_name_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=55.773603%2C37.656759"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.316667,
+          59.95
+        ]
+      },
+      "properties": {
+        "id": "S03-037",
+        "season": 3,
+        "name": "Petropavlovskaya Krepost'",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
+        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
+        "match_status": "public_place_name_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=59.95%2C30.316667"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.18868,
+          32.305111
+        ]
+      },
+      "properties": {
+        "id": "S03-038",
+        "season": 3,
+        "name": "Big Apple Inn",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
+        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
+        "match_status": "public_place_name_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=32.305111%2C-90.18868"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.575758,
+          34.20117
+        ]
+      },
+      "properties": {
+        "id": "S03-040",
+        "season": 3,
+        "name": "Quapaw Canoe Company",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
+        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
+        "match_status": "public_place_name_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=34.20117%2C-90.575758"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -91.056157,
+          33.415635
+        ]
+      },
+      "properties": {
+        "id": "S03-042",
+        "season": 3,
+        "name": "Doe's Eat Place",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
+        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
+        "match_status": "public_place_name_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=33.415635%2C-91.056157"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -89.524718,
+          34.359792
+        ]
+      },
+      "properties": {
+        "id": "S03-045",
+        "season": 3,
+        "name": "Rowan Oak",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
+        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
+        "match_status": "public_place_name_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=34.359792%2C-89.524718"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -89.519351,
+          34.365803
+        ]
+      },
+      "properties": {
+        "id": "S03-046",
+        "season": 3,
+        "name": "City Grocery",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
+        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
+        "match_status": "public_place_name_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=34.365803%2C-89.519351"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.993128,
+          18.787747
+        ]
+      },
+      "properties": {
+        "id": "S03-048",
+        "season": 3,
+        "name": "Chiang Mai",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
+        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
+        "match_status": "public_place_name_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=18.787747%2C98.993128"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          99.247563,
+          18.755767
+        ]
+      },
+      "properties": {
+        "id": "S03-049",
+        "season": 3,
+        "name": "Him Tang Pig's Blood Soup",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
+        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
+        "match_status": "public_place_name_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=18.755767%2C99.247563"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          99.006351,
+          18.800124
+        ]
+      },
+      "properties": {
+        "id": "S03-050",
+        "season": 3,
+        "name": "Laap Kao Cham Chaa",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
+        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
+        "match_status": "public_place_name_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=18.800124%2C99.006351"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          99.00129,
+          18.782025
+        ]
+      },
+      "properties": {
+        "id": "S03-054",
+        "season": 3,
+        "name": "Chiang Mai Cabaret Show",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
+        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
+        "match_status": "public_place_name_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=18.782025%2C99.00129"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          99.005491,
+          18.801466
+        ]
+      },
+      "properties": {
+        "id": "S03-056",
+        "season": 3,
+        "name": "Khao Soi Lam Duan",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
+        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
+        "match_status": "public_place_name_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=18.801466%2C99.005491"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          99.041088,
+          18.830424
+        ]
+      },
+      "properties": {
+        "id": "S03-057",
+        "season": 3,
+        "name": "Pa Daeng Jin Tup",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
+        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
+        "match_status": "public_place_name_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=18.830424%2C99.041088"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -38.499647,
+          -12.969446
+        ]
+      },
+      "properties": {
+        "id": "S03-061",
+        "season": 3,
+        "name": "Mercado da Sete Portas",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
+        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
+        "match_status": "public_place_name_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=-12.969446%2C-38.499647"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -38.491816,
+          -13.011333
+        ]
+      },
+      "properties": {
+        "id": "S03-062",
+        "season": 3,
+        "name": "Acarajé da Dinha",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
+        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
+        "match_status": "public_place_name_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=-13.011333%2C-38.491816"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -38.492498,
+          -13.011605
+        ]
+      },
+      "properties": {
+        "id": "S03-063",
+        "season": 3,
+        "name": "Praia do Rio Vermelho",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
+        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
+        "match_status": "public_place_name_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=-13.011605%2C-38.492498"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.436555,
+          31.221062
+        ]
+      },
+      "properties": {
+        "id": "S04-000",
+        "season": 4,
+        "name": "Fuchun Xiaolong",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
+        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
+        "match_status": "public_place_name_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=31.221062%2C121.436555"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.460069,
+          31.221715
+        ]
+      },
+      "properties": {
+        "id": "S04-001",
+        "season": 4,
+        "name": "Chun Restaurant",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
+        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
+        "match_status": "public_place_name_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=31.221715%2C121.460069"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.489972,
+          31.24039
+        ]
+      },
+      "properties": {
+        "id": "S04-002",
+        "season": 4,
+        "name": "The House of Roosevelt",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
+        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
+        "match_status": "public_place_name_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=31.24039%2C121.489972"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.46014,
+          31.221214
+        ]
+      },
+      "properties": {
+        "id": "S04-004",
+        "season": 4,
+        "name": "Di Shui Dong",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
+        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
+        "match_status": "public_place_name_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=31.221214%2C121.46014"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.473584,
+          31.218305
+        ]
+      },
+      "properties": {
+        "id": "S04-005",
+        "season": 4,
+        "name": "Constellation Bar",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
+        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
+        "match_status": "public_place_name_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=31.218305%2C121.473584"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.863074,
+          40.883539
+        ]
+      },
+      "properties": {
+        "id": "S04-006",
+        "season": 4,
+        "name": "Moodies Records",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
+        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
+        "match_status": "public_place_name_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=40.883539%2C-73.863074"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.898458,
+          40.861532
+        ]
+      },
+      "properties": {
+        "id": "S04-007",
+        "season": 4,
+        "name": "188 Bakery Cuchifritos",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
+        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
+        "match_status": "public_place_name_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=40.861532%2C-73.898458"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.82071,
+          40.84933
+        ]
+      },
+      "properties": {
+        "id": "S04-008",
+        "season": 4,
+        "name": "Pelham Bay Park",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
+        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
+        "match_status": "public_place_name_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=40.84933%2C-73.82071"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.843068,
+          40.879621
+        ]
+      },
+      "properties": {
+        "id": "S04-009",
+        "season": 4,
+        "name": "Sundial Herbal Product",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
+        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
+        "match_status": "public_place_name_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=40.879621%2C-73.843068"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.856258,
+          40.894861
+        ]
+      },
+      "properties": {
+        "id": "S04-010",
+        "season": 4,
+        "name": "Barry's restaurant",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
+        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
+        "match_status": "public_place_name_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=40.894861%2C-73.856258"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.790913,
+          40.8542
+        ]
+      },
+      "properties": {
+        "id": "S04-012",
+        "season": 4,
+        "name": "Sea Shore Restaurant",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
+        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
+        "match_status": "public_place_name_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=40.8542%2C-73.790913"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.909635,
+          40.885467
+        ]
+      },
+      "properties": {
+        "id": "S04-013",
+        "season": 4,
+        "name": "Liebman’s Deli",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
+        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
+        "match_status": "public_place_name_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=40.885467%2C-73.909635"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.925999,
+          40.81366
+        ]
+      },
+      "properties": {
+        "id": "S04-015",
+        "season": 4,
+        "name": "Bronx Academy of Letters",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
+        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
+        "match_status": "public_place_name_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=40.81366%2C-73.925999"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -57.634918,
+          -25.282017
+        ]
+      },
+      "properties": {
+        "id": "S04-016",
+        "season": 4,
+        "name": "Lido Bar",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
+        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
+        "match_status": "public_place_name_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=-25.282017%2C-57.634918"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -57.61901,
+          -25.300919
+        ]
+      },
+      "properties": {
+        "id": "S04-017",
+        "season": 4,
+        "name": "Mercado Cuatro",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
+        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
+        "match_status": "public_place_name_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=-25.300919%2C-57.61901"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -57.818323,
+          -20.939102
+        ]
+      },
+      "properties": {
+        "id": "S04-018",
+        "season": 4,
+        "name": "Paraguay River",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
+        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
+        "match_status": "public_place_name_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=-20.939102%2C-57.818323"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          107.588518,
+          16.472564
+        ]
+      },
+      "properties": {
+        "id": "S04-020",
+        "season": 4,
+        "name": "Dong Ba Market",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
+        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
+        "match_status": "public_place_name_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=16.472564%2C107.588518"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          107.623218,
+          16.493693
+        ]
+      },
+      "properties": {
+        "id": "S04-021",
+        "season": 4,
+        "name": "Nhà hàng Duyên Anh",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
+        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
+        "match_status": "public_place_name_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=16.493693%2C107.623218"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          107.559677,
+          16.460823
+        ]
+      },
+      "properties": {
+        "id": "S04-023",
+        "season": 4,
+        "name": "Quán bánh O Lé",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
+        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
+        "match_status": "public_place_name_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=16.460823%2C107.559677"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.189817,
+          -6.163206
+        ]
+      },
+      "properties": {
+        "id": "S04-024",
+        "season": 4,
+        "name": "Jaw's Corner",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
+        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
+        "match_status": "public_place_name_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=-6.163206%2C39.189817"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.545223,
+          -6.315592
+        ]
+      },
+      "properties": {
+        "id": "S04-025",
+        "season": 4,
+        "name": "Jambiani",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
+        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
+        "match_status": "public_place_name_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=-6.315592%2C39.545223"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.526155,
+          -6.435086
+        ]
+      },
+      "properties": {
+        "id": "S04-026",
+        "season": 4,
+        "name": "Forodhani Gardens",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
+        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
+        "match_status": "public_place_name_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=-6.435086%2C39.526155"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.192073,
+          -6.162222
+        ]
+      },
+      "properties": {
+        "id": "S04-027",
+        "season": 4,
+        "name": "Stone Town",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
+        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
+        "match_status": "public_place_name_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=-6.162222%2C39.192073"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          36.682993,
+          -3.386925
+        ]
+      },
+      "properties": {
+        "id": "S04-028",
+        "season": 4,
+        "name": "Arusha",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
+        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
+        "match_status": "public_place_name_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=-3.386925%2C36.682993"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.58767,
+          -3.161752
+        ]
+      },
+      "properties": {
+        "id": "S04-029",
+        "season": 4,
+        "name": "Ngorongoro Crater",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
+        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
+        "match_status": "public_place_name_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=-3.161752%2C35.58767"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.499125,
+          -3.23991
+        ]
+      },
+      "properties": {
+        "id": "S04-030",
+        "season": 4,
+        "name": "andBeyond Ngorongoro Crater Lodge",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
+        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
+        "match_status": "public_place_name_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=-3.23991%2C35.499125"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.538423,
+          -3.192754
+        ]
+      },
+      "properties": {
+        "id": "S04-031",
+        "season": 4,
+        "name": "Lake Magadi",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
+        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
+        "match_status": "public_place_name_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=-3.192754%2C35.538423"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.404215,
+          35.723621
+        ]
+      },
+      "properties": {
+        "id": "S04-033",
+        "season": 4,
+        "name": "(Tabbakhi Neshat) طباخی نشاط‎‎",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
+        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
+        "match_status": "public_place_name_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=35.723621%2C51.404215"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.394381,
+          35.756512
+        ]
+      },
+      "properties": {
+        "id": "S04-034",
+        "season": 4,
+        "name": "DiziBar Persian Cuisine",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
+        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
+        "match_status": "public_place_name_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=35.756512%2C51.394381"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.388974,
+          35.689197
+        ]
+      },
+      "properties": {
+        "id": "S04-035",
+        "season": 4,
+        "name": "Tehran",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
+        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
+        "match_status": "public_place_name_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=35.689197%2C51.388974"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.657691,
+          32.636342
+        ]
+      },
+      "properties": {
+        "id": "S04-036",
+        "season": 4,
+        "name": "Bethlehem Church",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
+        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
+        "match_status": "public_place_name_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=32.636342%2C51.657691"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.683715,
+          32.667732
+        ]
+      },
+      "properties": {
+        "id": "S04-037",
+        "season": 4,
+        "name": "Haaj Mahmoud Shefa'at Beryani",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
+        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
+        "match_status": "public_place_name_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=32.667732%2C51.683715"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.677506,
+          32.654554
+        ]
+      },
+      "properties": {
+        "id": "S04-038",
+        "season": 4,
+        "name": "Abbasi Great Mosque",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
+        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
+        "match_status": "public_place_name_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=32.654554%2C51.677506"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.375321,
+          35.744842
+        ]
+      },
+      "properties": {
+        "id": "S04-040",
+        "season": 4,
+        "name": "Milad Tower",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
+        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
+        "match_status": "public_place_name_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=35.744842%2C51.375321"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -70.189364,
+          42.048693
+        ]
+      },
+      "properties": {
+        "id": "S04-041",
+        "season": 4,
+        "name": "Spiritus Pizza",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
+        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
+        "match_status": "public_place_name_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=42.048693%2C-70.189364"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -70.185352,
+          42.052002
+        ]
+      },
+      "properties": {
+        "id": "S04-042",
+        "season": 4,
+        "name": "The Lobster Pot",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
+        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
+        "match_status": "public_place_name_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=42.052002%2C-70.185352"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -70.18879,
+          42.050057
+        ]
+      },
+      "properties": {
+        "id": "S04-043",
+        "season": 4,
+        "name": "A-House",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
+        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
+        "match_status": "public_place_name_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=42.050057%2C-70.18879"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -70.183932,
+          42.050859
+        ]
+      },
+      "properties": {
+        "id": "S04-044",
+        "season": 4,
+        "name": "MacMillan Pier",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
+        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
+        "match_status": "public_place_name_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=42.050859%2C-70.183932"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -70.185288,
+          42.052071
+        ]
+      },
+      "properties": {
+        "id": "S04-045",
+        "season": 4,
+        "name": "Old Colony Tap",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
+        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
+        "match_status": "public_place_name_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=42.052071%2C-70.185288"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -72.59941,
+          42.587915
+        ]
+      },
+      "properties": {
+        "id": "S04-046",
+        "season": 4,
+        "name": "Greenfield",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
+        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
+        "match_status": "public_place_name_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=42.587915%2C-72.59941"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -72.738863,
+          42.603496
+        ]
+      },
+      "properties": {
+        "id": "S04-047",
+        "season": 4,
+        "name": "Shelburne Falls Bowling Alley",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
+        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
+        "match_status": "public_place_name_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=42.603496%2C-72.738863"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -72.555466,
+          42.609116
+        ]
+      },
+      "properties": {
+        "id": "S04-048",
+        "season": 4,
+        "name": "Shady Glen",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
+        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
+        "match_status": "public_place_name_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=42.609116%2C-72.555466"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -72.599403,
+          42.589809
+        ]
+      },
+      "properties": {
+        "id": "S04-049",
+        "season": 4,
+        "name": "Recover Project",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
+        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
+        "match_status": "public_place_name_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=42.589809%2C-72.599403"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -72.531465,
+          42.601877
+        ]
+      },
+      "properties": {
+        "id": "S04-050",
+        "season": 4,
+        "name": "Turners Falls Schuetzen Verein",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
+        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
+        "match_status": "public_place_name_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=42.601877%2C-72.531465"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.423817,
+          18.183937
+        ]
+      },
+      "properties": {
+        "id": "S04-052",
+        "season": 4,
+        "name": "Trident Hotel",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
+        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
+        "match_status": "public_place_name_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=18.183937%2C-76.423817"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.94237,
+          18.411538
+        ]
+      },
+      "properties": {
+        "id": "S04-054",
+        "season": 4,
+        "name": "GoldenEye",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
+        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
+        "match_status": "public_place_name_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=18.411538%2C-76.94237"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.950294,
+          18.401422
+        ]
+      },
+      "properties": {
+        "id": "S04-055",
+        "season": 4,
+        "name": "Chris’s Cook Shop Main Street",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
+        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
+        "match_status": "public_place_name_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=18.401422%2C-76.950294"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          126.99934,
+          37.570153
+        ]
+      },
+      "properties": {
+        "id": "S05-002",
+        "season": 5,
+        "name": "Gwangjang Market",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
+        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
+        "match_status": "public_place_name_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=37.570153%2C126.99934"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          126.951111,
+          37.541944
+        ]
+      },
+      "properties": {
+        "id": "S05-003",
+        "season": 5,
+        "name": "Jeongdaepo (Mapo)",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
+        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
+        "match_status": "public_place_name_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=37.541944%2C126.951111"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          127.114868,
+          37.492857
+        ]
+      },
+      "properties": {
+        "id": "S05-005",
+        "season": 5,
+        "name": "Garak Market",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
+        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
+        "match_status": "public_place_name_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=37.492857%2C127.114868"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.131467,
+          25.785292
+        ]
+      },
+      "properties": {
+        "id": "S05-007",
+        "season": 5,
+        "name": "Mac's Club Deuce",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
+        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
+        "match_status": "public_place_name_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=25.785292%2C-80.131467"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.224659,
+          25.830082
+        ]
+      },
+      "properties": {
+        "id": "S05-010",
+        "season": 5,
+        "name": "MLK(My Little Kitchen) Restaurant",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
+        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
+        "match_status": "public_place_name_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=25.830082%2C-80.224659"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.192421,
+          25.847761
+        ]
+      },
+      "properties": {
+        "id": "S05-011",
+        "season": 5,
+        "name": "B & M Market",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
+        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
+        "match_status": "public_place_name_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=25.847761%2C-80.192421"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.370215,
+          25.826597
+        ]
+      },
+      "properties": {
+        "id": "S05-012",
+        "season": 5,
+        "name": "Pepito's Plaza",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
+        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
+        "match_status": "public_place_name_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=25.826597%2C-80.370215"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.21028,
+          25.780475
+        ]
+      },
+      "properties": {
+        "id": "S05-013",
+        "season": 5,
+        "name": "Miami River",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
+        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
+        "match_status": "public_place_name_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=25.780475%2C-80.21028"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.283931,
+          55.865258
+        ]
+      },
+      "properties": {
+        "id": "S05-015",
+        "season": 5,
+        "name": "Mother India Restaurant",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
+        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
+        "match_status": "public_place_name_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=55.865258%2C-4.283931"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.584442,
+          56.562341
+        ]
+      },
+      "properties": {
+        "id": "S05-017",
+        "season": 5,
+        "name": "Tactical Edge",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
+        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
+        "match_status": "public_place_name_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=56.562341%2C-2.584442"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.297691,
+          55.872035
+        ]
+      },
+      "properties": {
+        "id": "S05-018",
+        "season": 5,
+        "name": "The University Cafe",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
+        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
+        "match_status": "public_place_name_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=55.872035%2C-4.297691"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.438059,
+          57.685319
+        ]
+      },
+      "properties": {
+        "id": "S05-019",
+        "season": 5,
+        "name": "Letterewe",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
+        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
+        "match_status": "public_place_name_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=57.685319%2C-5.438059"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.070456,
+          47.498726
+        ]
+      },
+      "properties": {
+        "id": "S05-020",
+        "season": 5,
+        "name": "New York Café",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
+        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
+        "match_status": "public_place_name_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=47.498726%2C19.070456"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.114769,
+          47.536358
+        ]
+      },
+      "properties": {
+        "id": "S05-021",
+        "season": 5,
+        "name": "Bufe Falatozo",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
+        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
+        "match_status": "public_place_name_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=47.536358%2C19.114769"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.056364,
+          47.498055
+        ]
+      },
+      "properties": {
+        "id": "S05-022",
+        "season": 5,
+        "name": "Belvárosi Disznótoros",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
+        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
+        "match_status": "public_place_name_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=47.498055%2C19.056364"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.051621,
+          47.483744
+        ]
+      },
+      "properties": {
+        "id": "S05-023",
+        "season": 5,
+        "name": "Gellért Thermal Bath",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
+        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
+        "match_status": "public_place_name_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=47.483744%2C19.051621"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.182377,
+          46.255813
+        ]
+      },
+      "properties": {
+        "id": "S05-024",
+        "season": 5,
+        "name": "Old Kőrössy Fish Restaurant",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
+        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
+        "match_status": "public_place_name_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=46.255813%2C20.182377"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.051964,
+          47.512839
+        ]
+      },
+      "properties": {
+        "id": "S05-025",
+        "season": 5,
+        "name": "Vígszínház Street",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
+        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
+        "match_status": "public_place_name_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=47.512839%2C19.051964"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          47.526909,
+          -18.907043
+        ]
+      },
+      "properties": {
+        "id": "S05-026",
+        "season": 5,
+        "name": "Muguet",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
+        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
+        "match_status": "public_place_name_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=-18.907043%2C47.526909"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          47.529889,
+          -18.90052
+        ]
+      },
+      "properties": {
+        "id": "S05-027",
+        "season": 5,
+        "name": "Look's Andravoahangy",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
+        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
+        "match_status": "public_place_name_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=-18.90052%2C47.529889"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          47.419292,
+          -21.264061
+        ]
+      },
+      "properties": {
+        "id": "S05-029",
+        "season": 5,
+        "name": "Ranomafana National Park",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
+        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
+        "match_status": "public_place_name_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=-21.264061%2C47.419292"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          47.259476,
+          -21.445981
+        ]
+      },
+      "properties": {
+        "id": "S05-030",
+        "season": 5,
+        "name": "Sahambavy train station",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
+        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
+        "match_status": "public_place_name_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=-21.445981%2C47.259476"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          48.005983,
+          -22.143229
+        ]
+      },
+      "properties": {
+        "id": "S05-031",
+        "season": 5,
+        "name": "Manakara",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
+        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
+        "match_status": "public_place_name_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=-22.143229%2C48.005983"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.974738,
+          40.841628
+        ]
+      },
+      "properties": {
+        "id": "S05-032",
+        "season": 5,
+        "name": "Hiram's",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
+        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
+        "match_status": "public_place_name_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=40.841628%2C-73.974738"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.106247,
+          39.75762
+        ]
+      },
+      "properties": {
+        "id": "S05-033",
+        "season": 5,
+        "name": "Barnegat Light",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
+        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
+        "match_status": "public_place_name_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=39.75762%2C-74.106247"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.109611,
+          39.75956
+        ]
+      },
+      "properties": {
+        "id": "S05-034",
+        "season": 5,
+        "name": "Kubel's",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
+        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
+        "match_status": "public_place_name_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=39.75956%2C-74.109611"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.453456,
+          39.35009
+        ]
+      },
+      "properties": {
+        "id": "S05-035",
+        "season": 5,
+        "name": "Knife and Fork Inn",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
+        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
+        "match_status": "public_place_name_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=39.35009%2C-74.453456"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.44101,
+          39.357143
+        ]
+      },
+      "properties": {
+        "id": "S05-036",
+        "season": 5,
+        "name": "Dock's Oyster House",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
+        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
+        "match_status": "public_place_name_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=39.357143%2C-74.44101"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.435267,
+          39.378321
+        ]
+      },
+      "properties": {
+        "id": "S05-037",
+        "season": 5,
+        "name": "Borgata",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
+        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
+        "match_status": "public_place_name_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=39.378321%2C-74.435267"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.44583,
+          39.354686
+        ]
+      },
+      "properties": {
+        "id": "S05-038",
+        "season": 5,
+        "name": "Tony's Baltimore Grill",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
+        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
+        "match_status": "public_place_name_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=39.354686%2C-74.44583"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.102331,
+          39.931528
+        ]
+      },
+      "properties": {
+        "id": "S05-040",
+        "season": 5,
+        "name": "Donkey's Place",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
+        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
+        "match_status": "public_place_name_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=39.931528%2C-75.102331"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.369996,
+          39.746831
+        ]
+      },
+      "properties": {
+        "id": "S05-041",
+        "season": 5,
+        "name": "Lucille's Country Cooking",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
+        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
+        "match_status": "public_place_name_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=39.746831%2C-74.369996"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.008942,
+          40.227444
+        ]
+      },
+      "properties": {
+        "id": "S05-042",
+        "season": 5,
+        "name": "Frank's Deli & Restaurant",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
+        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
+        "match_status": "public_place_name_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=40.227444%2C-74.008942"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.444872,
+          39.352517
+        ]
+      },
+      "properties": {
+        "id": "S05-043",
+        "season": 5,
+        "name": "James' Original Salt Water Taffy",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
+        "coordinate_status": "historical_or_relocated_check",
+        "match_status": "public_place_name_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=39.352517%2C-74.444872"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -156.849144,
+          21.054354
+        ]
+      },
+      "properties": {
+        "id": "S05-047",
+        "season": 5,
+        "name": "Keawanui Fishpond",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
+        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
+        "match_status": "public_place_name_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=21.054354%2C-156.849144"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -156.49969,
+          20.892396
+        ]
+      },
+      "properties": {
+        "id": "S05-048",
+        "season": 5,
+        "name": "Tasty Crust Restaurant",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
+        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
+        "match_status": "public_place_name_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=20.892396%2C-156.49969"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.502418,
+          33.889117
+        ]
+      },
+      "properties": {
+        "id": "S05-049",
+        "season": 5,
+        "name": "Rizk Chicken",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
+        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
+        "match_status": "public_place_name_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=33.889117%2C35.502418"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.469064,
+          33.895184
+        ]
+      },
+      "properties": {
+        "id": "S05-051",
+        "season": 5,
+        "name": "Al Rawda - Shatila - Restaurant",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
+        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
+        "match_status": "public_place_name_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=33.895184%2C35.469064"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.499038,
+          33.898952
+        ]
+      },
+      "properties": {
+        "id": "S05-053",
+        "season": 5,
+        "name": "MusicHall Starco",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
+        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
+        "match_status": "public_place_name_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=33.898952%2C35.499038"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.47377,
+          33.895653
+        ]
+      },
+      "properties": {
+        "id": "S05-054",
+        "season": 5,
+        "name": "Abou Elie Pub",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
+        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
+        "match_status": "public_place_name_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=33.895653%2C35.47377"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -82.488828,
+          23.089153
+        ]
+      },
+      "properties": {
+        "id": "S06-000",
+        "season": 6,
+        "name": "Santy Pescador",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
+        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
+        "match_status": "public_place_name_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=23.089153%2C-82.488828"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -82.409906,
+          23.127493
+        ]
+      },
+      "properties": {
+        "id": "S06-001",
+        "season": 6,
+        "name": "Fábrica de Arte Cubano",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
+        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
+        "match_status": "public_place_name_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=23.127493%2C-82.409906"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -82.403905,
+          23.123638
+        ]
+      },
+      "properties": {
+        "id": "S06-004",
+        "season": 6,
+        "name": "Cafeteria a la BBQ",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
+        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
+        "match_status": "public_place_name_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=23.123638%2C-82.403905"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.366935,
+          43.291396
+        ]
+      },
+      "properties": {
+        "id": "S06-006",
+        "season": 6,
+        "name": "Café de l'Abbaye",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
+        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
+        "match_status": "public_place_name_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=43.291396%2C5.366935"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.352121,
+          43.280086
+        ]
+      },
+      "properties": {
+        "id": "S06-007",
+        "season": 6,
+        "name": "Le Petit Nice Passedat",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
+        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
+        "match_status": "public_place_name_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=43.280086%2C5.352121"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.378599,
+          43.296317
+        ]
+      },
+      "properties": {
+        "id": "S06-008",
+        "season": 6,
+        "name": "Restaurant Fémina",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
+        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
+        "match_status": "public_place_name_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=43.296317%2C5.378599"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.397444,
+          43.298581
+        ]
+      },
+      "properties": {
+        "id": "S06-010",
+        "season": 6,
+        "name": "U Mio Paese",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
+        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
+        "match_status": "public_place_name_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=43.298581%2C5.397444"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.38541,
+          43.293708
+        ]
+      },
+      "properties": {
+        "id": "S06-011",
+        "season": 6,
+        "name": "The Champ De Mars",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
+        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
+        "match_status": "public_place_name_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=43.293708%2C5.38541"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.386808,
+          43.294071
+        ]
+      },
+      "properties": {
+        "id": "S06-012",
+        "season": 6,
+        "name": "Le Bar de la Plaine",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
+        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
+        "match_status": "public_place_name_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=43.294071%2C5.386808"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          127.825652,
+          26.435763
+        ]
+      },
+      "properties": {
+        "id": "S06-013",
+        "season": 6,
+        "name": "Ishikawa Dome",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
+        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
+        "match_status": "public_place_name_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=26.435763%2C127.825652"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          127.696487,
+          26.217334
+        ]
+      },
+      "properties": {
+        "id": "S06-014",
+        "season": 6,
+        "name": "Urizun",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
+        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
+        "match_status": "public_place_name_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=26.217334%2C127.696487"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          131.350669,
+          33.280618
+        ]
+      },
+      "properties": {
+        "id": "S06-015",
+        "season": 6,
+        "name": "Gettouan",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
+        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
+        "match_status": "public_place_name_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=33.280618%2C131.350669"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          127.688541,
+          26.216861
+        ]
+      },
+      "properties": {
+        "id": "S06-016",
+        "season": 6,
+        "name": "Makishi Market",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
+        "coordinate_status": "historical_or_relocated_check",
+        "match_status": "public_place_name_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=26.216861%2C127.688541"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.411252,
+          37.776814
+        ]
+      },
+      "properties": {
+        "id": "S06-020",
+        "season": 6,
+        "name": "Ralph Gracie Jiu Jitsu",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
+        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
+        "match_status": "public_place_name_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=37.776814%2C-122.411252"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.420965,
+          37.790971
+        ]
+      },
+      "properties": {
+        "id": "S06-021",
+        "season": 6,
+        "name": "Swan Oyster Depot",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
+        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
+        "match_status": "public_place_name_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=37.790971%2C-122.420965"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.307847,
+          37.838108
+        ]
+      },
+      "properties": {
+        "id": "S06-022",
+        "season": 6,
+        "name": "Trader Vic's Emeryville",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
+        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
+        "match_status": "public_place_name_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=37.838108%2C-122.307847"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.438254,
+          37.776201
+        ]
+      },
+      "properties": {
+        "id": "S06-023",
+        "season": 6,
+        "name": "4505 Burgers & BBQ",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
+        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
+        "match_status": "public_place_name_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=37.776201%2C-122.438254"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -121.89373,
+          37.349781
+        ]
+      },
+      "properties": {
+        "id": "S06-026",
+        "season": 6,
+        "name": "Minato Japanese Restaurant",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
+        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
+        "match_status": "public_place_name_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=37.349781%2C-121.89373"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.403411,
+          37.798052
+        ]
+      },
+      "properties": {
+        "id": "S06-027",
+        "season": 6,
+        "name": "COI",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
+        "coordinate_status": "historical_or_relocated_check",
+        "match_status": "public_place_name_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=37.798052%2C-122.403411"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.790652,
+          8.99476
+        ]
+      },
+      "properties": {
+        "id": "S06-028",
+        "season": 6,
+        "name": "Kategna Restaurant",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
+        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
+        "match_status": "public_place_name_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=8.99476%2C38.790652"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.707984,
+          3.144949
+        ]
+      },
+      "properties": {
+        "id": "S06-032",
+        "season": 6,
+        "name": "Wong Ah Wah Restaurant",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
+        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
+        "match_status": "public_place_name_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=3.144949%2C101.707984"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.683792,
+          3.128899
+        ]
+      },
+      "properties": {
+        "id": "S06-033",
+        "season": 6,
+        "name": "Restoran Seetharam Family Curry House",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
+        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
+        "match_status": "public_place_name_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=3.128899%2C101.683792"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.772145,
+          2.797621
+        ]
+      },
+      "properties": {
+        "id": "S06-034",
+        "season": 6,
+        "name": "Aunty Aini's Garden Cafe",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
+        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
+        "match_status": "public_place_name_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=2.797621%2C101.772145"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.354318,
+          1.552731
+        ]
+      },
+      "properties": {
+        "id": "S06-035",
+        "season": 6,
+        "name": "Choon Hui Cafe",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
+        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
+        "match_status": "public_place_name_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=1.552731%2C110.354318"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.359293,
+          1.553504
+        ]
+      },
+      "properties": {
+        "id": "S06-036",
+        "season": 6,
+        "name": "Kuching",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
+        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
+        "match_status": "public_place_name_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=1.553504%2C110.359293"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.132098,
+          41.206032
+        ]
+      },
+      "properties": {
+        "id": "S06-037",
+        "season": 6,
+        "name": "Poyraz Sahil Balık Restaurant",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
+        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
+        "match_status": "public_place_name_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=41.206032%2C29.132098"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.974157,
+          41.031059
+        ]
+      },
+      "properties": {
+        "id": "S06-042",
+        "season": 6,
+        "name": "Mikla",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
+        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
+        "match_status": "public_place_name_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=41.031059%2C28.974157"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.926184,
+          32.779021
+        ]
+      },
+      "properties": {
+        "id": "S06-043",
+        "season": 6,
+        "name": "The Griffon",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
+        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
+        "match_status": "public_place_name_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=32.779021%2C-79.926184"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.966271,
+          32.780785
+        ]
+      },
+      "properties": {
+        "id": "S06-044",
+        "season": 6,
+        "name": "Waffle House",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
+        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
+        "match_status": "public_place_name_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=32.780785%2C-79.966271"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.961314,
+          32.790527
+        ]
+      },
+      "properties": {
+        "id": "S06-045",
+        "season": 6,
+        "name": "Joseph P. Riley Jr. Park (Charleston RiverDogs)",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
+        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
+        "match_status": "public_place_name_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=32.790527%2C-79.961314"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.932103,
+          32.778074
+        ]
+      },
+      "properties": {
+        "id": "S06-046",
+        "season": 6,
+        "name": "Husk",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
+        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
+        "match_status": "public_place_name_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=32.778074%2C-79.932103"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.931575,
+          32.782351
+        ]
+      },
+      "properties": {
+        "id": "S06-048",
+        "season": 6,
+        "name": "FIG",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
+        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
+        "match_status": "public_place_name_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=32.782351%2C-79.931575"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.475035,
+          33.743331
+        ]
+      },
+      "properties": {
+        "id": "S06-051",
+        "season": 6,
+        "name": "Scott’s Bar-B-Que",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
+        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
+        "match_status": "public_place_name_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=33.743331%2C-79.475035"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.0305,
+          14.562349
+        ]
+      },
+      "properties": {
+        "id": "S07-000",
+        "season": 7,
+        "name": "Mad Dog Motorcycle Club Philippines",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
+        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
+        "match_status": "public_place_name_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=14.562349%2C121.0305"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.991979,
+          14.537355
+        ]
+      },
+      "properties": {
+        "id": "S07-001",
+        "season": 7,
+        "name": "Jollibee Bluebay Walk",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
+        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
+        "match_status": "public_place_name_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=14.537355%2C120.991979"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.985176,
+          14.572602
+        ]
+      },
+      "properties": {
+        "id": "S07-002",
+        "season": 7,
+        "name": "Pearl Garden Hotel",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
+        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
+        "match_status": "public_place_name_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=14.572602%2C120.985176"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.98558,
+          14.570043
+        ]
+      },
+      "properties": {
+        "id": "S07-004",
+        "season": 7,
+        "name": "Super 6 Grille House",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
+        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
+        "match_status": "public_place_name_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=14.570043%2C120.98558"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.985459,
+          14.572821
+        ]
+      },
+      "properties": {
+        "id": "S07-005",
+        "season": 7,
+        "name": "Oarhouse Pub of Manila",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
+        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
+        "match_status": "public_place_name_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=14.572821%2C120.985459"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -87.635595,
+          41.911006
+        ]
+      },
+      "properties": {
+        "id": "S07-008",
+        "season": 7,
+        "name": "Old Town Ale House",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
+        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
+        "match_status": "public_place_name_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=41.911006%2C-87.635595"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -87.58831,
+          41.799664
+        ]
+      },
+      "properties": {
+        "id": "S07-009",
+        "season": 7,
+        "name": "Valois Restaurant",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
+        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
+        "match_status": "public_place_name_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=41.799664%2C-87.58831"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -87.707146,
+          41.930085
+        ]
+      },
+      "properties": {
+        "id": "S07-011",
+        "season": 7,
+        "name": "Longman & Eagle",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
+        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
+        "match_status": "public_place_name_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=41.930085%2C-87.707146"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -87.633837,
+          41.845768
+        ]
+      },
+      "properties": {
+        "id": "S07-014",
+        "season": 7,
+        "name": "Ricobene's",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
+        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
+        "match_status": "public_place_name_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=41.845768%2C-87.633837"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -87.634828,
+          41.909674
+        ]
+      },
+      "properties": {
+        "id": "S07-015",
+        "season": 7,
+        "name": "Topo Gigio Ristorante",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
+        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
+        "match_status": "public_place_name_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=41.909674%2C-87.634828"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.374604,
+          37.103375
+        ]
+      },
+      "properties": {
+        "id": "S07-016",
+        "season": 7,
+        "name": "The Ocean Club",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
+        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
+        "match_status": "public_place_name_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=37.103375%2C25.374604"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.352286,
+          37.073249
+        ]
+      },
+      "properties": {
+        "id": "S07-018",
+        "season": 7,
+        "name": "Blue Fin Divers Naxos",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
+        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
+        "match_status": "public_place_name_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=37.073249%2C25.352286"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.520498,
+          37.0715
+        ]
+      },
+      "properties": {
+        "id": "S07-019",
+        "season": 7,
+        "name": "Taverna Platanos",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
+        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
+        "match_status": "public_place_name_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=37.0715%2C25.520498"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.374459,
+          37.104565
+        ]
+      },
+      "properties": {
+        "id": "S07-021",
+        "season": 7,
+        "name": "Naxos Marina",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
+        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
+        "match_status": "public_place_name_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=37.104565%2C25.374459"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -107.415639,
+          45.546917
+        ]
+      },
+      "properties": {
+        "id": "S07-022",
+        "season": 7,
+        "name": "Medicine Tail Coulee",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
+        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
+        "match_status": "public_place_name_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=45.546917%2C-107.415639"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -112.508611,
+          45.949167
+        ]
+      },
+      "properties": {
+        "id": "S07-023",
+        "season": 7,
+        "name": "Lydia's Supper Club",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
+        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
+        "match_status": "public_place_name_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=45.949167%2C-112.508611"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -112.535695,
+          46.011425
+        ]
+      },
+      "properties": {
+        "id": "S07-024",
+        "season": 7,
+        "name": "Silver Dollar Saloon",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
+        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
+        "match_status": "public_place_name_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=46.011425%2C-112.535695"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -112.538634,
+          46.011038
+        ]
+      },
+      "properties": {
+        "id": "S07-025",
+        "season": 7,
+        "name": "Orphan Boy Mine",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
+        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
+        "match_status": "public_place_name_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=46.011038%2C-112.538634"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -110.55995,
+          45.661578
+        ]
+      },
+      "properties": {
+        "id": "S07-027",
+        "season": 7,
+        "name": "The Mint",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
+        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
+        "match_status": "public_place_name_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=45.661578%2C-110.55995"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          41.630888,
+          41.651103
+        ]
+      },
+      "properties": {
+        "id": "S07-030",
+        "season": 7,
+        "name": "Peace Casino",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
+        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
+        "match_status": "public_place_name_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=41.651103%2C41.630888"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.806565,
+          41.695698
+        ]
+      },
+      "properties": {
+        "id": "S07-033",
+        "season": 7,
+        "name": "Gabriadze",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
+        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
+        "match_status": "public_place_name_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=41.695698%2C44.806565"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.798816,
+          41.69986
+        ]
+      },
+      "properties": {
+        "id": "S07-034",
+        "season": 7,
+        "name": "Sofia Melnikova’s Fantastic Douqan",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
+        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
+        "match_status": "public_place_name_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=41.69986%2C44.798816"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.810586,
+          41.688066
+        ]
+      },
+      "properties": {
+        "id": "S07-036",
+        "season": 7,
+        "name": "Khasheria",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
+        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
+        "match_status": "public_place_name_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=41.688066%2C44.810586"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.30034,
+          42.052147
+        ]
+      },
+      "properties": {
+        "id": "S07-037",
+        "season": 7,
+        "name": "Patara Khurvaleti",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
+        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
+        "match_status": "public_place_name_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=42.052147%2C44.30034"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          45.920273,
+          41.616128
+        ]
+      },
+      "properties": {
+        "id": "S07-038",
+        "season": 7,
+        "name": "Pheasant's Tears Winery",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
+        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
+        "match_status": "public_place_name_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=41.616128%2C45.920273"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -17.428777,
+          14.670573
+        ]
+      },
+      "properties": {
+        "id": "S07-040",
+        "season": 7,
+        "name": "Marché Kermel",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
+        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
+        "match_status": "public_place_name_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=14.670573%2C-17.428777"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -17.528887,
+          14.745837
+        ]
+      },
+      "properties": {
+        "id": "S07-042",
+        "season": 7,
+        "name": "Huitres De Sokone",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
+        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
+        "match_status": "public_place_name_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=14.745837%2C-17.528887"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -17.460121,
+          14.706005
+        ]
+      },
+      "properties": {
+        "id": "S07-043",
+        "season": 7,
+        "name": "Restaurant le BAZOFF",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
+        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
+        "match_status": "public_place_name_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=14.706005%2C-17.460121"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -16.504029,
+          16.027779
+        ]
+      },
+      "properties": {
+        "id": "S07-044",
+        "season": 7,
+        "name": "Boulangerie SMBIS",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
+        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
+        "match_status": "public_place_name_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=16.027779%2C-16.504029"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -17.461216,
+          14.702448
+        ]
+      },
+      "properties": {
+        "id": "S07-046",
+        "season": 7,
+        "name": "Le jardin de l'Amitié",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
+        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
+        "match_status": "public_place_name_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=14.702448%2C-17.461216"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -17.234132,
+          14.838784
+        ]
+      },
+      "properties": {
+        "id": "S07-048",
+        "season": 7,
+        "name": "Lac Rose",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
+        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
+        "match_status": "public_place_name_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=14.838784%2C-17.234132"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.960523,
+          50.934718
+        ]
+      },
+      "properties": {
+        "id": "S07-050",
+        "season": 7,
+        "name": "Brauerei zur Malzmühle",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
+        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
+        "match_status": "public_place_name_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=50.934718%2C6.960523"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.938354,
+          50.929533
+        ]
+      },
+      "properties": {
+        "id": "S07-051",
+        "season": 7,
+        "name": "Bei Oma Kleinmann",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
+        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
+        "match_status": "public_place_name_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=50.929533%2C6.938354"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.951546,
+          50.941566
+        ]
+      },
+      "properties": {
+        "id": "S07-052",
+        "season": 7,
+        "name": "Artistanbul Restaurant",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
+        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
+        "match_status": "public_place_name_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=50.941566%2C6.951546"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.965615,
+          50.927503
+        ]
+      },
+      "properties": {
+        "id": "S07-053",
+        "season": 7,
+        "name": "Ox & Klee",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
+        "coordinate_status": "historical_or_relocated_check",
+        "match_status": "public_place_name_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=50.927503%2C6.965615"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.950026,
+          50.938572
+        ]
+      },
+      "properties": {
+        "id": "S07-055",
+        "season": 7,
+        "name": "Kleine Glocke",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
+        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
+        "match_status": "public_place_name_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=50.938572%2C6.950026"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.772251,
+          51.224999
+        ]
+      },
+      "properties": {
+        "id": "S07-056",
+        "season": 7,
+        "name": "Uerige",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
+        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
+        "match_status": "public_place_name_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=51.224999%2C6.772251"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.953487,
+          50.950298
+        ]
+      },
+      "properties": {
+        "id": "S07-057",
+        "season": 7,
+        "name": "Bar Trattoria Celentano",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
+        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
+        "match_status": "public_place_name_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=50.950298%2C6.953487"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.937699,
+          50.929575
+        ]
+      },
+      "properties": {
+        "id": "S07-058",
+        "season": 7,
+        "name": "Habibi Köln",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
+        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
+        "match_status": "public_place_name_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=50.929575%2C6.937699"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.363669,
+          -34.636103
+        ]
+      },
+      "properties": {
+        "id": "S07-059",
+        "season": 7,
+        "name": "Don Carlos",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
+        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
+        "match_status": "public_place_name_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=-34.636103%2C-58.363669"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.569709,
+          -34.51913
+        ]
+      },
+      "properties": {
+        "id": "S07-060",
+        "season": 7,
+        "name": "Los Talas del Entrerriano",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
+        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
+        "match_status": "public_place_name_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=-34.51913%2C-58.569709"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.37011,
+          -34.618337
+        ]
+      },
+      "properties": {
+        "id": "S07-061",
+        "season": 7,
+        "name": "Bar Sur",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
+        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
+        "match_status": "public_place_name_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=-34.618337%2C-58.37011"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.417921,
+          -34.627246
+        ]
+      },
+      "properties": {
+        "id": "S07-062",
+        "season": 7,
+        "name": "Club GON",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
+        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
+        "match_status": "public_place_name_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=-34.627246%2C-58.417921"
+      }
+    }
+  ]
+}
