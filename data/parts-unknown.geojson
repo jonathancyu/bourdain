@@ -5198,21 +5198,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -73.974738,
-          40.841628
+          -73.9747221,
+          40.8415884
         ]
       },
       "properties": {
         "id": "S05-032",
         "season": 5,
-        "name": "Hiram's",
+        "name": "Hiram's Roadstand (1345 Palisade Ave, Fort Lee)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=40.841628%2C-73.974738",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "external_public_property_coordinate_approximate",
+        "match_status": "official_episode_named_venue_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=40.8415884%2C-73.9747221",
+        "episode": "S05E06",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/new-jersey/new-jersey-episode-facts/",
+        "coordinate_evidence_url": "https://www.openstreetmap.org/node/9973577917"
       }
     },
     {
@@ -5242,21 +5242,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -74.109611,
-          39.75956
+          -74.1096441,
+          39.7595514
         ]
       },
       "properties": {
         "id": "S05-034",
         "season": 5,
-        "name": "Kubel's",
+        "name": "Kubel's (28 W 7th St, Barnegat Light)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=39.75956%2C-74.109611",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "external_public_property_coordinate_approximate",
+        "match_status": "official_episode_named_venue_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=39.7595514%2C-74.1096441",
+        "episode": "S05E06",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/new-jersey/new-jersey-episode-facts/",
+        "coordinate_evidence_url": "https://www.openstreetmap.org/node/1261551242"
       }
     },
     {
@@ -5264,21 +5264,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -74.453456,
-          39.35009
+          -74.45345,
+          39.35015
         ]
       },
       "properties": {
         "id": "S05-035",
         "season": 5,
-        "name": "Knife and Fork Inn",
+        "name": "Knife & Fork Inn (3600 Atlantic Ave)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=39.35009%2C-74.453456",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "external_public_property_coordinate_approximate",
+        "match_status": "official_episode_named_venue_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=39.35015%2C-74.45345",
+        "episode": "S05E06",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/new-jersey/new-jersey-episode-facts/",
+        "coordinate_evidence_url": "https://mapcarta.com/W550967522"
       }
     },
     {
@@ -5286,21 +5286,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -74.44101,
-          39.357143
+          -74.44094,
+          39.35704
         ]
       },
       "properties": {
         "id": "S05-036",
         "season": 5,
-        "name": "Dock's Oyster House",
+        "name": "Dock's Oyster House (2405 Atlantic Ave)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=39.357143%2C-74.44101",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "external_public_property_coordinate_approximate",
+        "match_status": "official_episode_named_venue_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=39.35704%2C-74.44094",
+        "episode": "S05E06",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/new-jersey/new-jersey-episode-facts/",
+        "coordinate_evidence_url": "https://travelguide195.com/en/usa/atlantic-city/restaurants/docks-oyster-house/"
       }
     },
     {
@@ -5330,21 +5330,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -74.44583,
-          39.354686
+          -74.4457347,
+          39.3547562
         ]
       },
       "properties": {
         "id": "S05-038",
         "season": 5,
-        "name": "Tony's Baltimore Grill",
+        "name": "Tony's Baltimore Grill (2800 Atlantic Ave)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=39.354686%2C-74.44583",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "external_public_property_coordinate_approximate",
+        "match_status": "official_episode_named_venue_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=39.3547562%2C-74.4457347",
+        "episode": "S05E06",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/new-jersey/new-jersey-episode-facts/",
+        "coordinate_evidence_url": "https://www.latlong.net/poi/tony-s-baltimore-grill-200909"
       }
     },
     {
@@ -5352,21 +5352,43 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -75.102331,
-          39.931528
+          -75.1139171,
+          39.9528604
+        ]
+      },
+      "properties": {
+        "id": "S05-039",
+        "season": 5,
+        "name": "Tony & Ruth's Steaks (837 N 8th St, Camden; operating status unconfirmed)",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
+        "coordinate_status": "external_public_property_coordinate_approximate",
+        "match_status": "official_episode_named_venue_current_operation_unconfirmed",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=39.9528604%2C-75.1139171",
+        "episode": "S05E06",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/new-jersey/new-jersey-episode-facts/",
+        "coordinate_evidence_url": "https://www.openstreetmap.org/node/3669249150"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.1023532,
+          39.9315398
         ]
       },
       "properties": {
         "id": "S05-040",
         "season": 5,
-        "name": "Donkey's Place",
+        "name": "Donkey's Place (original 1223 Haddon Ave, Camden)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=39.931528%2C-75.102331",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "external_public_property_coordinate_approximate",
+        "match_status": "official_episode_named_venue_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=39.9315398%2C-75.1023532",
+        "episode": "S05E06",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/new-jersey/new-jersey-episode-facts/",
+        "coordinate_evidence_url": "https://www.openstreetmap.org/way/363974092"
       }
     },
     {
@@ -5374,21 +5396,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -74.369996,
-          39.746831
+          -74.3702718,
+          39.7467231
         ]
       },
       "properties": {
         "id": "S05-041",
         "season": 5,
-        "name": "Lucille's Country Cooking",
+        "name": "Lucille's Country Cooking (1496 Route 539, Warren Grove)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=39.746831%2C-74.369996",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "external_public_property_coordinate_approximate",
+        "match_status": "official_episode_named_venue_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=39.7467231%2C-74.3702718",
+        "episode": "S05E06",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/new-jersey/new-jersey-episode-facts/",
+        "coordinate_evidence_url": "https://www.whereorg.com/lucilles-country-cooking-10729883"
       }
     },
     {
@@ -5396,21 +5418,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -74.008942,
-          40.227444
+          -74.00895,
+          40.22745
         ]
       },
       "properties": {
         "id": "S05-042",
         "season": 5,
-        "name": "Frank's Deli & Restaurant",
+        "name": "Frank's Deli & Restaurant (1406 Main St, Asbury Park)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=40.227444%2C-74.008942",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "external_public_property_coordinate_approximate",
+        "match_status": "official_episode_named_venue_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=40.22745%2C-74.00895",
+        "episode": "S05E06",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/new-jersey/new-jersey-episode-facts/",
+        "coordinate_evidence_url": "https://mapcarta.com/W499105532"
       }
     },
     {
@@ -5418,21 +5440,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -74.444872,
-          39.352517
+          -74.4266969,
+          39.3567608
         ]
       },
       "properties": {
         "id": "S05-043",
         "season": 5,
-        "name": "James' Original Salt Water Taffy",
+        "name": "James' Salt Water Taffy (historical 1519 Boardwalk, Atlantic City)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
-        "coordinate_status": "historical_or_relocated_check",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=39.352517%2C-74.444872",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "external_public_historical_property_coordinate_corrected",
+        "match_status": "official_episode_named_historical_venue_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=39.3567608%2C-74.4266969",
+        "episode": "S05E06",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/new-jersey/new-jersey-episode-facts/",
+        "coordinate_evidence_url": "https://www.openstreetmap.org/way/8299398"
       }
     },
     {
