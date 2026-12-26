@@ -2,7 +2,7 @@
 
 A work-in-progress, importable index of public places appearing in Anthony Bourdain: Parts Unknown. This is an independent fan project, not an official show resource.
 
-**Current snapshot (December 25, 2026): 469 public map points across all 12 seasons. First search pass complete; reconciliation of uncertain, closed, relocated and additional episode-listed venues is in progress.** A map match is not independent proof that Bourdain visited the exact point. The collection includes public restaurants, markets, hotels, bars, cultural sites and geographic references, not just restaurants.
+**Current snapshot (December 25, 2026): 469 public map points across all 12 seasons. First search pass and initial audit of all 93 official destination guides complete; 46 missing or misidentified source references have been identified. Corrections and historical location verification are in progress.** A map match is not independent proof that Bourdain visited the exact point. The collection includes public restaurants, markets, hotels, bars, cultural sites and geographic references, not just restaurants.
 
 ## Download & import
 
@@ -14,7 +14,7 @@ Open [Google My Maps](https://www.google.com/mymaps), create a new map, choose *
 
 ## Methodology
 
-1. **Discovery:** start with the public, episode-organized Google My Maps by [u/deannd](https://www.reddit.com/r/AnthonyBourdain/comments/mwvh1g/parts_unknown_map_completed/). Treat their pins as leads, not an authoritative record. Compare episode material where available, including [Explore Parts Unknown](https://www.explorepartsunknown.com/). The first pass has matched names and localities in Google Maps; full independent scene-by-scene verification and official-source crosschecking remain unfinished.
+1. **Discovery:** start with the public, episode-organized Google My Maps by [u/deannd](https://www.reddit.com/r/AnthonyBourdain/comments/mwvh1g/parts_unknown_map_completed/). Treat their pins as leads, not an authoritative record. Compare episode material where available, including [Explore Parts Unknown](https://www.explorepartsunknown.com/). The first pass has matched names and localities in Google Maps; an initial audit of all official destination guides is complete, but independent scene-by-scene and coordinate verification remain unfinished.
 2. **Matching:** search the public place name with the city/region; compare the returned name/branch and locality. Exclude ambiguous, missing, private, or unidentifiable stops rather than assigning a nearby business. Public historical sites and broadly named geographic areas can be included as area references. Some venues have closed or moved.
 3. **Coordinates:** preserve the source map’s factual coordinates as historical leads. They are **not** independently geocoded or confirmed exact contemporary business coordinates. Known moved/historical entries are marked; uncertain matches held out of this release. Some points may be approximate, or a public area rather than a particular restaurant. Check the episode and current venue before using the data to plan a trip.
 4. **Privacy:** no private home pins, personal addresses, viewer account data, or unidentifiable meals in the download. The public export is deliberately narrower than the working map. No episode transcripts, photos, or other show content included.
@@ -45,6 +45,18 @@ Credit to the map creator and show sources for the underlying leads. This repo r
 | `episode_evidence_url` | Episode-level evidence when available; blank otherwise. |
 
 ## Episode-source reconciliation
+
+[Download the episode reconciliation audit (CSV)](data/episode-reconciliation.csv). It records the guide URL, counts, candidate source IDs, gaps and known holds for each of the 93 destination guides. Results against the December 25 snapshot:
+
+| Metric | Count |
+|---|---:|
+| Distinguishable public venue/area references in official guides | 458 |
+| Candidate matches in original fan catalog | 412 (90%) |
+| Already exported, excluding known identity/location holds | 301 (66%) |
+| Original source candidates not exported or held | 111 |
+| Missing or misidentified in original source | 46 |
+
+The audit considers the episode-specific eating lists and other distinguishable public references, not general travel recommendations or private residences. Some official guides are partial and certain references are broad areas, aliases, or historical venues, not exact points. These figures describe overlap with that guide catalog, **not** an estimate of all filmed stops, exact-coordinate accuracy, or present-day operating status. The [Where Bourdain Ate catalog](https://www.anthonybourdainworldmap.com/persona/bourdain) reproduces the first 48 source entries in order, including non-food references; it is not counted as independent corroboration. Candidate matches and omissions will be corrected as evidence permits.
 
 - [Season 5, Episode 1 — Korea episode facts](https://www.explorepartsunknown.com/korea/korea-episode-facts/) independently names Gwangjang Market, Jeongdaepo and Garak Market; their coordinate precision is still unverified.
 - Golmokjib (골목집), 40 Bongeunsa-ro 4-gil, Gangnam-gu, Seoul: [production account](https://www.foodrepublic.com/2015/04/27/what-its-like-to-film-anthony-bourdains-parts-unknown-in-korea-soju-consumed/) and [current address](https://www.diningcode.com/profile.php?rid=6miJACAMXuPy). [Public Google Maps search](https://www.google.com/maps/search/?api=1&query=40%20Bongeunsa-ro%204-gil%20Gangnam-gu%20Seoul) — production-listed, scene/coordinate verification pending, not yet in the point export.
