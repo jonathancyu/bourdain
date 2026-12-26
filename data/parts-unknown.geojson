@@ -3658,8 +3658,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -73.898458,
-          40.861532
+          -73.898408,
+          40.861518
         ]
       },
       "properties": {
@@ -3667,12 +3667,12 @@
         "season": 4,
         "name": "188 Bakery Cuchifritos",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=40.861532%2C-73.898458",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "external_public_property_coordinate_approximate",
+        "match_status": "official_episode_named_venue_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=40.861518%2C-73.898408",
+        "episode": "S04E03",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/the-bronx/episode-intel-from-the-bronx/",
+        "coordinate_evidence_url": "https://hellgatenyc.com/188-cuchifritos-bronx-review/"
       }
     },
     {
@@ -3725,7 +3725,7 @@
         "type": "Point",
         "coordinates": [
           -73.856258,
-          40.894861
+          40.8948613
         ]
       },
       "properties": {
@@ -3733,12 +3733,12 @@
         "season": 4,
         "name": "Barry's restaurant",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=40.894861%2C-73.856258",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "external_public_property_coordinate_approximate",
+        "match_status": "official_episode_named_venue_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=40.8948613%2C-73.856258",
+        "episode": "S04E03",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/the-bronx/episode-intel-from-the-bronx/",
+        "coordinate_evidence_url": "https://www.google.com/maps/place/Barry's+restaurant,+707+East+235th+Street,+Bronx,+NY/data=!4m5!3m4!1s0x89c2f32780ab8b5f:0x82cf2821ad6b8bcd!8m2!3d40.8948613!4d-73.856258"
       }
     },
     {
@@ -3768,8 +3768,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -73.790913,
-          40.8542
+          -73.7909125,
+          40.8541999
         ]
       },
       "properties": {
@@ -3777,12 +3777,12 @@
         "season": 4,
         "name": "Sea Shore Restaurant",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=40.8542%2C-73.790913",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "external_public_property_coordinate_approximate",
+        "match_status": "official_episode_named_venue_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=40.8541999%2C-73.7909125",
+        "episode": "S04E03",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/the-bronx/episode-intel-from-the-bronx/",
+        "coordinate_evidence_url": "https://www.google.com/maps/place/Sea+Shore+Restaurant/data=!4m6!3m5!1s0x89c28c7c7ad48611:0x9c6428ccc99d5cc2!8m2!3d40.8541999!4d-73.7909125!16s%2Fg%2F1tgw5z0j"
       }
     },
     {
@@ -3790,21 +3790,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -73.909635,
-          40.885467
+          -73.909705,
+          40.885583
         ]
       },
       "properties": {
         "id": "S04-013",
         "season": 4,
-        "name": "Liebman’s Deli",
+        "name": "Liebman’s Deli (Bronx)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=40.885467%2C-73.909635",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "external_public_property_coordinate_approximate",
+        "match_status": "official_episode_named_venue_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=40.885583%2C-73.909705",
+        "episode": "S04E03",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/the-bronx/episode-intel-from-the-bronx/",
+        "coordinate_evidence_url": "https://bronx.lehman.cuny.edu/api/views/mt6q-sf39/rows.pdf?accessType=DOWNLOAD#page=1353"
       }
     },
     {
