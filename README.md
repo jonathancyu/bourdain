@@ -2,15 +2,15 @@
 
 A work-in-progress, importable index of public places appearing in Anthony Bourdain: Parts Unknown. This is an independent fan project, not an official show resource.
 
-**Current snapshot (December 25, 2026): 298 public map points; Seasons 1–7 first pass. Seasons 8–12 and episode-by-episode reconciliation are in progress.** A map match is not independent proof that Bourdain visited the exact point. The collection includes public restaurants, markets, hotels, bars, cultural sites and geographic references, not just restaurants.
+**Current snapshot (December 25, 2026): 469 public map points across all 12 seasons. First search pass complete; reconciliation of uncertain, closed, relocated and additional episode-listed venues is in progress.** A map match is not independent proof that Bourdain visited the exact point. The collection includes public restaurants, markets, hotels, bars, cultural sites and geographic references, not just restaurants.
 
 ## Download & import
 
-- [CSV](https://raw.githubusercontent.com/jonathancyu/bourdain/main/data/parts-unknown.csv) — spreadsheet or Google My Maps.
-- [KML](https://raw.githubusercontent.com/jonathancyu/bourdain/main/data/parts-unknown.kml) — Google My Maps, Google Earth, GIS (grouped by season).
+- [CSV](https://raw.githubusercontent.com/jonathancyu/bourdain/main/data/parts-unknown.csv) — recommended for Google My Maps or spreadsheets.
+- [KML](https://raw.githubusercontent.com/jonathancyu/bourdain/main/data/parts-unknown.kml) — Google Earth or GIS (grouped by season); Google My Maps also accepts KML, but season folders may flatten.
 - [GeoJSON](https://raw.githubusercontent.com/jonathancyu/bourdain/main/data/parts-unknown.geojson) — GIS and map applications.
 
-Open [Google My Maps](https://www.google.com/mymaps), create a new map, choose **Import**, upload the KML or CSV, and select latitude/longitude and name for CSV. My Maps is separate from the personal Google Maps Saved Lists feature; ordinary Saved Lists do not have a bulk-file import. Every CSV record also includes a Google Maps link that opens the source coordinates. The dated historical points are not guaranteed to be today's business locations.
+Open [Google My Maps](https://www.google.com/mymaps), create a new map, choose **Import**, upload the CSV, choose latitude and longitude as location columns, then name as the label column. See [Google’s official import instructions](https://support.google.com/mymaps/answer/3024836). A live import smoke test has not yet been run. My Maps is separate from the personal Google Maps Saved Lists feature; ordinary Saved Lists do not have a bulk-file import. Every CSV record also includes a Google Maps link that opens the source coordinates. The dated historical points are not guaranteed to be today's business locations.
 
 ## Methodology
 
@@ -18,7 +18,7 @@ Open [Google My Maps](https://www.google.com/mymaps), create a new map, choose *
 2. **Matching:** search the public place name with the city/region; compare the returned name/branch and locality. Exclude ambiguous, missing, private, or unidentifiable stops rather than assigning a nearby business. Public historical sites and broadly named geographic areas can be included as area references. Some venues have closed or moved.
 3. **Coordinates:** preserve the source map’s factual coordinates as historical leads. They are **not** independently geocoded or confirmed exact contemporary business coordinates. Known moved/historical entries are marked; uncertain matches held out of this release. Some points may be approximate, or a public area rather than a particular restaurant. Check the episode and current venue before using the data to plan a trip.
 4. **Privacy:** no private home pins, personal addresses, viewer account data, or unidentifiable meals in the download. The public export is deliberately narrower than the working map. No episode transcripts, photos, or other show content included.
-5. **Validation:** require a unique stable season/source index ID and valid WGS84 coordinate bounds; generate all formats from the same set. Iterate through remaining seasons, reconcile moved/closed venues, deduplicate and add episode-source links as evidence permits.
+5. **Validation:** require a unique stable season/source index ID and valid WGS84 coordinate bounds; generate all formats from the same set. The first search pass covered all twelve source season layers; reconcile moved/closed venues, deduplicate and add episode-source links as evidence permits.
 
 ### Source Google Maps data
 
@@ -41,6 +41,13 @@ Credit to the map creator and show sources for the underlying leads. This repo r
 | `coordinate_status` | Source coordinate not independently surveyed, or known historical/relocated location requiring review. |
 | `match_status` | Public place name and locality matched; not a definitive episode verification. |
 | `google_maps_url` | Public coordinate search in Google Maps. |
+| `episode` | Episode code when independently supported by a source; blank where unverified. |
+| `episode_evidence_url` | Episode-level evidence when available; blank otherwise. |
+
+## Episode-source reconciliation
+
+- [Season 5, Episode 1 — Korea episode facts](https://www.explorepartsunknown.com/korea/korea-episode-facts/) independently names Gwangjang Market, Jeongdaepo and Garak Market; their coordinate precision is still unverified.
+- Golmokjib (골목집), 40 Bongeunsa-ro 4-gil, Gangnam-gu, Seoul: [production account](https://www.foodrepublic.com/2015/04/27/what-its-like-to-film-anthony-bourdains-parts-unknown-in-korea-soju-consumed/) and [current address](https://www.diningcode.com/profile.php?rid=6miJACAMXuPy). [Public Google Maps search](https://www.google.com/maps/search/?api=1&query=40%20Bongeunsa-ro%204-gil%20Gangnam-gu%20Seoul) — production-listed, scene/coordinate verification pending, not yet in the point export.
 
 ## Coverage
 
@@ -53,10 +60,10 @@ Credit to the map creator and show sources for the underlying leads. This repo r
 | 5 | 40 |
 | 6 | 33 |
 | 7 | 43 |
-| 8 | 0 |
-| 9 | 0 |
-| 10 | 0 |
-| 11 | 0 |
-| 12 | 0 |
+| 8 | 44 |
+| 9 | 37 |
+| 10 | 38 |
+| 11 | 33 |
+| 12 | 19 |
 
 Contributions and corrections welcome: include the season/episode, place name, location, and a source supporting the correction. A zero count does not mean a season has no places; it means it hasn't been processed in this snapshot.
