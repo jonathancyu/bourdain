@@ -8762,21 +8762,43 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          102.123434,
-          19.877765
+          102.12314,
+          19.87779
         ]
       },
       "properties": {
         "id": "S09-016",
         "season": 9,
-        "name": "Phosy Market",
+        "name": "Phosy Market (market area)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=19.877765%2C102.123434",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "external_public_area_coordinate_approximate",
+        "match_status": "official_episode_named_venue_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=19.87779%2C102.12314",
+        "episode": "S09E03",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/laos/episode-intel-from-laos/",
+        "coordinate_evidence_url": "https://mapcarta.com/W203052388"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          102.1330054,
+          19.88357
+        ]
+      },
+      "properties": {
+        "id": "S09-019",
+        "season": 9,
+        "name": "Villa Ban Lao Hotel (now MyBanLao Hotel)",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
+        "coordinate_status": "external_public_historical_property_coordinate_approximate",
+        "match_status": "secondary_episode_recap_named_historical_property_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=19.88357%2C102.1330054",
+        "episode": "S09E03",
+        "episode_evidence_url": "https://www.eater.com/2017/5/14/15634456/anthony-bourdain-parts-unknown-laos-recap",
+        "coordinate_evidence_url": "https://www.openstreetmap.org/node/688430312"
       }
     },
     {
