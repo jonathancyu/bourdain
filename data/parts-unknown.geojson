@@ -3533,13 +3533,13 @@
       "properties": {
         "id": "S04-000",
         "season": 4,
-        "name": "Fuchun Xiaolong",
+        "name": "Fuchun Xiaolong (650 Yuyuan Road)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
+        "coordinate_status": "official_guide_google_coordinate_datum_unverified",
+        "match_status": "official_episode_named_exact_branch_native_google_verified",
         "google_maps_url": "https://www.google.com/maps/search/?api=1&query=31.221062%2C121.436555",
-        "episode": "",
-        "episode_evidence_url": "",
+        "episode": "Season 4 Shanghai",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/shanghai/eat-like-bourdain-shanghai/",
         "coordinate_evidence_url": ""
       }
     },
@@ -3555,13 +3555,13 @@
       "properties": {
         "id": "S04-001",
         "season": 4,
-        "name": "Chun Restaurant",
+        "name": "Chun Restaurant (124 Jinxian Road)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
+        "coordinate_status": "official_guide_google_coordinate_datum_unverified",
+        "match_status": "official_episode_named_exact_branch_native_google_verified",
         "google_maps_url": "https://www.google.com/maps/search/?api=1&query=31.221715%2C121.460069",
-        "episode": "",
-        "episode_evidence_url": "",
+        "episode": "Season 4 Shanghai",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/shanghai/eat-like-bourdain-shanghai/",
         "coordinate_evidence_url": ""
       }
     },
@@ -3570,21 +3570,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          121.489972,
-          31.24039
+          121.48532,
+          31.24236
         ]
       },
       "properties": {
         "id": "S04-002",
         "season": 4,
-        "name": "The House of Roosevelt",
+        "name": "The House of Roosevelt (27 Zhongshan East 1st Road)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=31.24039%2C121.489972",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "external_public_property_coordinate_corrected",
+        "match_status": "official_episode_named_exact_branch_native_google_verified",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=31.24236%2C121.48532",
+        "episode": "Season 4 Shanghai",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/shanghai/eat-like-bourdain-shanghai/",
+        "coordinate_evidence_url": "https://www.openstreetmap.org/way/177930855"
       }
     },
     {
@@ -3599,13 +3599,13 @@
       "properties": {
         "id": "S04-004",
         "season": 4,
-        "name": "Di Shui Dong",
+        "name": "Di Shui Dong (56 Maoming South Road)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
+        "coordinate_status": "official_guide_google_coordinate_datum_unverified",
+        "match_status": "official_episode_named_exact_branch_native_google_verified",
         "google_maps_url": "https://www.google.com/maps/search/?api=1&query=31.221214%2C121.46014",
-        "episode": "",
-        "episode_evidence_url": "",
+        "episode": "Season 4 Shanghai",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/shanghai/eat-like-bourdain-shanghai/",
         "coordinate_evidence_url": ""
       }
     },
@@ -3621,13 +3621,13 @@
       "properties": {
         "id": "S04-005",
         "season": 4,
-        "name": "Constellation Bar",
+        "name": "Constellation Bar (398 Zizhong Road)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
+        "coordinate_status": "official_guide_google_coordinate_datum_unverified",
+        "match_status": "official_episode_named_exact_branch_native_google_verified",
         "google_maps_url": "https://www.google.com/maps/search/?api=1&query=31.218305%2C121.473584",
-        "episode": "",
-        "episode_evidence_url": "",
+        "episode": "Season 4 Shanghai",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/shanghai/eat-like-bourdain-shanghai/",
         "coordinate_evidence_url": ""
       }
     },
