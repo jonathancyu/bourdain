@@ -10170,21 +10170,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -122.342966,
-          47.64962
+          -122.34297508,
+          47.64956454
         ]
       },
       "properties": {
         "id": "S10-047",
         "season": 10,
-        "name": "Pacific Inn Pub",
+        "name": "Pacific Inn Pub (3501 Stone Way N)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=47.64962%2C-122.342966",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "external_public_property_coordinate_approximate",
+        "match_status": "official_episode_named_venue_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=47.64956454%2C-122.34297508",
+        "episode": "Season 10 Seattle",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/seattle/eat-like-bourdain-7/",
+        "coordinate_evidence_url": "https://directindex.org/r/pacinnpub.com"
       }
     },
     {
@@ -10192,21 +10192,43 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -122.354123,
-          47.652031
+          -122.3541246,
+          47.6520317
         ]
       },
       "properties": {
         "id": "S10-048",
         "season": 10,
-        "name": "Revel",
+        "name": "Revel (historical Fremont site, 403 N 36th; rebuilt 401)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
-        "coordinate_status": "historical_or_relocated_check",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=47.652031%2C-122.354123",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "external_historical_rebuilt_property_coordinate_approximate",
+        "match_status": "official_episode_historical_venue_confirmed",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=47.6520317%2C-122.3541246",
+        "episode": "Season 10 Seattle",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/seattle/eat-like-bourdain-7/",
+        "coordinate_evidence_url": "https://biznoxa.com/dir/revel-seattle-wa/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.3276,
+          47.61439
+        ]
+      },
+      "properties": {
+        "id": "S10-051",
+        "season": 10,
+        "name": "Mamnoon (historical 1508 Melrose Avenue; closed)",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
+        "coordinate_status": "external_historical_property_coordinate_approximate",
+        "match_status": "official_episode_historical_venue_confirmed",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=47.61439%2C-122.3276",
+        "episode": "Season 10 Seattle",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/seattle/eat-like-bourdain-7/",
+        "coordinate_evidence_url": "https://poiexplorer.com/north-america/united-states/washington/king-county/seattle/capitol-hill/food/mamnoon-w301780579"
       }
     },
     {
@@ -10243,13 +10265,13 @@
       "properties": {
         "id": "S10-054",
         "season": 10,
-        "name": "Taylor Shellfish Oyster Bar",
+        "name": "Taylor Shellfish Oyster Bar (Pioneer Square)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
+        "coordinate_status": "official_guide_linked_google_coordinate_not_independently_surveyed",
+        "match_status": "official_episode_named_exact_branch_matched",
         "google_maps_url": "https://www.google.com/maps/search/?api=1&query=47.598828%2C-122.332644",
-        "episode": "",
-        "episode_evidence_url": "",
+        "episode": "Season 10 Seattle",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/seattle/eat-like-bourdain-7/",
         "coordinate_evidence_url": ""
       }
     },
