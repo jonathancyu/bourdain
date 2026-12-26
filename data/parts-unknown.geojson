@@ -8917,7 +8917,7 @@
         "type": "Point",
         "coordinates": [
           -73.812025,
-          40.764733
+          40.7647333
         ]
       },
       "properties": {
@@ -8925,12 +8925,12 @@
         "season": 9,
         "name": "Geo Si Gi",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=40.764733%2C-73.812025",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "external_public_property_coordinate_approximate",
+        "match_status": "official_episode_named_venue_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=40.7647333%2C-73.812025",
+        "episode": "S09E04",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/queens/episode-intel-from-queens/",
+        "coordinate_evidence_url": "https://www.google.com/maps/place/Geo+Si+Gi+Gamjatang/data=!4m6!3m5!1s0x89c260240f693f83:0x168ce5c2635a6c2d!8m2!3d40.7647333!4d-73.812025!16s%2Fg%2F1tfstt3r"
       }
     },
     {
@@ -8938,8 +8938,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -73.863515,
-          40.689811
+          -73.8635147,
+          40.6898112
         ]
       },
       "properties": {
@@ -8947,12 +8947,12 @@
         "season": 9,
         "name": "Neir's Tavern",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=40.689811%2C-73.863515",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "external_public_property_coordinate_approximate",
+        "match_status": "official_episode_named_venue_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=40.6898112%2C-73.8635147",
+        "episode": "S09E04",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/queens/episode-intel-from-queens/",
+        "coordinate_evidence_url": "https://www.google.com/maps/place/Neir's+Tavern/data=!4m6!3m5!1s0x89c25de7c769a68f:0x9274d5e2d678949b!8m2!3d40.6898112!4d-73.8635147!16s%2Fm%2F0127pr0c"
       }
     },
     {
@@ -8960,21 +8960,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -73.891627,
-          40.74715
+          -73.8918536,
+          40.7475754
         ]
       },
       "properties": {
         "id": "S09-026",
         "season": 9,
-        "name": "Lhasa Fast Food",
+        "name": "Lhasa Fast Food (original 37-50 74th St; destroyed by fire)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
-        "coordinate_status": "historical_or_relocated_check",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=40.74715%2C-73.891627",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "external_historical_commercial_property_coordinate_approximate",
+        "match_status": "official_episode_original_venue_matched_not_relocated",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=40.7475754%2C-73.8918536",
+        "episode": "S09E04",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/queens/episode-intel-from-queens/",
+        "coordinate_evidence_url": "https://www.google.com/maps/place/37-50+74th+St.,+Flushing,+NY+11372/data=!4m6!3m5!1s0x89c25f07282461e3:0x5f9e96efdd8551d2!8m2!3d40.7475754!4d-73.8918536!16s%2Fg%2F11x8pdp3l7"
       }
     },
     {
@@ -8989,14 +8989,14 @@
       "properties": {
         "id": "S09-027",
         "season": 9,
-        "name": "Brisas Del Mar",
+        "name": "Brisas Del Mar (99-02 Rockaway Beach Blvd)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
+        "coordinate_status": "external_public_property_coordinate_approximate",
+        "match_status": "official_episode_named_venue_and_locality_matched",
         "google_maps_url": "https://www.google.com/maps/search/?api=1&query=40.584274%2C-73.820536",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "episode": "S09E04",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/queens/episode-intel-from-queens/",
+        "coordinate_evidence_url": "https://www.google.com/maps/place/Brisas+Del+Mar/data=!4m6!3m5!1s0x89c268383078a659:0xf85b93c9a4bc5f1e!8m2!3d40.584274!4d-73.820536!16s%2Fg%2F1tfhhb5c"
       }
     },
     {
@@ -9026,21 +9026,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -73.805952,
-          40.694726
+          -73.8059,
+          40.69476
         ]
       },
       "properties": {
         "id": "S09-029",
         "season": 9,
-        "name": "Africana",
+        "name": "Africana Restaurant (now listed as Blessed International)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=40.694726%2C-73.805952",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "external_public_property_coordinate_approximate_current_name_changed",
+        "match_status": "official_episode_named_venue_same_property_operator_continuity_unverified",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=40.69476%2C-73.8059",
+        "episode": "S09E04",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/queens/episode-intel-from-queens/",
+        "coordinate_evidence_url": "https://combusinesscenter.com/ny/jamaica/africana"
       }
     },
     {
