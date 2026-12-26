@@ -2,7 +2,7 @@
 
 A work-in-progress, importable index of public places appearing in Anthony Bourdain: Parts Unknown. This is an independent fan project, not an official show resource.
 
-**Current snapshot (December 25, 2026): 501 public map points across all 12 seasons. First search pass and initial audit of all 93 official destination guides complete; 46 missing or misidentified source references have been identified. Corrections and historical location verification are in progress.** A map match is not independent proof that Bourdain visited the exact point. The collection includes public restaurants, markets, hotels, bars, cultural sites and geographic references, not just restaurants.
+**Current snapshot (December 25, 2026): 507 public map points across all 12 seasons. First search pass and initial audit of all 93 official destination guides complete; 46 missing or misidentified source references have been identified. Corrections and historical location verification are in progress.** A map match is not independent proof that Bourdain visited the exact point. The collection includes public restaurants, markets, hotels, bars, cultural sites and geographic references, not just restaurants.
 
 ## Download & import
 
@@ -77,16 +77,21 @@ The audit considers the episode-specific eating lists and other distinguishable 
 
 - Reconciled Miraflores (Guaviare), Second City Main Stage (not the training center), Yamanaka Onsen town (not the ryokan cooperative), Aqueduct Racecourse (not the subway station), and Mebartsho (the lake, not parking). Areas and shared properties remain approximate. Added La Taberna de Dolores as a historical property reference at 468 Aguilera in Santiago de Cuba; present operator and business status unconfirmed.
 
+### Historical venue and relocation checks
+
+- Five historical venue/property points added with external coordinate evidence: Dong Il Jang (closed), Swadesh (same-address later restaurant listing; continuity unconfirmed), Chez Wong, Ámaz, and Neighbourgoods Market (later The Playground). King Tacos, Kin Main Store, is now independently supported by the official Okinawa guide and a public map location at 4244-4 Kin.
+- Chego remains intentionally held. The official Koreatown guide gives 727 North Broadway, but [contemporaneous reporting](https://www.latimes.com/food/dailydish/la-dd-roy-choi-on-chego-chinatown-20130501-story.html) shows the Chinatown location opened in May 2013, after the April 2013 broadcast. Original filming site still needs confirmation; do not use the later location as a direct filming pin.
+
 ## Coverage
 
 | Season | Points in this snapshot |
 |---:|---:|
-| 1 | 53 |
-| 2 | 45 |
+| 1 | 57 |
+| 2 | 46 |
 | 3 | 46 |
 | 4 | 50 |
 | 5 | 41 |
-| 6 | 34 |
+| 6 | 35 |
 | 7 | 45 |
 | 8 | 46 |
 | 9 | 38 |
