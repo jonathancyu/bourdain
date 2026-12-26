@@ -2,7 +2,7 @@
 
 A work-in-progress, importable index of public places appearing in Anthony Bourdain: Parts Unknown. This is an independent fan project, not an official show resource.
 
-**Current snapshot (December 26, 2026): 531 public map points across all 12 seasons. First search pass and initial audit of all 93 official destination guides complete; 46 missing or misidentified source references have been identified. Corrections and historical location verification are in progress.** A map match is not independent proof that Bourdain visited the exact point. The collection includes public restaurants, markets, hotels, bars, cultural sites and geographic references, not just restaurants.
+**Current snapshot (December 26, 2026): 532 public map points across all 12 seasons. First search pass and initial audit of all 93 official destination guides complete; 46 missing or misidentified source references have been identified. Corrections and historical location verification are in progress.** A map match is not independent proof that Bourdain visited the exact point. The collection includes public restaurants, markets, hotels, bars, cultural sites and geographic references, not just restaurants.
 
 ## Download & import
 
@@ -114,6 +114,8 @@ The audit considers the episode-specific eating lists and other distinguishable 
 
 - Greece and Georgia: the [Naxos episode intel](https://www.explorepartsunknown.com/greek-islands/greece-episode-facts/) identifies dive guide Panos of Blue Fin Divers; [the operator](https://www.bluefindivers.gr/dive-center-in-naxos/) and [PADI](https://www.padi.com/dive-center/greece/blue-fin-divers/) corroborate the address at Agios Prokopios beach. This is an associated operator's land-based location, not a confirmed on-camera storefront or underwater filming coordinate. Souvlucky's Maragkas/Plaka business matches the original fan-map point but has inconsistent third-party coordinates and no independently verified episode scene; held from the public export. [Continents & Condiments](https://www.continentscondiments.com/tbilisi-all-of-the-restaurants-picked-by-anthony-bourdain-on-parts-unknown/) identifies Sazandari at 78 Zurab Gorgiladze Street, corroborated by [Adjara tourism](https://visitajara.com/en/restaurants/304) and an OSM location. This is secondary episode attribution: [Bourdain's own field notes](https://www.explorepartsunknown.com/tbilisi/bourdains-field-notes-tbilisi/) say Zamir stood in for him in Batumi; do not infer Bourdain personally ate at Sazandari.
 
+- West Virginia continued: recovered The Coffee Shop’s historical 14302 Rocket Boys Drive storefront in War ([historical map listing](https://opendatany.com/place.php?id=ChIJnUaC74DIT4gRSkrAO8p6lyE), [closure and address](https://www.tripadvisor.co.uk/Restaurant_Review-g59621-d21346119-Reviews-Coffee_Shop-War_West_Virginia.html)); current occupant unconfirmed, not the similarly named café next door. Independently located Keith’s Bar & Grille ([state business registry](https://apps.sos.wv.gov/business/corporations/organization.aspx?org=274087)), Lost Creek Farm ([operator’s public event address](https://www.lostcreekfarmwv.com/contact), [Clio cultural listing](https://theclio.com/entry/159694)), and the guide-named public school as an institutional reference only. The farm property point corrects the original misplaced coordinate; visit only as an authorized event guest. The school is not a visitor attraction. No private dining-room or home coordinates included.
+
 ## Coverage
 
 | Season | Points in this snapshot |
@@ -128,7 +130,7 @@ The audit considers the episode-specific eating lists and other distinguishable 
 | 8 | 47 |
 | 9 | 39 |
 | 10 | 45 |
-| 11 | 37 |
+| 11 | 38 |
 | 12 | 25 |
 
 Contributions and corrections welcome: include the season/episode, place name, location, and a source supporting the correction. A zero count does not mean a season has no places; it means it hasn't been processed in this snapshot.
