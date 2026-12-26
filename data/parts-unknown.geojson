@@ -6672,6 +6672,28 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          41.6376312,
+          41.6535627
+        ]
+      },
+      "properties": {
+        "id": "S07-029",
+        "season": 7,
+        "name": "Clouds Bar (now Umami at Clouds, Radisson Blu Batumi)",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
+        "coordinate_status": "external_public_property_coordinate_approximate",
+        "match_status": "official_episode_named_venue_same_property_current_name_changed",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=41.6535627%2C41.6376312",
+        "episode": "S07E05",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/tbilisi/eat-like-bourdain-10/",
+        "coordinate_evidence_url": "https://www.google.com/maps/place/Radisson+Blu+Hotel,+Batumi/@41.6531276,41.6342075,17z/data=!4m8!1m2!2m1!1s1+Ninoshvili+Street+6000+Batumi,+Georgia!3m4!1s0x40678646db23916b:0x39aa9a8970346e56!8m2!3d41.6535627!4d41.6376312?shorturl=1"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           41.630888,
           41.651103
         ]
@@ -6694,21 +6716,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          44.806565,
-          41.695698
+          44.8065953,
+          41.6956994
         ]
       },
       "properties": {
         "id": "S07-033",
         "season": 7,
-        "name": "Gabriadze",
+        "name": "Café Gabriadze",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=41.695698%2C44.806565",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "external_public_venue_coordinate",
+        "match_status": "official_episode_named_venue_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=41.6956994%2C44.8065953",
+        "episode": "S07E05",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/tbilisi/eat-like-bourdain-10/",
+        "coordinate_evidence_url": "https://www.google.com/maps/place/Gabriadze+Cafe,+Ioane+Shavteli+Street+13,+Tbilisi,+Georgia/@41.6959067,44.8039638,17z/data=!4m5!3m4!1s0x40440d142bd23d73:0x82420155767717c2!8m2!3d41.6956994!4d44.8065953"
       }
     },
     {
@@ -6716,21 +6738,43 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          44.798816,
-          41.69986
+          44.7989,
+          41.69972
         ]
       },
       "properties": {
         "id": "S07-034",
         "season": 7,
-        "name": "Sofia Melnikova’s Fantastic Douqan",
+        "name": "Sofia Melnikova’s Fantastic Douqan (historical museum courtyard)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=41.69986%2C44.798816",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "external_historical_property_coordinate_approximate",
+        "match_status": "official_episode_named_venue_historical_property_current_operation_unverified",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=41.69972%2C44.7989",
+        "episode": "S07E05",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/tbilisi/eat-like-bourdain-10/",
+        "coordinate_evidence_url": "https://mapcarta.com/N3088997673"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.8032067,
+          41.6913738
+        ]
+      },
+      "properties": {
+        "id": "S07-035",
+        "season": 7,
+        "name": "Culinarium (historical Lermontov Street property)",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
+        "coordinate_status": "external_historical_property_coordinate_approximate",
+        "match_status": "official_episode_named_venue_historical_property_current_operation_unverified",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=41.6913738%2C44.8032067",
+        "episode": "S07E05",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/tbilisi/eat-like-bourdain-10/",
+        "coordinate_evidence_url": "https://www.google.com/maps/place/Mikheil+Lermontovi+St+1,+0105+T'bilisi,+Georgia/@41.6913778,44.8006264,17z/data=!3m1!4b1!4m6!3m5!1s0x40440cf1c6136c7d:0xbe68ff4354a1c608!8m2!3d41.6913738!4d44.8032067!16s%2Fg%2F11pw7xl8n_?entry=ttu"
       }
     },
     {
@@ -6782,21 +6826,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          45.920273,
-          41.616128
+          45.9204342,
+          41.6157476
         ]
       },
       "properties": {
         "id": "S07-038",
         "season": 7,
-        "name": "Pheasant's Tears Winery",
+        "name": "Pheasant’s Tears Winery",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=41.616128%2C45.920273",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "external_public_property_coordinate_approximate",
+        "match_status": "official_episode_named_venue_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=41.6157476%2C45.9204342",
+        "episode": "S07E05",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/tbilisi/eat-like-bourdain-10/",
+        "coordinate_evidence_url": "https://www.google.com/maps/place/Pheasant's+Tears+Winery/@41.6157476,45.9182402,17z/data=!3m1!4b1!4m5!3m4!1s0x40468c9de6da2851:0xfcbab09f0ab1b0f0!8m2!3d41.6157476!4d45.9204342?shorturl=1"
       }
     },
     {
@@ -8095,6 +8139,28 @@
         "episode": "",
         "episode_evidence_url": "",
         "coordinate_evidence_url": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -43.9098478,
+          -19.914654
+        ]
+      },
+      "properties": {
+        "id": "S08-056",
+        "season": 8,
+        "name": "Birosca S2 (historical Santa Tereza property)",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
+        "coordinate_status": "external_historical_property_coordinate_approximate",
+        "match_status": "official_episode_named_venue_historical_property_relocated",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=-19.914654%2C-43.9098478",
+        "episode": "S08E08",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/minas-gerais/eat-like-bourdain-minas-gerais/",
+        "coordinate_evidence_url": "https://www.google.com/maps/place/Rua+Silvian%C3%B3polis,+483+-+Santa+Tereza,+Belo+Horizonte+-+MG,+31010-410,+Brazil/@-19.914654,-43.9120365,17z/data=!3m1!4b1!4m5!3m4!1s0xa69a2c070c2e43:0xd2c6e9562a027dee!8m2!3d-19.914654!4d-43.9098478?shorturl=1"
       }
     },
     {
