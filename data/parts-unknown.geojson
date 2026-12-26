@@ -1634,6 +1634,28 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -106.57819,
+          35.07707
+        ]
+      },
+      "properties": {
+        "id": "S02-021",
+        "season": 2,
+        "name": "El Taco Loco #1 (historical approximate food-truck parking area)",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
+        "coordinate_status": "external_public_approximate_mobile_vendor_parking_area",
+        "match_status": "official_episode_named_mobile_vendor_exact_filming_position_and_current_operation_unverified",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=35.07707%2C-106.57819",
+        "episode": "S02E03",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/new-mexico/eat-like-bourdain-new-mexico/",
+        "coordinate_evidence_url": "https://maps.roadtrippers.com/us/albuquerque-nm/food-drink/el-taco-loco-albuquerque-nm"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -106.481966,
           36.313713
         ]
@@ -1678,8 +1700,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -105.939154,
-          35.687156
+          -105.9391541,
+          35.6871557
         ]
       },
       "properties": {
@@ -1687,12 +1709,12 @@
         "season": 2,
         "name": "Five & Dime General Store",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=35.687156%2C-105.939154",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "external_public_property_coordinate_approximate",
+        "match_status": "official_episode_named_venue_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=35.6871557%2C-105.9391541",
+        "episode": "S02E03",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/new-mexico/eat-like-bourdain-new-mexico/",
+        "coordinate_evidence_url": "https://www.google.com/maps/place/Five%2B&%2BDime%2BGeneral%2BStore/@35.6871557,-105.9391541,15z/data=!4m2!3m1!1s0x0:0x248577747b3c1510"
       }
     },
     {
@@ -1700,8 +1722,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -106.020068,
-          35.632864
+          -106.0200684,
+          35.6328642
         ]
       },
       "properties": {
@@ -1709,12 +1731,12 @@
         "season": 2,
         "name": "Horseman's Haven Cafe",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=35.632864%2C-106.020068",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "external_public_property_coordinate_approximate",
+        "match_status": "official_episode_named_venue_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=35.6328642%2C-106.0200684",
+        "episode": "S02E03",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/new-mexico/eat-like-bourdain-new-mexico/",
+        "coordinate_evidence_url": "https://www.google.com/maps/place/Horseman's%2BHaven%2BCafe/@35.6328642,-106.0200684,15z/data=!4m2!3m1!1s0x0:0x256fa156c6e454e9"
       }
     },
     {
@@ -2419,6 +2441,50 @@
         "episode": "S02E07",
         "episode_evidence_url": "https://www.explorepartsunknown.com/tokyo/eat-like-bourdain-tokyo/",
         "coordinate_evidence_url": "https://www.myguidetokyo.com/restaurants/new-york-grill"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -107.0844779,
+          34.434229
+        ]
+      },
+      "properties": {
+        "id": "S02-X002",
+        "season": 2,
+        "name": "Ladrón Peak / Valley of Thieves (landscape area)",
+        "source_map": "https://www.explorepartsunknown.com/new-mexico/eat-like-bourdain-new-mexico/",
+        "coordinate_status": "external_public_area_coordinate_approximate",
+        "match_status": "official_episode_named_landscape_not_exact_meal_site",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=34.434229%2C-107.0844779",
+        "episode": "S02E03",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/new-mexico/eat-like-bourdain-new-mexico/",
+        "coordinate_evidence_url": "https://www.google.com/maps/place/Ladron%2BPeak/@34.3924497,-107.0763788,12.1z/data=!4m5!3m4!1s0x8721974c6ee0fc45:0xc95faeca6918b42!8m2!3d34.434229!4d-107.0844779"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -106.720311,
+          35.5069758
+        ]
+      },
+      "properties": {
+        "id": "S02-X003",
+        "season": 2,
+        "name": "Zia Pueblo (locality only; private meal site excluded)",
+        "source_map": "https://www.explorepartsunknown.com/new-mexico/eat-like-bourdain-new-mexico/",
+        "coordinate_status": "external_public_area_coordinate_approximate",
+        "match_status": "official_episode_named_locality_private_residence_not_mapped",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=35.5069758%2C-106.720311",
+        "episode": "S02E03",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/new-mexico/eat-like-bourdain-new-mexico/",
+        "coordinate_evidence_url": "https://www.google.com/maps/place/Zia%2BPueblo,%2BNM%2B87053/@35.5240673,-106.7836336,12z/data=!3m1!4b1!4m5!3m4!1s0x872286000f6c0235:0x2573be3398ec86d6!8m2!3d35.5069758!4d-106.720311"
       }
     },
     {
