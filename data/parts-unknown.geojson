@@ -10324,21 +10324,43 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -81.542775,
-          37.403844
+          -81.54267,
+          37.40378
         ]
       },
       "properties": {
         "id": "S11-001",
         "season": 11,
-        "name": "Mount View High School",
+        "name": "Mount View High School (institution reference; no unauthorized access)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=37.403844%2C-81.542775",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "external_public_institution_coordinate_approximate",
+        "match_status": "official_episode_named_institution_not_visitor_attraction",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=37.40378%2C-81.54267",
+        "episode": "S11E01",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/west-virginia/west-virginia-what-to-eat/",
+        "coordinate_evidence_url": "https://mapcarta.com/26789940"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.6875701,
+          37.3019998
+        ]
+      },
+      "properties": {
+        "id": "S11-002",
+        "season": 11,
+        "name": "The Coffee Shop (historical, reported closed)",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
+        "coordinate_status": "external_public_historical_property_coordinate_approximate",
+        "match_status": "official_episode_named_historical_venue",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=37.3019998%2C-81.6875701",
+        "episode": "S11E01",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/west-virginia/west-virginia-what-to-eat/",
+        "coordinate_evidence_url": "https://opendatany.com/place.php?id=ChIJnUaC74DIT4gRSkrAO8p6lyE"
       }
     },
     {
@@ -10368,8 +10390,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -81.871947,
-          37.731227
+          -81.8720093,
+          37.7311897
         ]
       },
       "properties": {
@@ -10377,12 +10399,12 @@
         "season": 11,
         "name": "Keith's Bar & Grille",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=37.731227%2C-81.871947",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "external_public_property_coordinate_approximate",
+        "match_status": "official_episode_named_venue_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=37.7311897%2C-81.8720093",
+        "episode": "S11E01",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/west-virginia/west-virginia-what-to-eat/",
+        "coordinate_evidence_url": "https://untappd.com/v/keith-s-bar-grille/3016212/photos"
       }
     },
     {
@@ -10390,21 +10412,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -80.312582,
-          39.120989
+          -80.3148078,
+          39.1149938
         ]
       },
       "properties": {
         "id": "S11-006",
         "season": 11,
-        "name": "Lost Creek Farm",
+        "name": "Lost Creek Farm (ticketed supper club; reservation only)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=39.120989%2C-80.312582",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "external_public_property_coordinate_corrected_approximate",
+        "match_status": "official_episode_named_venue_reservation_access_only",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=39.1149938%2C-80.3148078",
+        "episode": "S11E01",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/west-virginia/west-virginia-what-to-eat/",
+        "coordinate_evidence_url": "https://www.google.com/maps/place/Lost+Creek+Farm/@39.1149979,-80.3173827,17z/data=!3m1!4b1!4m6!3m5!1s0x884a45030ece9a49:0x99070d3d72e5f642!8m2!3d39.1149938!4d-80.3148078!16s%2Fg%2F11fct78kvz"
       }
     },
     {
