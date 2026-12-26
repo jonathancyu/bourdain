@@ -2,7 +2,7 @@
 
 A work-in-progress, importable index of public places appearing in Anthony Bourdain: Parts Unknown. This is an independent fan project, not an official show resource.
 
-**Current snapshot (December 26, 2026): 528 public map points across all 12 seasons. First search pass and initial audit of all 93 official destination guides complete; 46 missing or misidentified source references have been identified. Corrections and historical location verification are in progress.** A map match is not independent proof that Bourdain visited the exact point. The collection includes public restaurants, markets, hotels, bars, cultural sites and geographic references, not just restaurants.
+**Current snapshot (December 26, 2026): 530 public map points across all 12 seasons. First search pass and initial audit of all 93 official destination guides complete; 46 missing or misidentified source references have been identified. Corrections and historical location verification are in progress.** A map match is not independent proof that Bourdain visited the exact point. The collection includes public restaurants, markets, hotels, bars, cultural sites and geographic references, not just restaurants.
 
 ## Download & import
 
@@ -109,6 +109,9 @@ The audit considers the episode-specific eating lists and other distinguishable 
 
 - Southern Italy (S10E08): the [official episode eating guide](https://www.explorepartsunknown.com/southern-italy/eat-like-bourdain-8/) identifies all four named public food venues. Verified Ricciolandia as the [SP90 seafood restaurant](https://mapcarta.com/N2442972872), not the unrelated accommodation at Via Accademia Navale 61, and independently located Palazzo Margherita Hotel and Masseria Spina Resort at the guide’s exact addresses. Ricciolandia is currently marked temporarily closed in Google Maps; confirm opening before visiting. Alle Due Corti and the Monopoli port-area reference were already published with evidence. Private residence and unidentified beach picnic remain excluded.
 
+- West Virginia (S11E01): the [official episode guide](https://www.explorepartsunknown.com/west-virginia/west-virginia-what-to-eat/) specifically names Pay Car Mine No. 58 near Kimball, not the Brooks Run Mining company branch in Iaeger. [MSHA-record mirror](https://minesnearme.com/mine/msha/4608884) and [West Virginia mine directory](https://minesafety.wv.gov/wp-content/uploads/2024/07/CY2023-Annual-Report.pdf#page=97) corroborate the historical mine identity. This is an approximate regulatory property reference, not an exact meal point or entrance: reported abandoned, hazardous/nonpublic, do not enter or visit without authorization.
+- Kenya (S12E01): the [official guide](https://www.explorepartsunknown.com/kenya/eat-like-bourdain-kenya/) identifies Lewa Wildlife Conservancy and Il Ngwesi Community; the latter is **not** the Eco-Lodge as a confirmed filming location. Both are published only as approximate conservancy area references, supported by [Lewa research](https://pmc.ncbi.nlm.nih.gov/articles/PMC4756753/) and [Il Ngwesi public conservancy map](https://kesafaris.com/en/kenya/il-ngwesi-community-conservancy); [the Equator Initiative](https://www.equatorinitiative.org/2017/05/29/ranchi-ya-il-ngwesi-il-ngwesi-group-ranch/) corroborates the community-managed area. Exact meals and any private village locations are not identified; follow authorized community visitor arrangements.
+
 ## Coverage
 
 | Season | Points in this snapshot |
@@ -123,7 +126,7 @@ The audit considers the episode-specific eating lists and other distinguishable 
 | 8 | 47 |
 | 9 | 39 |
 | 10 | 45 |
-| 11 | 36 |
-| 12 | 24 |
+| 11 | 37 |
+| 12 | 25 |
 
 Contributions and corrections welcome: include the season/episode, place name, location, and a source supporting the correction. A zero count does not mean a season has no places; it means it hasn't been processed in this snapshot.
