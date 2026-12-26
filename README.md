@@ -2,7 +2,7 @@
 
 A work-in-progress, importable index of public places appearing in Anthony Bourdain: Parts Unknown. This is an independent fan project, not an official show resource.
 
-**Current snapshot (December 26, 2026): 526 public map points across all 12 seasons. First search pass and initial audit of all 93 official destination guides complete; 46 missing or misidentified source references have been identified. Corrections and historical location verification are in progress.** A map match is not independent proof that Bourdain visited the exact point. The collection includes public restaurants, markets, hotels, bars, cultural sites and geographic references, not just restaurants.
+**Current snapshot (December 26, 2026): 527 public map points across all 12 seasons. First search pass and initial audit of all 93 official destination guides complete; 46 missing or misidentified source references have been identified. Corrections and historical location verification are in progress.** A map match is not independent proof that Bourdain visited the exact point. The collection includes public restaurants, markets, hotels, bars, cultural sites and geographic references, not just restaurants.
 
 ## Download & import
 
@@ -105,6 +105,8 @@ The audit considers the episode-specific eating lists and other distinguishable 
 
 - New Mexico (S02E03): the [official episode guide](https://www.explorepartsunknown.com/new-mexico/eat-like-bourdain-new-mexico/) directly links Five & Dime General Store, Horseman's Haven Cafe, Ladrón Peak (landscape only) and Zia Pueblo (locality only; private family meal location excluded). El Taco Loco #1 is independently reported at 100 Cagua Drive NE by the [Albuquerque Journal](https://www.abqjournal.com/news/whats-on-the-menu-in-the-international-district-10-restaurants-around-expo-new-mexico/440631) and [Roadtrippers](https://maps.roadtrippers.com/us/albuquerque-nm/food-drink/el-taco-loco-albuquerque-nm). This is an approximate mobile vendor parking area, not verified exact 2013 filming position or current operation, and not the Coors Boulevard #2 branch. The official Dead Horse Ranch link instead points to an Arizona state park, while the fan coordinate and similarly named New Mexico ranch listing also differ; the private matanza site remains unresolved and excluded. Do not enter private or culturally restricted areas without permission.
 
+- Laos (S09E03): [Phosy Market](https://www.explorepartsunknown.com/laos/episode-intel-from-laos/) is explicitly named in the official guide; the mapped market area is not an exact noodle stall. The historic Villa Ban Lao Hotel meal is named in the [2017 Eater episode recap](https://www.eater.com/2017/5/14/15634456/anthony-bourdain-parts-unknown-laos-recap); [Vientiane Times](https://vientianetimes.org.la/freeContent/FreeConten2023_Mybanlao45.php) corroborates transformation of the same hotel property into MyBanLao after 2018. UXO visitor-center and Mekong Khem Kong exact filmed venue identities remain unresolved; do not substitute unrelated visitor centers or street pins.
+
 ## Coverage
 
 | Season | Points in this snapshot |
@@ -117,7 +119,7 @@ The audit considers the episode-specific eating lists and other distinguishable 
 | 6 | 35 |
 | 7 | 48 |
 | 8 | 47 |
-| 9 | 38 |
+| 9 | 39 |
 | 10 | 44 |
 | 11 | 36 |
 | 12 | 24 |
