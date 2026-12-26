@@ -226,6 +226,28 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -118.304955,
+          34.057934
+        ]
+      },
+      "properties": {
+        "id": "S01-013",
+        "season": 1,
+        "name": "Dong Il Jang Restaurant (historical site)",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
+        "coordinate_status": "external_public_historical_property_coordinate_approximate",
+        "match_status": "official_episode_historical_venue_permanently_closed",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=34.057934%2C-118.304955",
+        "episode": "S01E02",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/koreatown-la/episode-facts/",
+        "coordinate_evidence_url": "https://www.blufmi.com/restaurant.php?id=1EAA9A2D88314795"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -118.291427,
           34.066848
         ]
@@ -241,6 +263,28 @@
         "episode": "S01E02",
         "episode_evidence_url": "https://www.explorepartsunknown.com/koreatown-la/episode-facts/",
         "coordinate_evidence_url": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.304604,
+          34.069332
+        ]
+      },
+      "properties": {
+        "id": "S01-018",
+        "season": 1,
+        "name": "Swadesh Restaurant and Grocery Store (historical site)",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
+        "coordinate_status": "external_public_historical_property_coordinate_approximate",
+        "match_status": "official_episode_historical_venue_current_operation_unconfirmed",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=34.069332%2C-118.304604",
+        "episode": "S01E02",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/koreatown-la/episode-facts/",
+        "coordinate_evidence_url": "https://www.blufmi.com/restaurant.php?id=63B3ECF81C58D896"
       }
     },
     {
@@ -945,6 +989,50 @@
         "episode": "",
         "episode_evidence_url": "",
         "coordinate_evidence_url": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.022441,
+          -12.081916
+        ]
+      },
+      "properties": {
+        "id": "S01-062",
+        "season": 1,
+        "name": "Chez Wong (historical restaurant)",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
+        "coordinate_status": "external_public_historical_property_coordinate_approximate",
+        "match_status": "official_episode_historical_venue_current_operation_unconfirmed",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=-12.081916%2C-77.022441",
+        "episode": "S01E07",
+        "episode_evidence_url": "https://explorepartsunknown.com/peru/eat-like-bourdain-peru/",
+        "coordinate_evidence_url": "https://www.myguideperu.com/restaurants/chez-wong"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.02663,
+          -12.12878
+        ]
+      },
+      "properties": {
+        "id": "S01-063",
+        "season": 1,
+        "name": "Ámaz Restaurante (historical site)",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
+        "coordinate_status": "external_public_historical_property_coordinate_approximate",
+        "match_status": "official_episode_historical_venue_current_operation_unconfirmed",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=-12.12878%2C-77.02663",
+        "episode": "S01E07",
+        "episode_evidence_url": "https://explorepartsunknown.com/peru/eat-like-bourdain-peru/",
+        "coordinate_evidence_url": "https://peru.worldplaces.me/es/view-place/22071470-amaz-restaurante.html"
       }
     },
     {
@@ -1935,6 +2023,28 @@
         "episode": "",
         "episode_evidence_url": "",
         "coordinate_evidence_url": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.03503,
+          -26.19429
+        ]
+      },
+      "properties": {
+        "id": "S02-047",
+        "season": 2,
+        "name": "Neighbourgoods Market (historical market site; later The Playground)",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
+        "coordinate_status": "external_public_historical_property_coordinate_approximate",
+        "match_status": "official_episode_historical_venue_current_operation_unconfirmed",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=-26.19429%2C28.03503",
+        "episode": "S02E06",
+        "episode_evidence_url": "https://explorepartsunknown.com/south-africa/eat-like-bourdain-14/",
+        "coordinate_evidence_url": "https://mapcarta.com/N767536452"
       }
     },
     {
@@ -5917,6 +6027,28 @@
         "episode": "S06E01",
         "episode_evidence_url": "https://www.explorepartsunknown.com/cuba/bourdain-restaurants-food-cuba/",
         "coordinate_evidence_url": "https://mapcarta.com/N604126296"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          127.9173125,
+          26.4534375
+        ]
+      },
+      "properties": {
+        "id": "S06-X002",
+        "season": 6,
+        "name": "King Tacos (Kin Main Store)",
+        "source_map": "https://www.explorepartsunknown.com/okinawa/episode-intel-from-okinawa/",
+        "coordinate_status": "external_public_venue_coordinate_approximate",
+        "match_status": "official_episode_public_venue_address_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=26.4534375%2C127.9173125",
+        "episode": "S06E03",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/okinawa/episode-intel-from-okinawa/",
+        "coordinate_evidence_url": "https://en.japantravel.com/okinawa/king-tacos-in-kin-town/70790"
       }
     },
     {
