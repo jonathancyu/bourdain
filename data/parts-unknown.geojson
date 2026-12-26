@@ -5308,21 +5308,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -156.849144,
-          21.054354
+          -157.8026036,
+          21.2843215
         ]
       },
       "properties": {
-        "id": "S05-047",
+        "id": "S05-044",
         "season": 5,
-        "name": "Keawanui Fishpond",
+        "name": "Town (historical restaurant property)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=21.054354%2C-156.849144",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "external_public_historical_property_coordinate_approximate",
+        "match_status": "official_episode_historical_venue_permanently_closed",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=21.2843215%2C-157.8026036",
+        "episode": "S05E07",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/hawaii/episode-intel-from-hawaii/",
+        "coordinate_evidence_url": "https://www.google.com/maps/place/3435+Waialae+Ave,+Honolulu,+HI+96816/@21.2843265,-157.8051785,17z/data=!3m1!4b1!4m6!3m5!1s0x7c006d7bd1c6f375:0xa65b0dc3e0376cc1!8m2!3d21.2843215!4d-157.8026036!16s%2Fg%2F11b8v4rrzk?entry=ttu"
       }
     },
     {
@@ -5330,8 +5330,74 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -156.49969,
-          20.892396
+          -157.8842555,
+          21.3224067
+        ]
+      },
+      "properties": {
+        "id": "S05-045",
+        "season": 5,
+        "name": "Ethel’s Grill (historical former restaurant storefront)",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
+        "coordinate_status": "external_public_historical_property_coordinate_approximate",
+        "match_status": "official_episode_historical_venue_permanently_closed",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=21.3224067%2C-157.8842555",
+        "episode": "S05E07",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/hawaii/episode-intel-from-hawaii/",
+        "coordinate_evidence_url": "https://www.google.com/maps/place/232+Kalihi+St,+Honolulu,+HI+96819/@21.3224116,-157.8891264,17z/data=!3m1!4b1!4m6!3m5!1s0x7c006e5cdbe77389:0x12309553d421fbeb!8m2!3d21.3224067!4d-157.8842555!16s%2Fg%2F11bw41ybjc?entry=ttu"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -156.8519354,
+          21.0482975
+        ]
+      },
+      "properties": {
+        "id": "S05-046",
+        "season": 5,
+        "name": "Kalaeloa Harbor (Molokai bay; scene unverified)",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
+        "coordinate_status": "external_public_area_coordinate_approximate",
+        "match_status": "public_geographic_area_matched_episode_visit_unverified",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=21.0482975%2C-156.8519354",
+        "episode": "",
+        "episode_evidence_url": "",
+        "coordinate_evidence_url": "https://edits.nationalmap.gov/apps/gaz-domestic/public/summary/359987"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -156.85021,
+          21.05467
+        ]
+      },
+      "properties": {
+        "id": "S05-047",
+        "season": 5,
+        "name": "Keawanui Fishpond (cultural landmark; private property, no access without permission)",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
+        "coordinate_status": "external_public_landmark_area_coordinate_approximate",
+        "match_status": "official_episode_named_landmark_exact_meal_position_unverified_private_access",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=21.05467%2C-156.85021",
+        "episode": "S05E07",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/hawaii/episode-intel-from-hawaii/",
+        "coordinate_evidence_url": "https://mapcarta.com/24043896"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -156.4996937,
+          20.8924017
         ]
       },
       "properties": {
@@ -5339,12 +5405,12 @@
         "season": 5,
         "name": "Tasty Crust Restaurant",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=20.892396%2C-156.49969",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "external_public_property_coordinate_approximate",
+        "match_status": "official_episode_named_venue_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=20.8924017%2C-156.4996937",
+        "episode": "S05E07",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/hawaii/episode-intel-from-hawaii/",
+        "coordinate_evidence_url": "https://www.merchantcircle.com/tasty-crust-restaurant-wailuku-hi"
       }
     },
     {
