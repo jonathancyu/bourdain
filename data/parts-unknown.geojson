@@ -5220,21 +5220,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -74.106247,
-          39.75762
+          -74.1083092,
+          39.7533573
         ]
       },
       "properties": {
         "id": "S05-033",
         "season": 5,
-        "name": "Barnegat Light",
+        "name": "Barnegat Light (borough area, not exact scene)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=39.75762%2C-74.106247",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "external_public_area_coordinate_approximate",
+        "match_status": "episode_locality_confirmed_exact_scene_unverified",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=39.7533573%2C-74.1083092",
+        "episode": "S05E06",
+        "episode_evidence_url": "https://asburyparksun.com/bourdain-in-asbury-airs-sunday/",
+        "coordinate_evidence_url": "https://edits.nationalmap.gov/apps/gaz-domestic/public/search/names/885148"
       }
     },
     {
@@ -5315,10 +5315,10 @@
       "properties": {
         "id": "S05-037",
         "season": 5,
-        "name": "Borgata",
+        "name": "Borgata (fan-map lead; episode visit unverified)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
         "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
+        "match_status": "public_place_name_and_locality_matched_episode_visit_unverified",
         "google_maps_url": "https://www.google.com/maps/search/?api=1&query=39.378321%2C-74.435267",
         "episode": "",
         "episode_evidence_url": "",
@@ -5719,6 +5719,72 @@
         "episode": "S05E01",
         "episode_evidence_url": "https://www.foodrepublic.com/2015/04/27/what-its-like-to-film-anthony-bourdains-parts-unknown-in-korea-soju-consumed/",
         "coordinate_evidence_url": "https://ko.findby.co.kr/details/06123-116802102001-st-652b05bb8c641f9e38859205"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.99983,
+          40.22087
+        ]
+      },
+      "properties": {
+        "id": "S05-X004",
+        "season": 5,
+        "name": "Silverball Retro Arcade (1000 Ocean Ave, Asbury Park)",
+        "source_map": "https://www.explorepartsunknown.com/new-jersey/southside-johnnys-asbury-park/",
+        "coordinate_status": "external_public_property_coordinate_approximate",
+        "match_status": "official_episode_participant_confirms_visit",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=40.22087%2C-73.99983",
+        "episode": "S05E06",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/new-jersey/southside-johnnys-asbury-park/",
+        "coordinate_evidence_url": "https://mapcarta.com/N2717863651"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.51159,
+          39.32084
+        ]
+      },
+      "properties": {
+        "id": "S05-X005",
+        "season": 5,
+        "name": "Lucy the Elephant (episode appearance reported; host visit unverified)",
+        "source_map": "https://patch.com/new-jersey/galloway/new-jersey-display-cnn-sunday-night-0",
+        "coordinate_status": "external_public_property_coordinate_approximate",
+        "match_status": "contemporary_episode_appearance_reported_host_visit_unverified",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=39.32084%2C-74.51159",
+        "episode": "S05E06",
+        "episode_evidence_url": "https://patch.com/new-jersey/galloway/new-jersey-display-cnn-sunday-night-0",
+        "coordinate_evidence_url": "https://mapcarta.com/W1352096419"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.2026,
+          39.6616
+        ]
+      },
+      "properties": {
+        "id": "S05-X006",
+        "season": 5,
+        "name": "Manahawkin Bay Bridge (episode appearance reported; bridge area)",
+        "source_map": "https://patch.com/new-jersey/galloway/new-jersey-display-cnn-sunday-night-0",
+        "coordinate_status": "external_public_area_coordinate_approximate",
+        "match_status": "contemporary_episode_appearance_reported_exact_scene_unverified",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=39.6616%2C-74.2026",
+        "episode": "S05E06",
+        "episode_evidence_url": "https://patch.com/new-jersey/galloway/new-jersey-display-cnn-sunday-night-0",
+        "coordinate_evidence_url": "https://latitude.to/articles-by-country/us/united-states/150447/manahawkin-bay-bridge"
       }
     },
     {
