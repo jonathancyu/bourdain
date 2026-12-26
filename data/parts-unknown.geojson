@@ -8124,21 +8124,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -95.514082,
-          29.723379
+          -95.4985529,
+          29.7293513
         ]
       },
       "properties": {
         "id": "S08-033",
         "season": 8,
-        "name": "Margaret Long Wisdom High School",
+        "name": "Margaret Long Wisdom High School (former Lee High, public campus; not visitor attraction)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=29.723379%2C-95.514082",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "external_school_campus_area_approximate",
+        "match_status": "official_episode_named_school_campus_not_visitor_attraction",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=29.7293513%2C-95.4985529",
+        "episode": "S08E05",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/houston/eat-like-bourdain-houston/",
+        "coordinate_evidence_url": "https://mapcarta.com/W147080378"
       }
     },
     {
@@ -8146,21 +8146,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -95.420959,
-          29.876975
+          -95.421059,
+          29.876957
         ]
       },
       "properties": {
         "id": "S08-035",
         "season": 8,
-        "name": "Burns Original BBQ",
+        "name": "Burns Original BBQ (8307 De Priest St, Acres Homes)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=29.876975%2C-95.420959",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "external_public_property_coordinate_approximate",
+        "match_status": "official_episode_named_venue_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=29.876957%2C-95.421059",
+        "episode": "S08E05",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/houston/eat-like-bourdain-houston/",
+        "coordinate_evidence_url": "https://blufmi.com/restaurant.php?id=C223C6C8E0BB9EC7"
       }
     },
     {
@@ -8175,13 +8175,13 @@
       "properties": {
         "id": "S08-036",
         "season": 8,
-        "name": "The Point",
+        "name": "The Point (608 First St, Palacios; menu changed)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
         "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
+        "match_status": "official_episode_named_exact_address_coordinate_pending",
         "google_maps_url": "https://www.google.com/maps/search/?api=1&query=28.705469%2C-96.210238",
-        "episode": "",
-        "episode_evidence_url": "",
+        "episode": "S08E05",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/houston/eat-like-bourdain-houston/",
         "coordinate_evidence_url": ""
       }
     },
@@ -8190,21 +8190,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -95.402002,
-          29.746827
+          -95.401978,
+          29.746861
         ]
       },
       "properties": {
         "id": "S08-038",
         "season": 8,
-        "name": "La Guadalupana Bakery & Cafe",
+        "name": "La Guadalupana Bakery & Cafe (2109 Dunlavy St)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=29.746827%2C-95.402002",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "external_public_property_coordinate_approximate",
+        "match_status": "contemporary_reporting_episode_venue_confirmed",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=29.746861%2C-95.401978",
+        "episode": "S08E05",
+        "episode_evidence_url": "https://www.chron.com/food/article/la-guadalupana-houston-montrose-17412953.php",
+        "coordinate_evidence_url": "https://blufmi.com/restaurant.php?id=9733A7531893FFD7"
       }
     },
     {
@@ -8212,21 +8212,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -95.443323,
-          29.665014
+          -95.395529,
+          29.737952
         ]
       },
       "properties": {
         "id": "S08-039",
         "season": 8,
-        "name": "Plant It Forward (Warehouse)",
+        "name": "Plant It Forward Montrose Farm (1318 Sul Ross St, University of St Thomas; not warehouse)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=29.665014%2C-95.443323",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "external_public_farm_area_coordinate_approximate",
+        "match_status": "contemporary_filming_reporting_specific_site_corrected",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=29.737952%2C-95.395529",
+        "episode": "S08E05",
+        "episode_evidence_url": "https://houston.culturemap.com/06-06-16-anthony-bourdain-dines-at-montrose-farm-plant-it-forward/?rebelltitem=1",
+        "coordinate_evidence_url": "https://sitecity.org/b/plant-it-forward-farms-4-houston"
       }
     },
     {
@@ -8630,21 +8630,43 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -95.50043,
-          29.71652
+          -95.500809,
+          29.716766
         ]
       },
       "properties": {
         "id": "S08-X001",
         "season": 8,
-        "name": "Himalaya Restaurant & Catering",
+        "name": "Himalaya Restaurant & Catering (6652 Southwest Freeway; original broadcast)",
         "source_map": "https://www.explorepartsunknown.com/houston/eat-like-bourdain-houston/",
-        "coordinate_status": "external_public_venue_coordinate",
-        "match_status": "official_episode_named_venue_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=29.71652%2C-95.50043",
-        "episode": "",
+        "coordinate_status": "external_public_property_coordinate_approximate",
+        "match_status": "official_episode_original_broadcast_scene_removed_from_some_streaming_edits",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=29.716766%2C-95.500809",
+        "episode": "S08E05",
         "episode_evidence_url": "https://www.explorepartsunknown.com/houston/eat-like-bourdain-houston/",
-        "coordinate_evidence_url": "https://usa.worldplaces.me/places-in-houston/49683646-himalaya-restaurant-and-catering.html"
+        "coordinate_evidence_url": "https://www.asianrestaurantmonth.com/item/himalaya/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -95.50067,
+          29.72202
+        ]
+      },
+      "properties": {
+        "id": "S08-X002",
+        "season": 8,
+        "name": "Keemat Grocers (5601 Hillcroft; original broadcast)",
+        "source_map": "https://houston.eater.com/2016/10/30/13473488/anthony-bourdain-parts-unknown-houston-episode-recap",
+        "coordinate_status": "external_public_property_coordinate_approximate",
+        "match_status": "contemporary_original_broadcast_scene_removed_from_some_streaming_edits",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=29.72202%2C-95.50067",
+        "episode": "S08E05",
+        "episode_evidence_url": "https://houston.eater.com/2016/10/30/13473488/anthony-bourdain-parts-unknown-houston-episode-recap",
+        "coordinate_evidence_url": "https://mapcarta.com/N8836399684"
       }
     },
     {
