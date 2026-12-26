@@ -2,7 +2,7 @@
 
 A work-in-progress, importable index of public places appearing in Anthony Bourdain: Parts Unknown. This is an independent fan project, not an official show resource.
 
-**Current snapshot (December 26, 2026): 539 public map points across all 12 seasons. First search pass and initial audit of all 93 official destination guides complete; 46 missing or misidentified source references have been identified. Corrections and historical location verification are in progress.** A map match is not independent proof that Bourdain visited the exact point. The collection includes public restaurants, markets, hotels, bars, cultural sites and geographic references, not just restaurants.
+**Current snapshot (December 26, 2026): 540 public map points across all 12 seasons. First search pass and initial audit of all 93 official destination guides complete; 46 missing or misidentified source references have been identified. Corrections and historical location verification are in progress.** A map match is not independent proof that Bourdain visited the exact point. The collection includes public restaurants, markets, hotels, bars, cultural sites and geographic references, not just restaurants.
 
 ## Download & import
 
@@ -136,6 +136,8 @@ The audit considers the episode-specific eating lists and other distinguishable 
 
 - Tokyo follow-up (S02E07): [the official guide](https://www.explorepartsunknown.com/tokyo/eat-like-bourdain-tokyo/) directly [links Bar Albatross at Omoide Yokocho](https://goo.gl/maps/jjBi423tuVw), not the Golden Gai sister bar. Guide's written 1-2-3 Nishi-Shinjuku conflicts with the linked exact venue; [operator](https://www.alba-s.com/shop-2-2/) and [2014 Time Out](https://www.timeout.com/tokyo/bars-and-pubs/albatross) confirm 1-2-11, and independent [directory coordinates](https://www.tokuinfo.com/gourmet/13/5/gaaambkeom.htm) corroborate the property. Daitoryo is the main shop at 6-10-14 Ueno, not the 6-13-2 branch; [operator](https://daitoryo.jp/) and [Mapion](https://www.mapion.co.jp/phonebook/M01001/13106/21331808462/) establish exact identity and mapped location. Mahakala at 1-17-5 Aobadai, Maison Aoba 102, is confirmed by its [operator](https://www.mahakala-nakameguro.com/) and [Mapion](https://www.mapion.co.jp/phonebook/M01015/13110/21399222385/). All three episode-linked properties are independently mapped, with approximate business coordinates rather than surveyed entrance points.
 
+- Seattle (Season 10): the [official episode guide](https://www.explorepartsunknown.com/seattle/eat-like-bourdain-7/) links the following properties exactly. **Mamnoon** at 1508 Melrose Avenue is historical; [the operator](https://www.mamnoonrestaurant.com/mamnoon) independently confirms the 2017 appearance and [Seattle Met](https://www.seattlemet.com/eat-and-drink/2025/08/mamnoon-closing) reports its September 14, 2025 final service. The [historical OSM property reference](https://poiexplorer.com/north-america/united-states/washington/king-county/seattle/capitol-hill/food/mamnoon-w301780579) is not the later Mamnoon Street. **Revel**'s original Fremont address was 403 N 36th Street; it moved to South Lake Union while the site was redeveloped, then [returned to the rebuilt 401 N 36th property in 2020](https://www.seattlemet.com/eat-and-drink/2020/01/revel-returns-to-fremont). The [operator lists its last service as December 20, 2026](https://www.revelseattle.com/); the point identifies the site, not the original dining room or a currently operating restaurant. Pacific Inn Pub, 3501 Stone Way N, is corroborated by the [city historical record](https://web.seattle.gov/DPD/HistoricalSite/QueryResult.aspx?ID=1283399544) and [Overture Maps-based directory coordinate](https://directindex.org/r/pacinnpub.com). Taylor Shellfish's Pioneer Square branch at 410 Occidental Ave S is corroborated by [the operator](https://www.taylorshellfishfarms.com/locations/pioneer-square) and [2014 opening report](https://seattle.eater.com/2014/7/22/6182983/taylor-shellfish-oyster-bar-opens-today-in-pioneer-square); original coordinate not independently surveyed. Further Seattle guide stops remain under review.
+
 ## Coverage
 
 | Season | Points in this snapshot |
@@ -149,7 +151,7 @@ The audit considers the episode-specific eating lists and other distinguishable 
 | 7 | 49 |
 | 8 | 47 |
 | 9 | 41 |
-| 10 | 45 |
+| 10 | 46 |
 | 11 | 38 |
 | 12 | 25 |
 
