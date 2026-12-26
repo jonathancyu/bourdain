@@ -2294,21 +2294,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -83.028669,
-          42.379401
+          -83.027528,
+          42.378333
         ]
       },
       "properties": {
         "id": "S02-055",
         "season": 2,
-        "name": "Packard Automotive Plant",
+        "name": "Packard Automotive Plant (historic area; nonpublic)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=42.379401%2C-83.028669",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "external_regulatory_site_coordinate_approximate_nonpublic_do_not_enter",
+        "match_status": "official_episode_named_historical_area_not_exact_scene",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=42.378333%2C-83.027528",
+        "episode": "S02E08",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/detroit/bourdain-off-the-cuff-detroit/",
+        "coordinate_evidence_url": "https://cumulis.epa.gov/supercpad/CurSites/csitinfo.cfm?id=0510528"
       }
     },
     {
@@ -2316,8 +2316,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -83.101735,
-          42.317968
+          -83.1017346,
+          42.3179685
         ]
       },
       "properties": {
@@ -2325,12 +2325,12 @@
         "season": 2,
         "name": "Duly's Place Coney Island",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=42.317968%2C-83.101735",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "external_public_property_coordinate_approximate",
+        "match_status": "official_episode_named_venue_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=42.3179685%2C-83.1017346",
+        "episode": "S02E08",
+        "episode_evidence_url": "https://explorepartsunknown.com/detroit/eat-like-bourdain-detroit/",
+        "coordinate_evidence_url": "https://everafterinthewoods.com/this-michigan-coney-island-makes-chili-dogs-the-star-of-the-menu/"
       }
     },
     {
@@ -2338,8 +2338,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -83.03769,
-          42.348386
+          -83.0376979,
+          42.3483913
         ]
       },
       "properties": {
@@ -2347,12 +2347,12 @@
         "season": 2,
         "name": "Cutters Bar & Grill",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=42.348386%2C-83.03769",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "external_public_property_coordinate_approximate",
+        "match_status": "official_episode_named_venue_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=42.3483913%2C-83.0376979",
+        "episode": "S02E08",
+        "episode_evidence_url": "https://explorepartsunknown.com/detroit/eat-like-bourdain-detroit/",
+        "coordinate_evidence_url": "https://www.google.com/maps/place/Cutter's+Bar+%26+Grill/data=!4m6!3m5!1s0x8824d2d7bdffbe53:0xbaf4cc215ebe2f70!8m2!3d42.3483913!4d-83.0376979!16s%2Fg%2F1thcszf1"
       }
     },
     {
@@ -2382,21 +2382,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -83.036307,
-          42.375526
+          -83.0363342,
+          42.3754987
         ]
       },
       "properties": {
         "id": "S02-061",
         "season": 2,
-        "name": "Engine 23 Squad 3",
+        "name": "Squad 3 Fire Hall / Engine 23 (institutional reference; no unauthorized entry)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=42.375526%2C-83.036307",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "external_public_institutional_property_coordinate_approximate_not_visitor_attraction",
+        "match_status": "official_episode_named_institution_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=42.3754987%2C-83.0363342",
+        "episode": "S02E08",
+        "episode_evidence_url": "https://explorepartsunknown.com/detroit/eat-like-bourdain-detroit/",
+        "coordinate_evidence_url": "https://www.google.com/maps/place/Engine+23+Squad+3,+East+Grand+Boulevard,+Detroit,+MI/data=!4m5!3m4!1s0x8824d301dffcaf91:0x12624a1b79a53f90!8m2!3d42.3754987!4d-83.0363342"
       }
     },
     {
@@ -2404,21 +2404,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -83.116526,
-          42.32478
+          -83.1164493,
+          42.3248059
         ]
       },
       "properties": {
         "id": "S02-063",
         "season": 2,
-        "name": "Pupuseria Y Restaurante Salvadoreno",
+        "name": "Pupuseria y Restaurante Salvadoreño (guide reference; filming site disputed)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=42.32478%2C-83.116526",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "external_public_restaurant_coordinate_approximate",
+        "match_status": "official_guide_address_matched_filming_room_disputed",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=42.3248059%2C-83.1164493",
+        "episode": "S02E08",
+        "episode_evidence_url": "https://explorepartsunknown.com/detroit/eat-like-bourdain-detroit/",
+        "coordinate_evidence_url": "https://www.google.com/maps/place/Pupuseria+Y+Restaurante+Salvadoreno/data=!4m6!3m5!1s0x883b32e756148f67:0xf61b9cc8c8aa310a!8m2!3d42.3248059!4d-83.1164493!16s%2Fg%2F1vppt5m9"
       }
     },
     {
