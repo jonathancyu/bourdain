@@ -10280,21 +10280,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -122.355018,
-          47.692278
+          -122.355009,
+          47.6922669
         ]
       },
       "properties": {
         "id": "S10-055",
         "season": 10,
-        "name": "North Star Diner & Shanghai Room",
+        "name": "North Star Diner & Shanghai Room (8580 Greenwood Ave N)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=47.692278%2C-122.355018",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "external_public_property_coordinate_approximate",
+        "match_status": "official_episode_named_venue_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=47.6922669%2C-122.355009",
+        "episode": "Season 10 Seattle",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/seattle/eat-like-bourdain-7/",
+        "coordinate_evidence_url": "https://directindex.org/r/northstardiner.com"
       }
     },
     {
@@ -10302,21 +10302,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -122.387367,
-          47.668547
+          -122.38747051,
+          47.66854897
         ]
       },
       "properties": {
         "id": "S10-056",
         "season": 10,
-        "name": "Ocho",
+        "name": "Ocho (2325 NW Market St)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=47.668547%2C-122.387367",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "external_public_property_coordinate_approximate",
+        "match_status": "official_episode_named_venue_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=47.66854897%2C-122.38747051",
+        "episode": "Season 10 Seattle",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/seattle/eat-like-bourdain-7/",
+        "coordinate_evidence_url": "https://directindex.org/r/ochoseattle.com/developers"
       }
     },
     {
