@@ -2,7 +2,7 @@
 
 A work-in-progress, importable index of public places appearing in Anthony Bourdain: Parts Unknown. This is an independent fan project, not an official show resource.
 
-**Current snapshot (December 26, 2026): 523 public map points across all 12 seasons. First search pass and initial audit of all 93 official destination guides complete; 46 missing or misidentified source references have been identified. Corrections and historical location verification are in progress.** A map match is not independent proof that Bourdain visited the exact point. The collection includes public restaurants, markets, hotels, bars, cultural sites and geographic references, not just restaurants.
+**Current snapshot (December 26, 2026): 526 public map points across all 12 seasons. First search pass and initial audit of all 93 official destination guides complete; 46 missing or misidentified source references have been identified. Corrections and historical location verification are in progress.** A map match is not independent proof that Bourdain visited the exact point. The collection includes public restaurants, markets, hotels, bars, cultural sites and geographic references, not just restaurants.
 
 ## Download & import
 
@@ -103,12 +103,14 @@ The audit considers the episode-specific eating lists and other distinguishable 
 
 - Hawaii (S05E07): all three restaurant venues named in the [official episode guide](https://www.explorepartsunknown.com/hawaii/episode-intel-from-hawaii/) now have independently mapped properties: Town at 3435 Waialae Avenue (closed [November 21, 2020](https://www.bizjournals.com/pacific/news/2020/11/03/ed-kenneys-town-restaurant-to-permanently-close.html)); Ethel’s Grill at 232 Kalihi Street ([closed November 2024](https://www.honolulumagazine.com/ethels-grill-why-it-closed/)); and [Tasty Crust](https://www.tastycrustrestaurant.com/contact) at 1770 Mill Street. Keawanui Fishpond is a [national historic landmark](https://home.nps.gov/places/hokukano-ualapue-complex.htm) and cultural reference, not the exact meal position; [state tourism guidance](https://media.gohawaii.com/molokai/media-support/media-tips) states the land is private and permission is required. The source-map Kalaeloa Harbor is the [USGS-confirmed bay in southeast Molokai](https://edits.nationalmap.gov/apps/gaz-domestic/public/summary/359987), not Kaunakakai Harbor or Oahu’s port; the episode scene itself remains unverified, so the location is explicitly a geographic candidate, not a confirmed filming site. Private residences remain excluded.
 
+- New Mexico (S02E03): the [official episode guide](https://www.explorepartsunknown.com/new-mexico/eat-like-bourdain-new-mexico/) directly links Five & Dime General Store, Horseman's Haven Cafe, Ladrón Peak (landscape only) and Zia Pueblo (locality only; private family meal location excluded). El Taco Loco #1 is independently reported at 100 Cagua Drive NE by the [Albuquerque Journal](https://www.abqjournal.com/news/whats-on-the-menu-in-the-international-district-10-restaurants-around-expo-new-mexico/440631) and [Roadtrippers](https://maps.roadtrippers.com/us/albuquerque-nm/food-drink/el-taco-loco-albuquerque-nm). This is an approximate mobile vendor parking area, not verified exact 2013 filming position or current operation, and not the Coors Boulevard #2 branch. The official Dead Horse Ranch link instead points to an Arizona state park, while the fan coordinate and similarly named New Mexico ranch listing also differ; the private matanza site remains unresolved and excluded. Do not enter private or culturally restricted areas without permission.
+
 ## Coverage
 
 | Season | Points in this snapshot |
 |---:|---:|
 | 1 | 59 |
-| 2 | 51 |
+| 2 | 54 |
 | 3 | 47 |
 | 4 | 50 |
 | 5 | 44 |
