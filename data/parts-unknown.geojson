@@ -12304,21 +12304,43 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -4.820184,
-          43.235444
+          -5.7719735,
+          43.2528388
+        ]
+      },
+      "properties": {
+        "id": "S12-006",
+        "season": 12,
+        "name": "Ca’Laura (Plaza San Juan 2/4, Mieres)",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
+        "coordinate_status": "external_public_venue_coordinate",
+        "match_status": "official_episode_named_venue_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=43.2528388%2C-5.7719735",
+        "episode": "S12E02",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/asturias/eat-like-bourdain-asturias/",
+        "coordinate_evidence_url": "https://restaurantguru.com/amp/CaLaura-Mieres-del-Camino"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.82018,
+          43.23547
         ]
       },
       "properties": {
         "id": "S12-007",
         "season": 12,
-        "name": "Bar Guillermina",
+        "name": "Casa Guillermina (Bulnes)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=43.235444%2C-4.820184",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "external_public_venue_coordinate",
+        "match_status": "official_episode_named_venue_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=43.23547%2C-4.82018",
+        "episode": "S12E02",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/asturias/eat-like-bourdain-asturias/",
+        "coordinate_evidence_url": "https://mapcarta.com/es/N2386758498"
       }
     },
     {
@@ -12326,21 +12348,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -5.922346,
-          43.559939
+          -5.92255,
+          43.56011
         ]
       },
       "properties": {
         "id": "S12-008",
         "season": 12,
-        "name": "Casa Lin",
+        "name": "Casa Lin (Avenida de los Telares 3, Avilés)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=43.559939%2C-5.922346",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "external_public_venue_coordinate",
+        "match_status": "official_episode_named_venue_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=43.56011%2C-5.92255",
+        "episode": "S12E02",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/asturias/eat-like-bourdain-asturias/",
+        "coordinate_evidence_url": "https://mapcarta.com/es/N6071482385"
       }
     },
     {
@@ -12348,21 +12370,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -5.647059,
+          -5.647081,
           43.539591
         ]
       },
       "properties": {
         "id": "S12-010",
         "season": 12,
-        "name": "Sidrería Asturias",
+        "name": "Sidrería Asturias (Aquilino Hurlé 36, Gijón)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=43.539591%2C-5.647059",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "external_public_venue_coordinate",
+        "match_status": "official_episode_named_venue_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=43.539591%2C-5.647081",
+        "episode": "S12E02",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/asturias/eat-like-bourdain-asturias/",
+        "coordinate_evidence_url": "https://www.myguideasturias.com/restaurants/sidreria-asturias"
       }
     },
     {
@@ -12370,21 +12392,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -5.524382,
-          43.457927
+          -5.5242,
+          43.45789
         ]
       },
       "properties": {
         "id": "S12-011",
         "season": 12,
-        "name": "Casa Eladia",
+        "name": "Casa Eladia (Piñera, Rozaes, Villaviciosa)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=43.457927%2C-5.524382",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "external_public_venue_coordinate",
+        "match_status": "official_episode_named_venue_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=43.45789%2C-5.5242",
+        "episode": "S12E02",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/asturias/eat-like-bourdain-asturias/",
+        "coordinate_evidence_url": "https://mapcarta.com/N8948526975"
       }
     },
     {
@@ -12392,21 +12414,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -5.134138,
-          43.47931
+          -5.13421,
+          43.47937
         ]
       },
       "properties": {
         "id": "S12-012",
         "season": 12,
-        "name": "Restaurante Güeyu Mar",
+        "name": "Güeyu Mar (Playa de Vega 84; episode visit unconfirmed)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=43.47931%2C-5.134138",
+        "coordinate_status": "external_public_property_coordinate_approximate",
+        "match_status": "fan_map_named_venue_episode_visit_unconfirmed",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=43.47937%2C-5.13421",
         "episode": "",
         "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_evidence_url": "https://mapcarta.com/W333580603"
       }
     },
     {
