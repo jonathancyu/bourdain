@@ -2,7 +2,7 @@
 
 A work-in-progress, importable index of public places appearing in Anthony Bourdain: Parts Unknown. This is an independent fan project, not an official show resource.
 
-**Current snapshot (December 26, 2026): 562 public map points across all 12 seasons. First search pass and initial audit of all 93 official destination guides complete; 46 missing or misidentified source references have been identified. Corrections and historical location verification are in progress.** A map match is not independent proof that Bourdain visited the exact point. The collection includes public restaurants, markets, hotels, bars, cultural sites and geographic references, not just restaurants.
+**Current snapshot (December 26, 2026): 565 public map points across all 12 seasons. First search pass and initial audit of all 93 official destination guides complete; 46 missing or misidentified source references have been identified. Corrections and historical location verification are in progress.** A map match is not independent proof that Bourdain visited the exact point. The collection includes public restaurants, markets, hotels, bars, cultural sites and geographic references, not just restaurants.
 
 ## Download & import
 
@@ -164,6 +164,8 @@ The audit considers the episode-specific eating lists and other distinguishable 
 
 - Québec (S01E04): all six public businesses listed in the [official episode guide](https://www.explorepartsunknown.com/quebec/episode-intel-from-quebec/) now have an independent location reference. Le Continental (26 Rue Saint-Louis), L’Affaire est Ketchup (46 Rue Saint-Joseph Est), Wilensky’s (34 Avenue Fairmount Ouest), Liverpool House (2501 Rue Notre-Dame Ouest), and the Mirabel sugar shack Cabane à Sucre Au Pied de Cochon (11382 Rang de la Fresnière) have property-level corroboration from Wikivoyage, OpenStreetMap-derived listings, and the [cheese supplier’s mapped venue](https://missiska.com/points-de-vente/25/laurentides/mirabel/cabane-sucre-au-pied-de-cochon). Joe Beef (2491 Rue Notre-Dame Ouest) is an additional **guide-listed association**, not independently established as an on-camera dining stop; the episode follows its chefs and the guide lists the restaurant, but the original fan catalog omits it. It is classified separately from the five explicitly meal-described eateries. Coordinates are approximate. OpenStreetMap contributors: [ODbL attribution](https://www.openstreetmap.org/copyright).
 
+- Jamaica (S04E08): [official guide](https://www.explorepartsunknown.com/jamaica/episode-intel-from-jamaica/) identifies Piggy’s Jerk Centre, Chris’s Cook Shop, Cynthia’s on Winnifred Beach, Dr. Hoe Rum Bar and GoldenEye. **Piggy’s** was [destroyed by fire in 2019](https://www.jamaicaobserver.com/2019/09/27/piggys-up-in-smoke/) at Skill Corner, then [rebuilt and reopened in 2021](https://www.jamaicaobserver.com/2021/04/05/piggys-jerk-centre-reopens-with-support-from-james-bond/); the [mapped restaurant building](https://mapcarta.com/W1286947219) now replaces the erroneous fan coordinate, not a claim the original structure survives. **Trident Castle** (not the separate Trident Hotel 640 m away) is confirmed by [contemporary filming coverage](https://www.foodrepublic.com/2014/11/14/want-to-dine-in-a-jamaican-castle-like-bourdain-jon-baker-can-hook-you-up/) and [mapped castle building](https://mapcarta.com/W314245561). The [GoldenEye hotel point](https://mapcarta.com/N7058924571) represents the estate, not the exact filming spot. Cynthia’s [public directory plus code](https://es.restaurantguru.com/Cynthias-on-Winifred-Fairy-Hill) corroborates the source lead; Dr. Hoe’s [directory plus code](https://joinpearl.co/bars/oracabessa/dr-hoe-rum-bar) is approximate, current operation and precise building unverified. Chris’s Main Street location across from Maxine’s Hot Spot is corroborated by [2016 local hotel operator reporting](https://www.islandoutpost.com/outpostings/2016/06/09/seaside-jamaican-town-foodies-paradise/), but [the mapped plus-code listing](https://www.top-rated.online/cities/Oracabessa/place/p/9817472/Chris%E2%80%99s%2BCook%2BShop%2BMain%2BStreet) includes a 2020 warning about the map position; the exported point remains explicitly disputed and its exact filming property is not established. Plus codes are converted to cell-center coordinates, not surveyed locations. OpenStreetMap contributors: [ODbL attribution](https://www.openstreetmap.org/copyright).
+
 ## Coverage
 
 | Season | Points in this snapshot |
@@ -171,7 +173,7 @@ The audit considers the episode-specific eating lists and other distinguishable 
 | 1 | 60 |
 | 2 | 54 |
 | 3 | 47 |
-| 4 | 53 |
+| 4 | 56 |
 | 5 | 54 |
 | 6 | 38 |
 | 7 | 49 |
