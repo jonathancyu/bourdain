@@ -7684,21 +7684,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          6.960523,
-          50.934718
+          6.96052,
+          50.93465
         ]
       },
       "properties": {
         "id": "S07-050",
         "season": 7,
-        "name": "Brauerei zur Malzmühle",
+        "name": "Brauerei zur Malzmühle (Heumarkt 6)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=50.934718%2C6.960523",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "external_public_venue_coordinate_corroborated",
+        "match_status": "official_episode_named_venue_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=50.93465%2C6.96052",
+        "episode": "S07E07",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/cologne/episode-intel-from-cologne/",
+        "coordinate_evidence_url": "https://mapcarta.com/W89705918"
       }
     },
     {
@@ -7706,21 +7706,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          6.938354,
-          50.929533
+          6.93824,
+          50.92957
         ]
       },
       "properties": {
         "id": "S07-051",
         "season": 7,
-        "name": "Bei Oma Kleinmann",
+        "name": "Bei Oma Kleinmann (Zülpicher Straße 9)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=50.929533%2C6.938354",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "external_public_venue_coordinate_corroborated",
+        "match_status": "official_episode_named_venue_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=50.92957%2C6.93824",
+        "episode": "S07E07",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/cologne/episode-intel-from-cologne/",
+        "coordinate_evidence_url": "https://mapcarta.com/N286420725"
       }
     },
     {
@@ -7728,21 +7728,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          6.951546,
-          50.941566
+          6.994152,
+          50.8950627
         ]
       },
       "properties": {
         "id": "S07-052",
         "season": 7,
-        "name": "Artistanbul Restaurant",
+        "name": "Artistanbul (former Rodenkirchen, Kirchstraße 16; address conflict 13)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=50.941566%2C6.951546",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "external_public_historical_property_coordinate_approximate",
+        "match_status": "official_episode_named_historical_venue_address_conflict",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=50.8950627%2C6.994152",
+        "episode": "S07E07",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/cologne/episode-intel-from-cologne/",
+        "coordinate_evidence_url": "https://directindex.org/r/artistanbul-restaurant.de"
       }
     },
     {
@@ -7750,21 +7750,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          6.965615,
-          50.927503
+          6.934937,
+          50.935588
         ]
       },
       "properties": {
         "id": "S07-053",
         "season": 7,
-        "name": "Ox & Klee",
+        "name": "Ox & Klee (former Richard-Wagner-Straße 20; probable episode-era property)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
-        "coordinate_status": "historical_or_relocated_check",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=50.927503%2C6.965615",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "external_public_historical_property_coordinate_approximate",
+        "match_status": "episode_named_venue_pre_move_location_inferred_from_chronology",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=50.935588%2C6.934937",
+        "episode": "S07E07",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/cologne/episode-intel-from-cologne/",
+        "coordinate_evidence_url": "https://directindex.org/r/itit-restaurant.de"
       }
     },
     {
@@ -7772,21 +7772,43 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          6.950026,
-          50.938572
+          6.95685,
+          50.94812
+        ]
+      },
+      "properties": {
+        "id": "S07-054",
+        "season": 7,
+        "name": "De Fressbud (closed; historical Eigelstein 78)",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
+        "coordinate_status": "external_public_historical_property_coordinate_approximate",
+        "match_status": "official_episode_named_historical_venue",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=50.94812%2C6.95685",
+        "episode": "S07E07",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/cologne/episode-intel-from-cologne/",
+        "coordinate_evidence_url": "https://mapcarta.com/de/N4361808746"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.9499997,
+          50.9386066
         ]
       },
       "properties": {
         "id": "S07-055",
         "season": 7,
-        "name": "Kleine Glocke",
+        "name": "Kleine Glocke (Glockengasse 58–60)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=50.938572%2C6.950026",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "external_operator_map_link_coordinate_corroborated",
+        "match_status": "official_episode_named_venue_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=50.9386066%2C6.9499997",
+        "episode": "S07E07",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/cologne/episode-intel-from-cologne/",
+        "coordinate_evidence_url": "https://kleine-glocke.de/kontakt/"
       }
     },
     {
@@ -7794,21 +7816,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          6.772251,
-          51.224999
+          6.77218,
+          51.22498
         ]
       },
       "properties": {
         "id": "S07-056",
         "season": 7,
-        "name": "Uerige",
+        "name": "Uerige Hausbrauerei (Berger Straße 1, Düsseldorf)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=51.224999%2C6.772251",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "external_public_venue_coordinate_corroborated",
+        "match_status": "official_episode_named_venue_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=51.22498%2C6.77218",
+        "episode": "S07E07",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/cologne/episode-intel-from-cologne/",
+        "coordinate_evidence_url": "https://mapcarta.com/N3503765535"
       }
     },
     {
@@ -7816,21 +7838,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          6.953487,
-          50.950298
+          6.9534898,
+          50.9504013
         ]
       },
       "properties": {
         "id": "S07-057",
         "season": 7,
-        "name": "Bar Trattoria Celentano",
+        "name": "Bar Trattoria Celentano (Maybachstraße 148)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=50.950298%2C6.953487",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "external_public_directory_map_link_coordinate_corroborated",
+        "match_status": "official_episode_named_venue_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=50.9504013%2C6.9534898",
+        "episode": "S07E07",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/cologne/episode-intel-from-cologne/",
+        "coordinate_evidence_url": "https://untappd.com/v/bar-celentano/3005441"
       }
     },
     {
@@ -7838,21 +7860,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          6.937699,
-          50.929575
+          6.93776,
+          50.92955
         ]
       },
       "properties": {
         "id": "S07-058",
         "season": 7,
-        "name": "Habibi Köln",
+        "name": "Habibi (Zülpicher Straße 28)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=50.929575%2C6.937699",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "external_public_venue_coordinate_corroborated",
+        "match_status": "official_episode_named_venue_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=50.92955%2C6.93776",
+        "episode": "S07E07",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/cologne/episode-intel-from-cologne/",
+        "coordinate_evidence_url": "https://mapcarta.com/de/N818666166"
       }
     },
     {
