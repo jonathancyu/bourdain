@@ -2,7 +2,7 @@
 
 A work-in-progress, importable index of public places appearing in Anthony Bourdain: Parts Unknown. This is an independent fan project, not an official show resource.
 
-**Current snapshot (December 27, 2026): 600 public map points across all 12 seasons. First search pass and initial audit of all 93 official destination guides complete; 46 missing or misidentified source references have been identified. Corrections and historical location verification are in progress.** A map match is not independent proof that Bourdain visited the exact point. The collection includes public restaurants, markets, hotels, bars, cultural sites and geographic references, not just restaurants.
+**Current snapshot (December 27, 2026): 601 public map points across all 12 seasons. First search pass and initial audit of all 93 official destination guides complete; 46 missing or misidentified source references have been identified. Corrections and historical location verification are in progress.** A map match is not independent proof that Bourdain visited the exact point. The collection includes public restaurants, markets, hotels, bars, cultural sites and geographic references, not just restaurants.
 
 ## Download & import
 
@@ -208,6 +208,8 @@ The audit considers the episode-specific eating lists and other distinguishable 
 
 - Porto (S09E08, [official episode guide](https://www.explorepartsunknown.com/porto/episode-intel-from-porto/)): all five named venues matched to separate geographical references. [A Cozinha do Martinho](https://mapcarta.com/pt/N4710940318) Rua de Costa Cabral 2598–2606; [Real Companhia Velha](https://mapcarta.com/36185880) cellar property, not the later museum; [operator's visitor information](https://realcompanhiavelha.pt/en/caves/) confirms Rua Azevedo Magalhães 314 in Vila Nova de Gaia, with entry on that street, and [city tourism listing](https://visitporto.travel/en-GB/poi/5cd04b46f979e00001234b04) corroborates. [Cervejaria Gazela](https://mapcarta.com/N3651488236) at Travessa de Cimo de Vila 4 is the original location, not the Entreparedes or Alexandre Herculano branches; [Portugal's historic commerce registry](https://www.comerciocomhistoria.gov.pt/listings/gazela-cachorrinhos-da-batalha-3604/) explicitly confirms the 2017 episode filming there. [Esplanada Marisqueira à Antiga](https://mapcarta.com/N2908397005) Rua Roberto Ivens 628, Matosinhos, matching address and telephone; [Café O Afonso](https://mapcarta.com/pt/N2678006436) Rua da Torrinha 219. Unidentified local/private meal held out: coordinates on the fan map alone do not establish the venue or permission to visit. [OpenStreetMap contributors](https://www.openstreetmap.org/copyright).
 
+- Oman (S09E06, [official episode guide](https://www.explorepartsunknown.com/oman/episode-intel-from-oman/)): both named public dining venues located. [Bait Al Luban](https://mapcarta.com/N4204738597), original Al Mina Street, Muttrah Corniche, [operator](https://baitalluban.com/) confirms the same address and phone; not the Seeb or Old Muscat branches. **Feeney’s Restaurant & Bar** recovered at episode-era [Beach Bay Hotel property](https://mapcarta.com/32569578), Hayy As Saruj near Grand Hyatt; [World Travel Guide](https://www.worldtravelguide.net/guides/middle-east/oman/muscat/nightlife/) corroborates relocation to Beach Bay. Other older listings point to Al Jawarhatti complex; use the episode-specific hotel, current bar operation/name unconfirmed. Geographic references: [Mutrah Souq](https://mapcarta.com/W35683630) is a market area, separate exact episode visit remains unverified; [Muttrah Corniche](https://commons.wikimedia.org/wiki/File%3AMuscat%2C_lungomare_di_al-mutrah.jpg) point represents the public waterfront near the named restaurant (geotagged non-show photo, not a verified camera position from the episode). [Al Hamra](https://mapcarta.com/12924232) is the town referenced in the official guide; private family meal location excluded. [CNN's 2017 press release](https://cnnpressroom.blogs.cnn.com/2017/04/11/an-alternative-tour-of-los-angeles-kicks-off-season-nine-of-cnn-original-series-anthony-bourdain-parts-unknown-sunday-april-30-at-9pm/amp/) explicitly names Sharqiya Sands, so [Wahiba Sands](https://mapcarta.com/Wahiba_Sands) is a broad desert-region reference, not the exact camp, off-road route, or coordinates for navigation. Private rooftop, unnamed home and desert camp positions withheld. [OpenStreetMap contributors](https://www.openstreetmap.org/copyright).
+
 ## Coverage
 
 | Season | Points in this snapshot |
@@ -220,7 +222,7 @@ The audit considers the episode-specific eating lists and other distinguishable 
 | 6 | 38 |
 | 7 | 49 |
 | 8 | 51 |
-| 9 | 44 |
+| 9 | 45 |
 | 10 | 58 |
 | 11 | 51 |
 | 12 | 34 |
