@@ -9906,21 +9906,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -8.584164,
-          41.178486
+          -8.58422,
+          41.17844
         ]
       },
       "properties": {
         "id": "S09-046",
         "season": 9,
-        "name": "A Cozinha Do Martinho",
+        "name": "A Cozinha do Martinho (Rua de Costa Cabral 2598–2606)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=41.178486%2C-8.584164",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "external_public_venue_coordinate_corroborated",
+        "match_status": "official_episode_named_venue_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=41.17844%2C-8.58422",
+        "episode": "S09E08",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/porto/episode-intel-from-porto/",
+        "coordinate_evidence_url": "https://mapcarta.com/pt/N4710940318"
       }
     },
     {
@@ -9928,21 +9928,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -8.600976,
-          41.132745
+          -8.60111,
+          41.13271
         ]
       },
       "properties": {
         "id": "S09-047",
         "season": 9,
-        "name": "Real Companhia Velha",
+        "name": "Real Companhia Velha Cellars (Rua Azevedo Magalhães 314, Vila Nova de Gaia)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=41.132745%2C-8.600976",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "external_public_venue_property_coordinate_approximate",
+        "match_status": "official_episode_named_venue_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=41.13271%2C-8.60111",
+        "episode": "S09E08",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/porto/episode-intel-from-porto/",
+        "coordinate_evidence_url": "https://mapcarta.com/36185880"
       }
     },
     {
@@ -9950,21 +9950,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -8.607588,
-          41.144899
+          -8.6076,
+          41.14489
         ]
       },
       "properties": {
         "id": "S09-048",
         "season": 9,
-        "name": "Cervejaria Gazela - O Original Cachorrinho",
+        "name": "Cervejaria Gazela original (Travessa de Cimo de Vila 4)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=41.144899%2C-8.607588",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "external_public_venue_coordinate_corroborated",
+        "match_status": "official_episode_named_venue_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=41.14489%2C-8.6076",
+        "episode": "S09E08",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/porto/episode-intel-from-porto/",
+        "coordinate_evidence_url": "https://mapcarta.com/N3651488236"
       }
     },
     {
@@ -9972,21 +9972,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -8.690833,
-          41.181944
+          -8.69085,
+          41.18189
         ]
       },
       "properties": {
         "id": "S09-049",
         "season": 9,
-        "name": "Marisqueira Antiga",
+        "name": "Esplanada Marisqueira à Antiga (Rua Roberto Ivens 628, Matosinhos)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=41.181944%2C-8.690833",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "external_public_venue_coordinate_corroborated",
+        "match_status": "official_episode_named_venue_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=41.18189%2C-8.69085",
+        "episode": "S09E08",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/porto/episode-intel-from-porto/",
+        "coordinate_evidence_url": "https://mapcarta.com/N2908397005"
       }
     },
     {
@@ -9994,21 +9994,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -8.621737,
-          41.152636
+          -8.62176,
+          41.15263
         ]
       },
       "properties": {
         "id": "S09-051",
         "season": 9,
-        "name": "Café Restaurante O Afonso",
+        "name": "Café O Afonso (Rua da Torrinha 219)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=41.152636%2C-8.621737",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "external_public_venue_coordinate_corroborated",
+        "match_status": "official_episode_named_venue_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=41.15263%2C-8.62176",
+        "episode": "S09E08",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/porto/episode-intel-from-porto/",
+        "coordinate_evidence_url": "https://mapcarta.com/pt/N2678006436"
       }
     },
     {
