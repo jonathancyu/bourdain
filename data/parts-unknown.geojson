@@ -12436,21 +12436,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          106.814569,
-          -6.214449
+          106.81445,
+          -6.21438
         ]
       },
       "properties": {
         "id": "S12-013",
         "season": 12,
-        "name": "Rumah Makan SURYA Masakan Padang",
+        "name": "Rumah Makan Surya (Jl. Bendungan Hilir 5, Jakarta)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=-6.214449%2C106.814569",
-        "episode": "",
+        "coordinate_status": "external_public_venue_coordinate",
+        "match_status": "official_episode_named_venue_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=-6.21438%2C106.81445",
+        "episode": "S12E03",
         "episode_evidence_url": "https://www.explorepartsunknown.com/indonesia/bourdain-off-the-cuff-indonesia/",
-        "coordinate_evidence_url": ""
+        "coordinate_evidence_url": "https://eatout.id/en/tempat/rumah-makan-surya-masakan-padang-sudirman-benhil"
       }
     },
     {
@@ -12458,21 +12458,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          106.800687,
-          -6.244543
+          106.80062,
+          -6.24457
         ]
       },
       "properties": {
         "id": "S12-014",
         "season": 12,
-        "name": "Blok M Square",
+        "name": "Blok M Square night market (area, stalls unconfirmed)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=-6.244543%2C106.800687",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "external_public_area_coordinate_approximate",
+        "match_status": "production_and_contemporaneous_visit_area_not_exact_stall",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=-6.24457%2C106.80062",
+        "episode": "S12E03",
+        "episode_evidence_url": "https://food.detik.com/berita-boga/d-4000256/setelah-cicipi-rendang-anthony-bourdain-juga-jajan-di-blok-m-square",
+        "coordinate_evidence_url": "https://id.geoview.info/blok_m_square%2C20516775426w"
       }
     },
     {
@@ -12480,21 +12480,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          115.275825,
-          -8.495555
+          115.27604,
+          -8.49573
         ]
       },
       "properties": {
         "id": "S12-015",
         "season": 12,
-        "name": "Kamandalu Ubud",
+        "name": "Kamandalu Ubud (episode visit unconfirmed)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=-8.495555%2C115.275825",
+        "coordinate_status": "external_public_property_coordinate_approximate",
+        "match_status": "fan_map_named_venue_episode_visit_unconfirmed",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=-8.49573%2C115.27604",
         "episode": "",
         "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_evidence_url": "https://mapcarta.com/N6720230922"
       }
     },
     {
@@ -12502,21 +12502,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          115.544423,
-          -8.727807
+          115.5378,
+          -8.7346
         ]
       },
       "properties": {
         "id": "S12-017",
         "season": 12,
-        "name": "Penida Island",
+        "name": "Nusa Penida Island (exact lobster meal location unknown)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=-8.727807%2C115.544423",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "external_public_area_coordinate_approximate",
+        "match_status": "official_episode_area_not_exact_scene",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=-8.7346%2C115.5378",
+        "episode": "S12E03",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/indonesia/bourdain-off-the-cuff-indonesia/",
+        "coordinate_evidence_url": "https://mapcarta.com/Nusa_Penida"
       }
     },
     {
@@ -12847,6 +12847,72 @@
         "episode": "S12E07",
         "episode_evidence_url": "https://ny.eater.com/2018/11/12/18087196/anthony-bourdain-east-village-parts-unknown-restaurants-nyc",
         "coordinate_evidence_url": "https://data.cityofnewyork.us/resource/43nn-pn8j.json?camis=41704348"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          115.32516,
+          -8.52688
+        ]
+      },
+      "properties": {
+        "id": "S12-X004",
+        "season": 12,
+        "name": "Warung Babi Guling Pande Egi (production visit; broadcast unverified)",
+        "source_map": "https://food.detik.com/berita-boga/d-4007657/mampir-ke-bali-anthony-bourdain-cicip-babi-guling-enak-di-gianyar",
+        "coordinate_status": "external_public_venue_coordinate",
+        "match_status": "contemporaneous_production_visit_broadcast_unconfirmed",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=-8.52688%2C115.32516",
+        "episode": "S12E03",
+        "episode_evidence_url": "https://food.detik.com/berita-boga/d-4007657/mampir-ke-bali-anthony-bourdain-cicip-babi-guling-enak-di-gianyar",
+        "coordinate_evidence_url": "https://eatout.id/en/tempat/warung-babi-guling-pande-egi-gianyar-kota-keramas"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          115.14968,
+          -8.67711
+        ]
+      },
+      "properties": {
+        "id": "S12-X005",
+        "season": 12,
+        "name": "W Bali – Seminyak (production location; host scene unverified)",
+        "source_map": "https://jungle-run.com/projects/anthony-bourdain-parts-unknown/",
+        "coordinate_status": "external_public_property_coordinate_approximate",
+        "match_status": "production_listed_location_host_visit_unconfirmed",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=-8.67711%2C115.14968",
+        "episode": "S12E03",
+        "episode_evidence_url": "https://jungle-run.com/projects/anthony-bourdain-parts-unknown/",
+        "coordinate_evidence_url": "https://mapcarta.com/W260611645"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          115.25066,
+          -8.6675
+        ]
+      },
+      "properties": {
+        "id": "S12-X006",
+        "season": 12,
+        "name": "Taman Baca Kesiman (production location; host scene unverified)",
+        "source_map": "https://jungle-run.com/projects/anthony-bourdain-parts-unknown/",
+        "coordinate_status": "external_public_property_coordinate_approximate",
+        "match_status": "production_listed_location_host_visit_unconfirmed",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=-8.6675%2C115.25066",
+        "episode": "S12E03",
+        "episode_evidence_url": "https://jungle-run.com/projects/anthony-bourdain-parts-unknown/",
+        "coordinate_evidence_url": "https://basaibubali.org/Library"
       }
     }
   ]
