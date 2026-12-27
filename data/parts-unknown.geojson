@@ -11314,21 +11314,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -52.711671,
-          47.463965
+          -52.71159,
+          47.46394
         ]
       },
       "properties": {
         "id": "S11-014",
         "season": 11,
-        "name": "Chafe's Landing Restaurant",
+        "name": "Chafe's Landing (11 Main Road, Petty Harbour)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=47.463965%2C-52.711671",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "external_public_property_coordinate_corrected",
+        "match_status": "official_episode_named_venue_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=47.46394%2C-52.71159",
+        "episode": "S11E03",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/newfoundland/newfoundland-what-to-eat/",
+        "coordinate_evidence_url": "https://mapcarta.com/W322683385"
       }
     },
     {
@@ -11336,21 +11336,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -56.870429,
-          48.725812
+          -56.846335,
+          48.739191
         ]
       },
       "properties": {
         "id": "S11-015",
         "season": 11,
-        "name": "Beothuk Lake (formerly Red Indian Lake)",
+        "name": "Beothuk Lake (formerly Red Indian Lake; lake area only)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
-        "coordinate_status": "historical_or_relocated_check",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=48.725812%2C-56.870429",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "external_public_area_coordinate_approximate",
+        "match_status": "official_episode_public_area_confirmed",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=48.739191%2C-56.846335",
+        "episode": "S11E03",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/newfoundland/newfoundland-what-to-eat/",
+        "coordinate_evidence_url": "https://geonames.nrcan.gc.ca/search-place-names/unique?id=ACZWC&wbdisable=false"
       }
     },
     {
@@ -11358,21 +11358,43 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -56.3159,
-          46.8852
+          -52.704035,
+          47.566561
+        ]
+      },
+      "properties": {
+        "id": "S11-016",
+        "season": 11,
+        "name": "Raymonds (historical 95 Water Street; closed)",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
+        "coordinate_status": "external_historical_property_coordinate_corrected",
+        "match_status": "official_episode_historical_venue_confirmed",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=47.566561%2C-52.704035",
+        "episode": "S11E03",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/newfoundland/newfoundland-what-to-eat/",
+        "coordinate_evidence_url": "https://heritagenl.ca/heritage-property/javelin-house-city-of-st-johns-heritage-site/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -56.3268,
+          46.926
         ]
       },
       "properties": {
         "id": "S11-017",
         "season": 11,
-        "name": "Saint Pierre and Miquelon",
+        "name": "Saint Pierre and Miquelon (archipelago area only; no private residence)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=46.8852%2C-56.3159",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "external_public_area_coordinate_approximate",
+        "match_status": "official_episode_public_area_confirmed",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=46.926%2C-56.3268",
+        "episode": "S11E03",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/newfoundland/newfoundland-what-to-eat/",
+        "coordinate_evidence_url": "https://mapcarta.com/Saint_Pierre_and_Miquelon"
       }
     },
     {
@@ -11380,21 +11402,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -52.738391,
-          47.546128
+          -52.7136654,
+          47.5645555
         ]
       },
       "properties": {
         "id": "S11-018",
         "season": 11,
-        "name": "The Big R Restaurant",
+        "name": "Big R (historical 69 Harvey Road; closed 2020)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=47.546128%2C-52.738391",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "external_historical_property_coordinate_corrected",
+        "match_status": "official_episode_historical_venue_confirmed",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=47.5645555%2C-52.7136654",
+        "episode": "S11E03",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/newfoundland/newfoundland-what-to-eat/",
+        "coordinate_evidence_url": "https://firmania.ca/st-john-s/big-r-463798"
       }
     },
     {
@@ -11402,21 +11424,43 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -52.710969,
-          47.561372
+          -52.7057069,
+          47.5658288
+        ]
+      },
+      "properties": {
+        "id": "S11-019",
+        "season": 11,
+        "name": "Jack Axes (historical 152 Water Street; relocated)",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
+        "coordinate_status": "external_historical_property_coordinate_corrected",
+        "match_status": "official_episode_historical_venue_confirmed",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=47.5658288%2C-52.7057069",
+        "episode": "S11E03",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/newfoundland/newfoundland-what-to-eat/",
+        "coordinate_evidence_url": "https://www.corner.inc/place/p2cWhLQdf3mj"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -52.7109445,
+          47.5613753
         ]
       },
       "properties": {
         "id": "S11-020",
         "season": 11,
-        "name": "Christian's Bar",
+        "name": "Christian's Pub (23 George Street)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=47.561372%2C-52.710969",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "external_public_property_coordinate_corrected",
+        "match_status": "official_episode_named_venue_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=47.5613753%2C-52.7109445",
+        "episode": "S11E03",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/newfoundland/newfoundland-what-to-eat/",
+        "coordinate_evidence_url": "https://mapstr.com/place/xTlDQFKMDGg"
       }
     },
     {
