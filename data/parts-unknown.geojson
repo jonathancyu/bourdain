@@ -10522,21 +10522,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -66.080586,
-          18.449478
+          -66.0803,
+          18.44947
         ]
       },
       "properties": {
         "id": "S10-039",
         "season": 10,
-        "name": "Esquina El Watusi",
+        "name": "Esquina Watusi (801 Calle Elisa Cerra)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=18.449478%2C-66.080586",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "external_public_property_coordinate_approximate",
+        "match_status": "official_episode_named_venue_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=18.44947%2C-66.0803",
+        "episode": "S10E06",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/puerto-rico/eat-like-bourdain-6/",
+        "coordinate_evidence_url": "https://pr.geoview.info/esquina_watusi%2C3812700741n"
       }
     },
     {
@@ -10544,21 +10544,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -66.513863,
-          18.274434
+          -66.5137897,
+          18.2745186
         ]
       },
       "properties": {
         "id": "S10-040",
         "season": 10,
-        "name": "Casa Vieja",
+        "name": "Casa Vieja (PR-149 km 26, Ciales)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=18.274434%2C-66.513863",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "external_public_property_coordinate_approximate",
+        "match_status": "official_episode_named_venue_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=18.2745186%2C-66.5137897",
+        "episode": "S10E06",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/puerto-rico/eat-like-bourdain-6/",
+        "coordinate_evidence_url": "https://steller.co/p/casa-vieja-ciales-49a75cmv7CsPU6ZD3DxXJeN"
       }
     },
     {
@@ -10566,21 +10566,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -65.840981,
-          18.431113
+          -65.841046875,
+          18.4311125
         ]
       },
       "properties": {
         "id": "S10-041",
         "season": 10,
-        "name": "El Trasmayo",
+        "name": "El Trasmayo (Medianía Alta, Loíza; current operation unverified)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=18.431113%2C-65.840981",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "external_public_directory_plus_code_approximate_current_status_unverified",
+        "match_status": "official_episode_named_venue_public_directory_location_approximate",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=18.4311125%2C-65.841046875",
+        "episode": "S10E06",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/puerto-rico/eat-like-bourdain-6/",
+        "coordinate_evidence_url": "https://www.archivobiz.com/en-PR/el-trasmayo"
       }
     },
     {
@@ -10588,21 +10588,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -67.168653,
-          18.476036
+          -67.16619,
+          18.47767
         ]
       },
       "properties": {
         "id": "S10-042",
         "season": 10,
-        "name": "Salvemos a Playuela",
+        "name": "Rescate Playuela encampment (Aguadilla coastal area, historical)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=18.476036%2C-67.168653",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "external_public_geotagged_beach_area_not_exact_scene",
+        "match_status": "official_episode_named_area_historical_encampment_exact_location_unverified",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=18.47767%2C-67.16619",
+        "episode": "S10E06",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/puerto-rico/eat-like-bourdain-6/",
+        "coordinate_evidence_url": "https://www.shothotspot.com/hotspot/aguadilla/playuelas-beach"
       }
     },
     {
@@ -10610,21 +10610,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -66.098316,
-          18.291672
+          -66.0985,
+          18.2912
         ]
       },
       "properties": {
         "id": "S10-043",
         "season": 10,
-        "name": "El Rancho de Apa",
+        "name": "El Rancho de Apa (PR-173 km 28.9, Hato Nuevo)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=18.291672%2C-66.098316",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "external_public_directory_coordinate_approximate",
+        "match_status": "official_episode_named_venue_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=18.2912%2C-66.0985",
+        "episode": "S10E06",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/puerto-rico/eat-like-bourdain-6/",
+        "coordinate_evidence_url": "https://www.foodyas.com/PR/Guaynabo/340515169376175/El-Rancho-de-Apa"
       }
     },
     {
