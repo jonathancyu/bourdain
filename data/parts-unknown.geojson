@@ -2646,21 +2646,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -115.171664,
-          36.049265
+          -115.1715744,
+          36.0492047
         ]
       },
       "properties": {
         "id": "S03-007",
         "season": 3,
-        "name": "Bootlegger Italian Bistro",
+        "name": "Bootlegger Italian Bistro (7700 S Las Vegas Blvd)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=36.049265%2C-115.171664",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "external_public_property_coordinate_approximate",
+        "match_status": "official_episode_named_venue_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=36.0492047%2C-115.1715744",
+        "episode": "S03E02",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/las-vegas/vegas-fact-sheet/",
+        "coordinate_evidence_url": "https://www.latlong.net/poi/bootlegger-bistro-328190"
       }
     },
     {
@@ -2668,21 +2668,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -115.209819,
-          36.127039
+          -115.209938,
+          36.126915
         ]
       },
       "properties": {
         "id": "S03-008",
         "season": 3,
-        "name": "Raku",
+        "name": "Raku (5030 Spring Mountain Rd)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=36.127039%2C-115.209819",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "external_public_property_coordinate_approximate",
+        "match_status": "official_episode_named_venue_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=36.126915%2C-115.209938",
+        "episode": "S03E02",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/las-vegas/vegas-fact-sheet/",
+        "coordinate_evidence_url": "https://blufmi.com/restaurant.php?id=118A6C41CC06B852"
       }
     },
     {
@@ -2690,21 +2690,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -115.174224,
-          36.109451
+          -115.17578,
+          36.10996
         ]
       },
       "properties": {
         "id": "S03-009",
         "season": 3,
-        "name": "Marquee Nightclub & Dayclub",
+        "name": "Marquee Nightclub (Cosmopolitan, level 2)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=36.109451%2C-115.174224",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "external_public_property_coordinate_approximate",
+        "match_status": "contemporary_episode_reporting_named_venue",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=36.10996%2C-115.17578",
+        "episode": "S03E02",
+        "episode_evidence_url": "https://vegas.eater.com/2014/4/15/6240991/revealed-the-unknown-parts-anthony-bourdain-saw-in-vegas",
+        "coordinate_evidence_url": "https://mapcarta.com/N2720423614"
       }
     },
     {
@@ -2712,21 +2712,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -115.146565,
-          36.171779
+          -115.146637,
+          36.171806
         ]
       },
       "properties": {
         "id": "S03-010",
         "season": 3,
-        "name": "Oscar's Steakhouse",
+        "name": "Oscar’s Steakhouse (1 S Main St, Plaza Hotel)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=36.171779%2C-115.146565",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "external_public_property_coordinate_approximate",
+        "match_status": "official_episode_named_venue_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=36.171806%2C-115.146637",
+        "episode": "S03E02",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/las-vegas/vegas-fact-sheet/",
+        "coordinate_evidence_url": "https://blufmi.com/restaurant.php?id=EC8C09B73E35A1D6"
       }
     },
     {
@@ -2734,21 +2734,43 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -115.143203,
-          36.143604
+          -115.138954,
+          36.166752
+        ]
+      },
+      "properties": {
+        "id": "S03-011",
+        "season": 3,
+        "name": "eat. (former 707 E Carson Ave; production visit, broadcast unconfirmed)",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
+        "coordinate_status": "external_historical_property_coordinate_approximate",
+        "match_status": "contemporary_production_visit_reported_broadcast_unconfirmed",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=36.166752%2C-115.138954",
+        "episode": "S03E02",
+        "episode_evidence_url": "https://vegas.eater.com/2014/3/13/6264539/get-ready-for-anthony-bourdains-vegas-parts-unknown",
+        "coordinate_evidence_url": "https://blufmi.com/restaurant.php?id=2A4B160B50CE4DD1"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -115.143204,
+          36.143612
         ]
       },
       "properties": {
         "id": "S03-012",
         "season": 3,
-        "name": "Lotus of Siam",
+        "name": "Lotus of Siam (original 953 E Sahara Ave A5, reopened 2026)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=36.143604%2C-115.143203",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "external_public_property_coordinate_approximate",
+        "match_status": "official_episode_named_venue_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=36.143612%2C-115.143204",
+        "episode": "S03E02",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/las-vegas/vegas-fact-sheet/",
+        "coordinate_evidence_url": "https://blufmi.com/restaurant.php?id=E8EF30C47FB3CC3E"
       }
     },
     {
@@ -2756,21 +2778,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -115.175391,
-          36.109946
+          -115.17424,
+          36.110039
         ]
       },
       "properties": {
         "id": "S03-013",
         "season": 3,
-        "name": "é by José Andrés",
+        "name": "é by José Andrés (Cosmopolitan, level 3 inside Jaleo)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=36.109946%2C-115.175391",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "external_public_property_coordinate_approximate",
+        "match_status": "official_episode_named_venue_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=36.110039%2C-115.17424",
+        "episode": "S03E02",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/las-vegas/vegas-fact-sheet/",
+        "coordinate_evidence_url": "https://blufmi.com/restaurant.php?id=479C2BE81A68A870"
       }
     },
     {
@@ -2778,21 +2800,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -115.137866,
-          36.158234
+          -115.138115,
+          36.158276
         ]
       },
       "properties": {
         "id": "S03-014",
         "season": 3,
-        "name": "Huntridge Tavern",
+        "name": "Huntridge Tavern (1116 E Charleston Blvd)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=36.158234%2C-115.137866",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "external_public_property_coordinate_approximate",
+        "match_status": "official_episode_named_venue_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=36.158276%2C-115.138115",
+        "episode": "S03E02",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/las-vegas/vegas-fact-sheet/",
+        "coordinate_evidence_url": "https://blufmi.com/restaurant.php?id=F2D46C24D93F89E8"
       }
     },
     {
@@ -3585,6 +3607,28 @@
         "episode": "S03E06",
         "episode_evidence_url": "https://www.explorepartsunknown.com/mississippi/episode-intel-from-mississippi/",
         "coordinate_evidence_url": "https://www.hmdb.org/m.asp?m=174021"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -115.17665,
+          36.11663
+        ]
+      },
+      "properties": {
+        "id": "S03-X003",
+        "season": 3,
+        "name": "Caesars Palace (Guy Savoy meal, public resort area only)",
+        "source_map": "https://www.eater.com/2014/4/21/6238193/parts-unknowns-las-vegas-episode-just-the-one-liners",
+        "coordinate_status": "external_public_property_coordinate_approximate_area",
+        "match_status": "contemporary_episode_reporting_property_area_not_exact_villa",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=36.11663%2C-115.17665",
+        "episode": "S03E02",
+        "episode_evidence_url": "https://www.eater.com/2014/4/21/6238193/parts-unknowns-las-vegas-episode-just-the-one-liners",
+        "coordinate_evidence_url": "https://mapcarta.com/fr/W115672893"
       }
     },
     {
