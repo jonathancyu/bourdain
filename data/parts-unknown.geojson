@@ -4560,21 +4560,43 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -76.423817,
-          18.183937
+          -76.45002,
+          18.17766
+        ]
+      },
+      "properties": {
+        "id": "S04-051",
+        "season": 4,
+        "name": "Piggy’s Jerk Centre (rebuilt after 2019 fire, Skill Corner)",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
+        "coordinate_status": "external_public_property_coordinate_corrected_rebuilt_after_fire",
+        "match_status": "official_episode_named_venue_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=18.17766%2C-76.45002",
+        "episode": "S04E08",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/jamaica/episode-intel-from-jamaica/",
+        "coordinate_evidence_url": "https://mapcarta.com/W1286947219"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.41935,
+          18.1799
         ]
       },
       "properties": {
         "id": "S04-052",
         "season": 4,
-        "name": "Trident Hotel",
+        "name": "Trident Castle (episode dinner, not Trident Hotel)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=18.183937%2C-76.423817",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "external_public_property_coordinate_corrected",
+        "match_status": "contemporary_episode_reporting_named_venue",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=18.1799%2C-76.41935",
+        "episode": "S04E08",
+        "episode_evidence_url": "https://www.foodrepublic.com/2014/11/14/want-to-dine-in-a-jamaican-castle-like-bourdain-jon-baker-can-hook-you-up/",
+        "coordinate_evidence_url": "https://mapcarta.com/W314245561"
       }
     },
     {
@@ -4582,21 +4604,43 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -76.94237,
-          18.411538
+          -76.947890625,
+          18.4062625
+        ]
+      },
+      "properties": {
+        "id": "S04-053",
+        "season": 4,
+        "name": "Dr. Hoe Rum Bar (road to James Bond Beach; approximate)",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
+        "coordinate_status": "external_public_directory_plus_code_approximate_current_status_unverified",
+        "match_status": "official_episode_named_venue_public_directory_location_approximate",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=18.4062625%2C-76.947890625",
+        "episode": "S04E08",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/jamaica/episode-intel-from-jamaica/",
+        "coordinate_evidence_url": "https://joinpearl.co/bars/oracabessa/dr-hoe-rum-bar"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.94446,
+          18.41068
         ]
       },
       "properties": {
         "id": "S04-054",
         "season": 4,
-        "name": "GoldenEye",
+        "name": "GoldenEye estate (Oracabessa; resort area)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=18.411538%2C-76.94237",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "external_public_property_coordinate_approximate_area",
+        "match_status": "official_episode_named_property_area_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=18.41068%2C-76.94446",
+        "episode": "S04E08",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/jamaica/episode-intel-from-jamaica/",
+        "coordinate_evidence_url": "https://mapcarta.com/N7058924571"
       }
     },
     {
@@ -4604,21 +4648,43 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -76.950294,
-          18.401422
+          -76.950296875,
+          18.4013875
         ]
       },
       "properties": {
         "id": "S04-055",
         "season": 4,
-        "name": "Chris’s Cook Shop Main Street",
+        "name": "Chris’s Cook Shop (Main Street; mapped location disputed)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=18.401422%2C-76.950294",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "external_public_directory_plus_code_location_disputed",
+        "match_status": "official_episode_named_venue_exact_property_unresolved",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=18.4013875%2C-76.950296875",
+        "episode": "S04E08",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/jamaica/episode-intel-from-jamaica/",
+        "coordinate_evidence_url": "https://www.top-rated.online/cities/Oracabessa/place/p/9817472/Chris%E2%80%99s%2BCook%2BShop%2BMain%2BStreet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.376421875,
+          18.1703625
+        ]
+      },
+      "properties": {
+        "id": "S04-056",
+        "season": 4,
+        "name": "Cynthia’s on Winnifred Beach (Fairy Hill)",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
+        "coordinate_status": "external_public_directory_plus_code_approximate",
+        "match_status": "official_episode_named_venue_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=18.1703625%2C-76.376421875",
+        "episode": "S04E08",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/jamaica/episode-intel-from-jamaica/",
+        "coordinate_evidence_url": "https://es.restaurantguru.com/Cynthias-on-Winifred-Fairy-Hill"
       }
     },
     {
