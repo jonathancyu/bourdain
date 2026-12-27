@@ -6738,21 +6738,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -87.635595,
-          41.911006
+          -87.63556023465998,
+          41.911045442113156
         ]
       },
       "properties": {
         "id": "S07-008",
         "season": 7,
-        "name": "Old Town Ale House",
+        "name": "Old Town Ale House (219 W North Ave)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "official_episode_named_venue_coordinate_pending_independent_verification",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=41.911006%2C-87.635595",
+        "coordinate_status": "external_public_property_coordinate_corrected",
+        "match_status": "official_episode_named_venue_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=41.911045442113156%2C-87.63556023465998",
         "episode": "S07E02",
         "episode_evidence_url": "https://www.explorepartsunknown.com/chicago/eat-like-bourdain-chicago/",
-        "coordinate_evidence_url": ""
+        "coordinate_evidence_url": "https://data.cityofchicago.org/resource/4ijn-s7e5.json?$select=distinct%20dba_name%2Caddress%2Clatitude%2Clongitude%2Clicense_&$where=license_%3D2753231%20and%20latitude%20is%20not%20null"
       }
     },
     {
@@ -6760,21 +6760,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -87.58831,
-          41.799664
+          -87.5883420623139,
+          41.799659899582544
         ]
       },
       "properties": {
         "id": "S07-009",
         "season": 7,
-        "name": "Valois Restaurant",
+        "name": "Valois Restaurant (1518 E 53rd St)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "official_episode_named_venue_coordinate_pending_independent_verification",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=41.799664%2C-87.58831",
+        "coordinate_status": "external_public_property_coordinate_corrected",
+        "match_status": "official_episode_named_venue_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=41.799659899582544%2C-87.5883420623139",
         "episode": "S07E02",
         "episode_evidence_url": "https://www.explorepartsunknown.com/chicago/eat-like-bourdain-chicago/",
-        "coordinate_evidence_url": ""
+        "coordinate_evidence_url": "https://data.cityofchicago.org/resource/4ijn-s7e5.json?$select=distinct%20dba_name%2Caddress%2Clatitude%2Clongitude%2Clicense_&$where=license_%3D3705%20and%20latitude%20is%20not%20null"
       }
     },
     {
@@ -6804,21 +6804,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -87.707146,
-          41.930085
+          -87.7072308071835,
+          41.93012611532404
         ]
       },
       "properties": {
         "id": "S07-011",
         "season": 7,
-        "name": "Longman & Eagle",
+        "name": "Longman & Eagle (2657 N Kedzie Ave)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "official_episode_named_venue_coordinate_pending_independent_verification",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=41.930085%2C-87.707146",
+        "coordinate_status": "external_public_property_coordinate_corrected",
+        "match_status": "official_episode_named_venue_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=41.93012611532404%2C-87.7072308071835",
         "episode": "S07E02",
         "episode_evidence_url": "https://www.explorepartsunknown.com/chicago/eat-like-bourdain-chicago/",
-        "coordinate_evidence_url": ""
+        "coordinate_evidence_url": "https://data.cityofchicago.org/resource/4ijn-s7e5.json?$select=distinct%20dba_name%2Caddress%2Clatitude%2Clongitude%2Clicense_&$where=license_%3D80875%20and%20latitude%20is%20not%20null"
       }
     },
     {
@@ -6826,21 +6826,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -87.63219,
-          41.84865
+          -87.6320617601164,
+          41.84866812609976
         ]
       },
       "properties": {
         "id": "S07-012",
         "season": 7,
-        "name": "Sze Chuan Cuisine (historical property; now Hunan Bistro)",
+        "name": "Sze Chuan Cuisine (historical property, 2414 S Wentworth Ave; now Hunan Bistro)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
         "coordinate_status": "external_public_historical_property_coordinate_approximate",
         "match_status": "official_episode_historical_venue_permanently_closed",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=41.84865%2C-87.63219",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=41.84866812609976%2C-87.6320617601164",
         "episode": "S07E02",
         "episode_evidence_url": "https://www.explorepartsunknown.com/chicago/eat-like-bourdain-chicago/",
-        "coordinate_evidence_url": "https://maps.roadtrippers.com/us/chicago-il/food-drink/hunan-bistro-chicago"
+        "coordinate_evidence_url": "https://data.cityofchicago.org/resource/4ijn-s7e5.json?$select=distinct%20dba_name%2Caddress%2Clatitude%2Clongitude%2Clicense_&$where=license_%3D2222174%20and%20latitude%20is%20not%20null"
       }
     },
     {
@@ -6848,21 +6848,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -87.633837,
-          41.845768
+          -87.6338856144627,
+          41.84560650077872
         ]
       },
       "properties": {
         "id": "S07-014",
         "season": 7,
-        "name": "Ricobene's",
+        "name": "Ricobene's (252 W 26th St)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "official_episode_named_venue_coordinate_pending_independent_verification",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=41.845768%2C-87.633837",
+        "coordinate_status": "external_public_property_coordinate_corrected",
+        "match_status": "official_episode_named_venue_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=41.84560650077872%2C-87.6338856144627",
         "episode": "S07E02",
         "episode_evidence_url": "https://www.explorepartsunknown.com/chicago/eat-like-bourdain-chicago/",
-        "coordinate_evidence_url": ""
+        "coordinate_evidence_url": "https://data.cityofchicago.org/resource/4ijn-s7e5.json?$select=distinct%20dba_name%2Caddress%2Clatitude%2Clongitude%2Clicense_&$where=license_%3D1742949%20and%20latitude%20is%20not%20null"
       }
     },
     {
@@ -6870,21 +6870,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -87.634828,
-          41.909674
+          -87.6348094114575,
+          41.90963781889213
         ]
       },
       "properties": {
         "id": "S07-015",
         "season": 7,
-        "name": "Topo Gigio Ristorante",
+        "name": "Topo Gigio Ristorante (1514–1516 N Wells St)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "official_episode_named_venue_coordinate_pending_independent_verification",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=41.909674%2C-87.634828",
+        "coordinate_status": "external_public_property_coordinate_corrected",
+        "match_status": "official_episode_named_venue_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=41.90963781889213%2C-87.6348094114575",
         "episode": "S07E02",
         "episode_evidence_url": "https://www.explorepartsunknown.com/chicago/eat-like-bourdain-chicago/",
-        "coordinate_evidence_url": ""
+        "coordinate_evidence_url": "https://data.cityofchicago.org/resource/4ijn-s7e5.json?$select=distinct%20dba_name%2Caddress%2Clatitude%2Clongitude%2Clicense_&$where=license_%3D14627%20and%20latitude%20is%20not%20null"
       }
     },
     {
