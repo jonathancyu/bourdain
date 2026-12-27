@@ -10258,21 +10258,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          3.404663,
-          6.447042
+          3.4286,
+          6.42602
         ]
       },
       "properties": {
-        "id": "S10-015",
+        "id": "S10-014",
         "season": 10,
-        "name": "Iya-Eba Restaurant & Bar",
+        "name": "Rue 80 / Maison Rooftop (80 Adetokunbo Ademola Street)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=6.447042%2C3.404663",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "external_public_venue_coordinate",
+        "match_status": "official_episode_named_venue_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=6.42602%2C3.4286",
+        "episode": "S10E03",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/lagos/eat-like-bourdain-3/",
+        "coordinate_evidence_url": "https://mapcarta.com/N5866525796"
       }
     },
     {
@@ -10280,21 +10280,43 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          3.340466,
-          6.596246
+          3.40454,
+          6.44717
+        ]
+      },
+      "properties": {
+        "id": "S10-015",
+        "season": 10,
+        "name": "Iya Eba (historical 10 Berkeley Street property; currently listed at 14)",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
+        "coordinate_status": "external_historical_public_property_coordinate_approximate",
+        "match_status": "official_episode_named_historical_address_current_restaurant_address_differs",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=6.44717%2C3.40454",
+        "episode": "S10E03",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/lagos/eat-like-bourdain-3/",
+        "coordinate_evidence_url": "https://mapcarta.com/W1475512199"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.34044,
+          6.5943
         ]
       },
       "properties": {
         "id": "S10-016",
         "season": 10,
-        "name": "Computer Village",
+        "name": "Computer Village (market area; Stella’s Kitchen locality)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=6.596246%2C3.340466",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "external_public_market_area_coordinate",
+        "match_status": "official_episode_named_market_area_exact_stall_unverified",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=6.5943%2C3.34044",
+        "episode": "S10E03",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/lagos/eat-like-bourdain-3/",
+        "coordinate_evidence_url": "https://mapcarta.com/W788708216"
       }
     },
     {
@@ -10324,21 +10346,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          3.357059,
-          6.622872
+          3.35689,
+          6.62287
         ]
       },
       "properties": {
         "id": "S10-018",
         "season": 10,
-        "name": "New Afrika Shrine",
+        "name": "New Afrika Shrine (Nerdc Road, Agidingbi)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=6.622872%2C3.357059",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "external_public_venue_coordinate",
+        "match_status": "official_episode_named_venue_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=6.62287%2C3.35689",
+        "episode": "S10E03",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/lagos/eat-like-bourdain-3/",
+        "coordinate_evidence_url": "https://mapcarta.com/W610011158"
       }
     },
     {
@@ -10346,21 +10368,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          3.325524,
-          6.62266
+          3.3203,
+          6.6229
         ]
       },
       "properties": {
         "id": "S10-019",
         "season": 10,
-        "name": "Central Mosque - Hausa Community Agege",
+        "name": "Agege (district area; Hausa community meal, exact site unknown)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=6.62266%2C3.325524",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "external_public_district_area_coordinate",
+        "match_status": "official_episode_named_area_not_exact_venue",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=6.6229%2C3.3203",
+        "episode": "S10E03",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/lagos/eat-like-bourdain-3/",
+        "coordinate_evidence_url": "https://mapcarta.com/Agege"
       }
     },
     {
@@ -10368,21 +10390,43 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          3.37788,
-          6.502175
+          3.36672,
+          6.55092
+        ]
+      },
+      "properties": {
+        "id": "S10-020",
+        "season": 10,
+        "name": "Yakoyo (historical Olabode House, 217 Ikorodu Road; operation unverified)",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
+        "coordinate_status": "external_historical_commercial_property_coordinate_approximate",
+        "match_status": "official_episode_named_historical_venue_property_only",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=6.55092%2C3.36672",
+        "episode": "S10E03",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/lagos/eat-like-bourdain-3/",
+        "coordinate_evidence_url": "https://busybuddiesng.com/business/q4-global-ltd-lagos"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.366473,
+          6.553824
         ]
       },
       "properties": {
         "id": "S10-021",
         "season": 10,
-        "name": "Andela Nigeria",
+        "name": "Andela EPIC Tower (235 Ikorodu Road; historical office, non-dining visit)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=6.502175%2C3.37788",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "external_historical_commercial_property_coordinate",
+        "match_status": "official_episode_named_non_dining_office_visit_no_unauthorized_access",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=6.553824%2C3.366473",
+        "episode": "S10E03",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/lagos/eat-like-bourdain-3/",
+        "coordinate_evidence_url": "https://www.yellowpages.net/phone-234-7040677987-software-company-Lagos-NGEN78806.html"
       }
     },
     {
