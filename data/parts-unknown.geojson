@@ -10148,21 +10148,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -79.922671,
-          40.437866
+          -79.92271001630789,
+          40.43791485159458
         ]
       },
       "properties": {
         "id": "S10-023",
         "season": 10,
-        "name": "Squirrel Hill Cafe",
+        "name": "Squirrel Hill Cafe (5802 Forbes Ave)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=40.437866%2C-79.922671",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "external_public_property_coordinate_corrected",
+        "match_status": "official_episode_named_venue_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=40.43791485159458%2C-79.92271001630789",
+        "episode": "S10E04",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/pittsburgh/eat-like-bourdain-4/",
+        "coordinate_evidence_url": "https://gisdata.alleghenycounty.us/arcgis/rest/services/Addressing/Addressing_AddressPoints/MapServer/0/query?where=ADDRESS_ID%3D%27SSAP159531%27&outFields=ADDRESS_ID%2CFULL_ADDRESS%2CST_NAME%2CMUNICIPALITY&returnGeometry=true&outSR=4326&f=json"
       }
     },
     {
@@ -10192,21 +10192,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -79.970541,
-          40.448695
+          -79.97052965551019,
+          40.448780209280876
         ]
       },
       "properties": {
         "id": "S10-025",
         "season": 10,
-        "name": "Grandma B's",
+        "name": "Grandma B's Cafe (2537 Wylie Ave)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=40.448695%2C-79.970541",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "external_public_property_coordinate_corrected",
+        "match_status": "official_episode_named_venue_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=40.448780209280876%2C-79.97052965551019",
+        "episode": "S10E04",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/pittsburgh/eat-like-bourdain-4/",
+        "coordinate_evidence_url": "https://gisdata.alleghenycounty.us/arcgis/rest/services/Addressing/Addressing_AddressPoints/MapServer/0/query?where=ADDRESS_ID%3D%27SSAP494906%27&outFields=ADDRESS_ID%2CFULL_ADDRESS%2CST_NAME%2CMUNICIPALITY&returnGeometry=true&outSR=4326&f=json"
       }
     },
     {
@@ -10214,21 +10214,87 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -79.924391,
-          40.459892
+          -79.9244359940047,
+          40.45993709530238
         ]
       },
       "properties": {
         "id": "S10-026",
         "season": 10,
-        "name": "Kelly's Bar & Lounge",
+        "name": "Kelly's Bar & Lounge (6012 Centre Ave)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=40.459892%2C-79.924391",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "external_public_property_coordinate_corrected",
+        "match_status": "official_episode_named_venue_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=40.45993709530238%2C-79.9244359940047",
+        "episode": "S10E04",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/pittsburgh/eat-like-bourdain-4/",
+        "coordinate_evidence_url": "https://gisdata.alleghenycounty.us/arcgis/rest/services/Addressing/Addressing_AddressPoints/MapServer/0/query?where=ADDRESS_ID%3D%27SSAP182468%27&outFields=ADDRESS_ID%2CFULL_ADDRESS%2CST_NAME%2CMUNICIPALITY&returnGeometry=true&outSR=4326&f=json"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.94479717111821,
+          40.41120586491
+        ]
+      },
+      "properties": {
+        "id": "S10-027",
+        "season": 10,
+        "name": "Jozsa Corner (historical former restaurant, 4800 2nd Ave)",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
+        "coordinate_status": "external_public_historical_property_coordinate_approximate",
+        "match_status": "official_episode_historical_venue_closed",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=40.41120586491%2C-79.94479717111821",
+        "episode": "S10E04",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/pittsburgh/eat-like-bourdain-4/",
+        "coordinate_evidence_url": "https://gisdata.alleghenycounty.us/arcgis/rest/services/Addressing/Addressing_AddressPoints/MapServer/0/query?where=ADDRESS_ID%3D%27SSAP518357%27&outFields=ADDRESS_ID%2CFULL_ADDRESS%2CST_NAME%2CMUNICIPALITY&returnGeometry=true&outSR=4326&f=json"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.87727591316428,
+          40.4078788197315
+        ]
+      },
+      "properties": {
+        "id": "S10-029",
+        "season": 10,
+        "name": "Hidy's Cafe (historical property, 115 W Braddock Ave, Rankin)",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
+        "coordinate_status": "external_public_historical_property_coordinate_approximate",
+        "match_status": "official_episode_historical_venue_closed",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=40.4078788197315%2C-79.87727591316428",
+        "episode": "S10E04",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/pittsburgh/eat-like-bourdain-4/",
+        "coordinate_evidence_url": "https://gisdata.alleghenycounty.us/arcgis/rest/services/Addressing/Addressing_AddressPoints/MapServer/0/query?where=ADDRESS_ID%3D%27SSAP320484%27&outFields=ADDRESS_ID%2CFULL_ADDRESS%2CST_NAME%2CMUNICIPALITY&returnGeometry=true&outSR=4326&f=json"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.86055013233019,
+          40.397739210558086
+        ]
+      },
+      "properties": {
+        "id": "S10-030",
+        "season": 10,
+        "name": "Superior Motors (historical property, 1211 Braddock Ave; later Braddock Public House)",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
+        "coordinate_status": "external_public_historical_property_coordinate_approximate",
+        "match_status": "official_episode_historical_venue_closed",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=40.397739210558086%2C-79.86055013233019",
+        "episode": "S10E04",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/pittsburgh/eat-like-bourdain-4/",
+        "coordinate_evidence_url": "https://gisdata.alleghenycounty.us/arcgis/rest/services/Addressing/Addressing_AddressPoints/MapServer/0/query?where=ADDRESS_ID%3D%27SSAP144316%27&outFields=ADDRESS_ID%2CFULL_ADDRESS%2CST_NAME%2CMUNICIPALITY&returnGeometry=true&outSR=4326&f=json"
       }
     },
     {
