@@ -3174,21 +3174,43 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -90.18868,
-          32.305111
+          -90.18879,
+          32.30475
         ]
       },
       "properties": {
         "id": "S03-038",
         "season": 3,
-        "name": "Big Apple Inn",
+        "name": "Big Apple Inn (509 N Farish St)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=32.305111%2C-90.18868",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "external_public_historic_register_property_coordinate",
+        "match_status": "official_episode_named_venue_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=32.30475%2C-90.18879",
+        "episode": "S03E06",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/mississippi/episode-intel-from-mississippi/",
+        "coordinate_evidence_url": "https://www.apps.mdah.ms.gov/nom/prop/12776.pdf#page=24"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.18772,
+          32.32122
+        ]
+      },
+      "properties": {
+        "id": "S03-039",
+        "season": 3,
+        "name": "Soul Wired Café (historical 111 Millsaps Ave)",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
+        "coordinate_status": "external_historical_property_coordinate_approximate",
+        "match_status": "official_episode_named_venue_historical_property",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=32.32122%2C-90.18772",
+        "episode": "S03E06",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/mississippi/episode-intel-from-mississippi/",
+        "coordinate_evidence_url": "https://songkick.com/venues/2224919-soul-wired-cafe"
       }
     },
     {
@@ -3218,21 +3240,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -91.056157,
-          33.415635
+          -91.0561957,
+          33.4156291
         ]
       },
       "properties": {
         "id": "S03-042",
         "season": 3,
-        "name": "Doe's Eat Place",
+        "name": "Doe’s Eat Place (original 502 Nelson St, Greenville)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=33.415635%2C-91.056157",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "external_public_property_coordinate_approximate",
+        "match_status": "official_episode_named_venue_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=33.4156291%2C-91.0561957",
+        "episode": "S03E06",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/mississippi/episode-intel-from-mississippi/",
+        "coordinate_evidence_url": "https://www.latlong.net/poi/doe-s-eat-place-143729"
       }
     },
     {
@@ -3262,6 +3284,28 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -90.17365,
+          33.517405
+        ]
+      },
+      "properties": {
+        "id": "S03-044",
+        "season": 3,
+        "name": "Lusco’s (historical 722 Carrollton Ave, Greenwood)",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
+        "coordinate_status": "external_historical_property_coordinate_approximate",
+        "match_status": "official_episode_named_venue_historical_property_relocated",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=33.517405%2C-90.17365",
+        "episode": "S03E06",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/mississippi/episode-intel-from-mississippi/",
+        "coordinate_evidence_url": "https://virtualglobetrotting.com/map/luscos/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -89.524718,
           34.359792
         ]
@@ -3284,21 +3328,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -89.519351,
-          34.365803
+          -89.5193505,
+          34.3658033
         ]
       },
       "properties": {
         "id": "S03-046",
         "season": 3,
-        "name": "City Grocery",
+        "name": "City Grocery (152 Courthouse Square, Oxford)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=34.365803%2C-89.519351",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "external_public_property_coordinate_approximate",
+        "match_status": "official_episode_named_venue_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=34.3658033%2C-89.5193505",
+        "episode": "S03E06",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/mississippi/episode-intel-from-mississippi/",
+        "coordinate_evidence_url": "https://opendatany.com/place.php?id=ChIJcYdtVfp6gIgRX-tAo8nVf7w"
       }
     },
     {
