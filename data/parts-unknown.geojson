@@ -11996,21 +11996,43 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          89.632257,
-          27.482645
+          89.6397472,
+          27.4693254
+        ]
+      },
+      "properties": {
+        "id": "S11-050",
+        "season": 11,
+        "name": "Menzu Shiri (Norzin Lam 1; operation unconfirmed)",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
+        "coordinate_status": "external_public_property_coordinate_corrected",
+        "match_status": "official_episode_named_venue_current_operation_unconfirmed",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=27.4693254%2C89.6397472",
+        "episode": "S11E08",
+        "episode_evidence_url": "https://explorepartsunknown.com/bhutan/eat-like-bourdain-bhutan/",
+        "coordinate_evidence_url": "https://bt.near-place.com/menzu-shiri-fj9qpvq-norzin-lam-1-thimphu"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          89.6321,
+          27.4825
         ]
       },
       "properties": {
         "id": "S11-051",
         "season": 11,
-        "name": "Folk heritage museum restaurant",
+        "name": "Folk Heritage Restaurant (museum compound)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=27.482645%2C89.632257",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "external_public_property_coordinate_approximate",
+        "match_status": "official_episode_named_venue_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=27.4825%2C89.6321",
+        "episode": "S11E08",
+        "episode_evidence_url": "https://explorepartsunknown.com/bhutan/eat-like-bourdain-bhutan/",
+        "coordinate_evidence_url": "https://www.windhorsetours.com/sights/folk-heritage-restaurant/"
       }
     },
     {
@@ -12040,21 +12062,43 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          90.508063,
-          27.500227
+          90.20228,
+          27.5369
+        ]
+      },
+      "properties": {
+        "id": "S11-053",
+        "season": 11,
+        "name": "Pele La pass area (exact meal location unknown)",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
+        "coordinate_status": "external_public_area_coordinate_approximate",
+        "match_status": "official_episode_area_not_exact_scene",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=27.5369%2C90.20228",
+        "episode": "S11E08",
+        "episode_evidence_url": "https://explorepartsunknown.com/bhutan/eat-like-bourdain-bhutan/",
+        "coordinate_evidence_url": "https://mapcarta.com/27638258"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          90.5076,
+          27.5016
         ]
       },
       "properties": {
         "id": "S11-054",
         "season": 11,
-        "name": "Trongsa",
+        "name": "Trongsa town area (exact meal location unknown)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=27.500227%2C90.508063",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "external_public_area_coordinate_approximate",
+        "match_status": "official_episode_area_not_exact_scene",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=27.5016%2C90.5076",
+        "episode": "S11E08",
+        "episode_evidence_url": "https://explorepartsunknown.com/bhutan/eat-like-bourdain-bhutan/",
+        "coordinate_evidence_url": "https://mapcarta.com/Trongsa"
       }
     },
     {
@@ -12069,13 +12113,13 @@
       "properties": {
         "id": "S11-055",
         "season": 11,
-        "name": "Mebartsho (Burning Lake)",
+        "name": "Mebartsho (Burning Lake; pilgrimage area)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
         "coordinate_status": "external_public_area_coordinate_corrected",
-        "match_status": "fan_map_named_area_identity_matched_not_exact_scene",
+        "match_status": "episode_companion_confirmed_area_not_exact_scene",
         "google_maps_url": "https://www.google.com/maps/search/?api=1&query=27.539711%2C90.812464",
-        "episode": "",
-        "episode_evidence_url": "",
+        "episode": "S11E08",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/bhutan/anthony-bourdain-darren-aronofsky/",
         "coordinate_evidence_url": "https://places.kmaps.virginia.edu/features/69951"
       }
     },
