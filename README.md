@@ -2,7 +2,7 @@
 
 A work-in-progress, importable index of public places appearing in Anthony Bourdain: Parts Unknown. This is an independent fan project, not an official show resource.
 
-**Current snapshot (December 26, 2026): 554 public map points across all 12 seasons. First search pass and initial audit of all 93 official destination guides complete; 46 missing or misidentified source references have been identified. Corrections and historical location verification are in progress.** A map match is not independent proof that Bourdain visited the exact point. The collection includes public restaurants, markets, hotels, bars, cultural sites and geographic references, not just restaurants.
+**Current snapshot (December 26, 2026): 557 public map points across all 12 seasons. First search pass and initial audit of all 93 official destination guides complete; 46 missing or misidentified source references have been identified. Corrections and historical location verification are in progress.** A map match is not independent proof that Bourdain visited the exact point. The collection includes public restaurants, markets, hotels, bars, cultural sites and geographic references, not just restaurants.
 
 ## Download & import
 
@@ -154,6 +154,8 @@ The audit considers the episode-specific eating lists and other distinguishable 
 
 - Massachusetts (S04E07): all seven named public business/event properties from the [official guide](https://www.explorepartsunknown.com/massachusetts/eat-like-bourdain-massachusetts/) now have [MassGIS Master Address Points](https://www.mass.gov/info-details/massgis-data-master-address-data-basic-address-points) corroboration: Lobster Pot (321 Commercial St), Atlantic House (6 Masonic Place), Old Colony Tap (323 Commercial St), People's Pint (24 Federal St, Greenfield), Shady Glen (7 Avenue A, Turners Falls), and newly exported Brad's Place (353 Main St, Greenfield), plus the Turners Falls Schuetzen Verein member-clambake property (55 Barton Cove Rd, Gill). The latter is a property-level reference, not a public-access guarantee or an exact position of the clambake. The prior People's Pint supplement now has a government address point rather than the general map page. Recent [local reporting](https://www.aol.com/articles/5-cape-cod-spots-were-090812000.html) corroborates the restaurant identities; check current hours before visiting.
 
+- Miami (S05E02): all seven [official episode food and drink stops](https://www.explorepartsunknown.com/miami/eat-like-bourdain-miami/) now have independent [Miami-Dade GeoAddress](https://gisweb.miamidade.gov/ArcGIS/rest/services/CommunityServices/MD_Parcel/MapServer/0) property-level geographic evidence. Three omitted source records recovered: **Islas Canarias Cafe & Bakery at 3804 SW 137th Ave** (not the separately located restaurant/fan-map point; [current bakery listing](https://toast.app/r/islas-canarias-cafe-bakery-3804-sw-137th-ave)), **Captain Jim's Seafood, 12950 W Dixie Highway** ([closed June 21, 2026](https://leviathanhospitality.com/briefing/bulletins/captain-jims-closes-in-north-miami)), and **Yardbird's original 1600 Lenox Ave** ([closed August 2026](https://www.local10.com/news/local/2026/08/06/yardbird-southern-table-bar-closes-south-beach-location-after-15-years-plans-to-return/)). **MLK Restaurant** corrected to the episode-era property at 2469 NW 62nd Street; the operator [announced its relocation to 5931 NW 17th Avenue](https://www.foodyas.com/US/Miami/152713508079132/MLK-Restaurant), which is not the filmed site. Mac's Club Deuce at 222 14th Street, B&M Market at 219 NE 79th Street, and Pepito's Plaza original Doral branch at 10701 NW 58th Street likewise have county location evidence. Historical points represent former premises, not current businesses or exact filming positions.
+
 ## Coverage
 
 | Season | Points in this snapshot |
@@ -162,7 +164,7 @@ The audit considers the episode-specific eating lists and other distinguishable 
 | 2 | 54 |
 | 3 | 47 |
 | 4 | 53 |
-| 5 | 51 |
+| 5 | 54 |
 | 6 | 38 |
 | 7 | 49 |
 | 8 | 50 |
