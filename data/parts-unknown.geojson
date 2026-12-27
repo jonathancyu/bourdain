@@ -9664,21 +9664,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          166.686345,
-          -77.841878
+          166.6666667,
+          -77.85
         ]
       },
       "properties": {
         "id": "S09-030",
         "season": 9,
-        "name": "McMurdo Station",
+        "name": "McMurdo Station (Coffee House and Galley; station area, restricted access)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=-77.841878%2C166.686345",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "external_official_station_coordinate_approximate",
+        "match_status": "official_episode_named_station_food_venues_area_only",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=-77.85%2C166.6666667",
+        "episode": "S09E05",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/antarctica/episode-intel-from-antarctica/",
+        "coordinate_evidence_url": "https://www.usap.gov/videoclipsandmaps/mcmwebcam.cfm?t=0"
       }
     },
     {
@@ -9686,21 +9686,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          162.683333,
-          -78.066667
+          162.6833333,
+          -78.0666667
         ]
       },
       "properties": {
         "id": "S09-032",
         "season": 9,
-        "name": "Mount Lister",
+        "name": "Mount Lister (mountain; aerial reference unverified)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=-78.066667%2C162.683333",
+        "coordinate_status": "external_public_geographic_coordinate_corroborated",
+        "match_status": "fan_map_geography_only_episode_view_unverified",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=-78.0666667%2C162.6833333",
         "episode": "",
         "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_evidence_url": "https://data.aad.gov.au/aadc/gaz/display_name.cfm?gaz_id=128107"
       }
     },
     {
@@ -9708,21 +9708,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          167.152311,
-          -77.529291
+          167.1666667,
+          -77.5333333
         ]
       },
       "properties": {
         "id": "S09-033",
         "season": 9,
-        "name": "Mount Erebus",
+        "name": "Mount Erebus (aerial view, not a summit visit)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=-77.529291%2C167.152311",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "external_public_geographic_coordinate_approximate",
+        "match_status": "episode_aerial_volcano_reference_not_ground_visit",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=-77.5333333%2C167.1666667",
+        "episode": "S09E05",
+        "episode_evidence_url": "https://www.hbomax.com/show/ddf35f20-7bc1-4b79-9133-4d1e3ff8ff55/s9/e5-antarctica/d9fe14d6-e73b-4b01-aa6c-eb88b5a9c58d",
+        "coordinate_evidence_url": "https://data.aad.gov.au/aadc/gaz/place_names_near_place.cfm?country_id=840&lat=-77.5666667&lon=166.9666667&offset=1.0&place_name=Three+Sisters+Cones"
       }
     },
     {
@@ -9730,21 +9730,65 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          162.881828,
-          -77.628466
+          166.15,
+          -77.55
+        ]
+      },
+      "properties": {
+        "id": "S09-034",
+        "season": 9,
+        "name": "Cape Royds (geographic area; protected wildlife site, no recreational entry to rookery)",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
+        "coordinate_status": "external_public_geographic_area_coordinate_approximate",
+        "match_status": "official_production_photo_caption_cape_area_protected",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=-77.55%2C166.15",
+        "episode": "S09E05",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/antarctica/how-to-film-in-antarctica/",
+        "coordinate_evidence_url": "https://data.aad.gov.au/aadc/gaz/display_name.cfm?gaz_id=131005"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          162.85,
+          -77.6333333
         ]
       },
       "properties": {
         "id": "S09-035",
         "season": 9,
-        "name": "Lake Hoare",
+        "name": "Lake Hoare (lake / research-camp area; controlled access)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=-77.628466%2C162.881828",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "external_public_geographic_area_coordinate_approximate",
+        "match_status": "official_episode_named_camp_lake_area_only",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=-77.6333333%2C162.85",
+        "episode": "S09E05",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/antarctica/episode-intel-from-antarctica/",
+        "coordinate_evidence_url": "https://data.aad.gov.au/aadc/gaz/place_names_near_place.cfm?country_id=840&lat=-77.6333333&lon=162.85&offset=1.0&place_name=Lake+Hoare"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0,
+          -90
+        ]
+      },
+      "properties": {
+        "id": "S09-036",
+        "season": 9,
+        "name": "Geographic South Pole (Amundsen–Scott station area, controlled access)",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
+        "coordinate_status": "external_official_geographic_coordinate_corrected",
+        "match_status": "official_episode_named_station_area_geographic_pole",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=-90%2C0",
+        "episode": "S09E05",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/antarctica/episode-intel-from-antarctica/",
+        "coordinate_evidence_url": "https://www.usap.gov/news/4708/"
       }
     },
     {
