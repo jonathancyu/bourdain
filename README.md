@@ -2,7 +2,7 @@
 
 A work-in-progress, importable index of public places appearing in Anthony Bourdain: Parts Unknown. This is an independent fan project, not an official show resource.
 
-**Current snapshot (December 26, 2026): 557 public map points across all 12 seasons. First search pass and initial audit of all 93 official destination guides complete; 46 missing or misidentified source references have been identified. Corrections and historical location verification are in progress.** A map match is not independent proof that Bourdain visited the exact point. The collection includes public restaurants, markets, hotels, bars, cultural sites and geographic references, not just restaurants.
+**Current snapshot (December 26, 2026): 560 public map points across all 12 seasons. First search pass and initial audit of all 93 official destination guides complete; 46 missing or misidentified source references have been identified. Corrections and historical location verification are in progress.** A map match is not independent proof that Bourdain visited the exact point. The collection includes public restaurants, markets, hotels, bars, cultural sites and geographic references, not just restaurants.
 
 ## Download & import
 
@@ -156,6 +156,8 @@ The audit considers the episode-specific eating lists and other distinguishable 
 
 - Miami (S05E02): all seven [official episode food and drink stops](https://www.explorepartsunknown.com/miami/eat-like-bourdain-miami/) now have independent [Miami-Dade GeoAddress](https://gisweb.miamidade.gov/ArcGIS/rest/services/CommunityServices/MD_Parcel/MapServer/0) property-level geographic evidence. Three omitted source records recovered: **Islas Canarias Cafe & Bakery at 3804 SW 137th Ave** (not the separately located restaurant/fan-map point; [current bakery listing](https://toast.app/r/islas-canarias-cafe-bakery-3804-sw-137th-ave)), **Captain Jim's Seafood, 12950 W Dixie Highway** ([closed June 21, 2026](https://leviathanhospitality.com/briefing/bulletins/captain-jims-closes-in-north-miami)), and **Yardbird's original 1600 Lenox Ave** ([closed August 2026](https://www.local10.com/news/local/2026/08/06/yardbird-southern-table-bar-closes-south-beach-location-after-15-years-plans-to-return/)). **MLK Restaurant** corrected to the episode-era property at 2469 NW 62nd Street; the operator [announced its relocation to 5931 NW 17th Avenue](https://www.foodyas.com/US/Miami/152713508079132/MLK-Restaurant), which is not the filmed site. Mac's Club Deuce at 222 14th Street, B&M Market at 219 NE 79th Street, and Pepito's Plaza original Doral branch at 10701 NW 58th Street likewise have county location evidence. Historical points represent former premises, not current businesses or exact filming positions.
 
+- Pittsburgh (S10E04): six of seven named public business/club references in the [official guide](https://www.explorepartsunknown.com/pittsburgh/eat-like-bourdain-4/) have [Allegheny County Address Points](https://gisdata.alleghenycounty.us/arcgis/rest/services/Addressing/Addressing_AddressPoints/MapServer/0) property evidence: Grandma B's (2537 Wylie), Kelly's (6012 Centre), Squirrel Hill Cafe (5802 Forbes), and three recovered historical points, Jozsa Corner (4800 2nd Ave), Hidy's Cafe (115 W Braddock Ave, actually in Rankin borough), and Superior Motors (1211 Braddock Ave), now identified as former premises. [Retrospective reporting](https://www.explore.com/1538109/destinations-anthony-bourdain-ate-trip-northeast-pittsburgh-pennsylvania/) confirms closures; [2024 local reporting](https://www.post-gazette.com/life/drinks/2024/09/10/brew-gentlemen-braddock-public-house/stories/202409070064/) confirms Superior Motors closed in 2020 and later Braddock Public House occupied the building. The Salem Ukes Club at 1884 Lions Club Rd, New Alexandria, is independently address-identified but its exact coordinate remains unresolved, so it is not exported as a point. The fan-map demolition derby lead is not a substitute for the club. Unnamed picnic and private locations excluded.
+
 ## Coverage
 
 | Season | Points in this snapshot |
@@ -169,7 +171,7 @@ The audit considers the episode-specific eating lists and other distinguishable 
 | 7 | 49 |
 | 8 | 50 |
 | 9 | 41 |
-| 10 | 46 |
+| 10 | 49 |
 | 11 | 38 |
 | 12 | 28 |
 
