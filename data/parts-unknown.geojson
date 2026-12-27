@@ -10632,21 +10632,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          79.847008,
-          6.918584
+          79.84458,
+          6.92478
         ]
       },
       "properties": {
         "id": "S10-032",
         "season": 10,
-        "name": "Galle Face Green",
+        "name": "Galle Face Green (public waterfront street-food area)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=6.918584%2C79.847008",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "external_public_park_area_coordinate",
+        "match_status": "official_episode_public_waterfront_area_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=6.92478%2C79.84458",
+        "episode": "S10E05",
+        "episode_evidence_url": "https://explorepartsunknown.com/sri-lanka/eat-like-bourdain-5/",
+        "coordinate_evidence_url": "https://mapcarta.com/W27712165"
       }
     },
     {
@@ -10654,21 +10654,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          79.84957,
-          6.910602
+          79.849796875,
+          6.9235875
         ]
       },
       "properties": {
         "id": "S10-033",
         "season": 10,
-        "name": "Nelum Kole Restaurant",
+        "name": "Nelum Kole (historical Justice Akbar Mawatha, Slave Island; reported closed)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=6.910602%2C79.84957",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "external_historical_public_venue_plus_code_approximate",
+        "match_status": "official_episode_named_historical_venue_closed",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=6.9235875%2C79.849796875",
+        "episode": "S10E05",
+        "episode_evidence_url": "https://explorepartsunknown.com/sri-lanka/eat-like-bourdain-5/",
+        "coordinate_evidence_url": "https://wanderlog.com/place/details/9139277"
       }
     },
     {
@@ -10676,21 +10676,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          79.857433,
-          6.874972
+          79.85751,
+          6.87509
         ]
       },
       "properties": {
         "id": "S10-034",
         "season": 10,
-        "name": "Wellawatte Railway Station",
+        "name": "Wellawatta Railway Station (possible departure station; exact filming unverified)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=6.874972%2C79.857433",
+        "coordinate_status": "external_public_railway_stop_coordinate",
+        "match_status": "fan_map_candidate_departure_station_not_confirmed",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=6.87509%2C79.85751",
         "episode": "",
         "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_evidence_url": "https://mapcarta.com/N5769546407"
       }
     },
     {
@@ -10698,21 +10698,43 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          80.020654,
-          9.665077
+          80.02103,
+          9.66546
         ]
       },
       "properties": {
         "id": "S10-035",
         "season": 10,
-        "name": "Jaffna Railway Station",
+        "name": "Jaffna Railway Station (likely arrival, exact platform unverified)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=9.665077%2C80.020654",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "external_public_station_area_coordinate",
+        "match_status": "episode_train_arrival_city_confirmed_station_inferred",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=9.66546%2C80.02103",
+        "episode": "S10E05",
+        "episode_evidence_url": "https://srilankafoundation.org/newsfeed/anthony-bourdain-finds-the-holy-grail-of-sri-lankan-food-in-parts-unknown/",
+        "coordinate_evidence_url": "https://mapcarta.com/W261547932"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2362,
+          9.8241
+        ]
+      },
+      "properties": {
+        "id": "S10-038",
+        "season": 10,
+        "name": "Point Pedro (coastal town area; exact beach meal site unknown)",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
+        "coordinate_status": "external_public_town_area_coordinate_corrected",
+        "match_status": "official_episode_named_coastal_area_exact_meal_site_unverified",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=9.8241%2C80.2362",
+        "episode": "S10E05",
+        "episode_evidence_url": "https://explorepartsunknown.com/sri-lanka/eat-like-bourdain-5/",
+        "coordinate_evidence_url": "https://mapcarta.com/14805656"
       }
     },
     {
@@ -11219,6 +11241,28 @@
         "episode": "S10E01",
         "episode_evidence_url": "https://www.explorepartsunknown.com/singapore/eat-like-bourdain/",
         "coordinate_evidence_url": "https://www.sgpostalcode.com/postal/069708"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.845234375,
+          6.9215375
+        ]
+      },
+      "properties": {
+        "id": "S10-X007",
+        "season": 10,
+        "name": "Nana’s King Toyna / Nana’s King Beach Side Food (Galle Face Drive; stall location approximate)",
+        "source_map": "https://explorepartsunknown.com/sri-lanka/eat-like-bourdain-5/",
+        "coordinate_status": "external_public_venue_plus_code_approximate",
+        "match_status": "official_episode_named_vendor_phone_matched_current_stall",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=6.9215375%2C79.845234375",
+        "episode": "S10E05",
+        "episode_evidence_url": "https://explorepartsunknown.com/sri-lanka/eat-like-bourdain-5/",
+        "coordinate_evidence_url": "https://wanderlog.com/place/details/508585"
       }
     },
     {
