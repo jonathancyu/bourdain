@@ -2,7 +2,7 @@
 
 A work-in-progress, importable index of public places appearing in Anthony Bourdain: Parts Unknown. This is an independent fan project, not an official show resource.
 
-**Current snapshot (December 26, 2026): 560 public map points across all 12 seasons. First search pass and initial audit of all 93 official destination guides complete; 46 missing or misidentified source references have been identified. Corrections and historical location verification are in progress.** A map match is not independent proof that Bourdain visited the exact point. The collection includes public restaurants, markets, hotels, bars, cultural sites and geographic references, not just restaurants.
+**Current snapshot (December 26, 2026): 561 public map points across all 12 seasons. First search pass and initial audit of all 93 official destination guides complete; 46 missing or misidentified source references have been identified. Corrections and historical location verification are in progress.** A map match is not independent proof that Bourdain visited the exact point. The collection includes public restaurants, markets, hotels, bars, cultural sites and geographic references, not just restaurants.
 
 ## Download & import
 
@@ -158,6 +158,8 @@ The audit considers the episode-specific eating lists and other distinguishable 
 
 - Pittsburgh (S10E04): six of seven named public business/club references in the [official guide](https://www.explorepartsunknown.com/pittsburgh/eat-like-bourdain-4/) have [Allegheny County Address Points](https://gisdata.alleghenycounty.us/arcgis/rest/services/Addressing/Addressing_AddressPoints/MapServer/0) property evidence: Grandma B's (2537 Wylie), Kelly's (6012 Centre), Squirrel Hill Cafe (5802 Forbes), and three recovered historical points, Jozsa Corner (4800 2nd Ave), Hidy's Cafe (115 W Braddock Ave, actually in Rankin borough), and Superior Motors (1211 Braddock Ave), now identified as former premises. [Retrospective reporting](https://www.explore.com/1538109/destinations-anthony-bourdain-ate-trip-northeast-pittsburgh-pennsylvania/) confirms closures; [2024 local reporting](https://www.post-gazette.com/life/drinks/2024/09/10/brew-gentlemen-braddock-public-house/stories/202409070064/) confirms Superior Motors closed in 2020 and later Braddock Public House occupied the building. The Salem Ukes Club at 1884 Lions Club Rd, New Alexandria, is independently address-identified but its exact coordinate remains unresolved, so it is not exported as a point. The fan-map demolition derby lead is not a substitute for the club. Unnamed picnic and private locations excluded.
 
+- Nashville (S08E02): seven named food and drink references from the [official guide](https://www.explorepartsunknown.com/nashville/episode-intel-from-nashville/) have separate geographic evidence. Dino's (411 Gallatin Ave), Bolton's (624 Main St), City House (1222 4th Ave N), and former Patterson House/Catbird Seat share [Metro Nashville Address Points](https://maps.nashville.gov/arcgis/rest/services/Addressing/AddressPoints/MapServer/0) corroboration; both latter venues were at 1711 Division St, distinct floors of the same building, so their coordinates intentionally coincide. [2025 relocation reporting](https://whatnow.com/nashville/restaurants/restaurant-and-cocktail-bar-moving-forward-with-relocation/) and [current development’s confirmation](https://www.paseosouthgulch.com/news-items/patterson-house-and-catbird-seat-to-relocate-from-midtown-to-gulch) establish that the later Gulch locations are not episode sites. Pinewood Social (33 Peabody) has the [independently mapped trolley-barn building](https://mapcarta.com/W430869264), more precise than the shared municipal property address. **Dandgure’s** at 538 Lafayette St, [closed June 30, 2022](https://nashville.eater.com/2022/6/16/23171598/dandgures-cafeteria-nashville-meat-three-institution-closing-after-30-years), recovered as an approximate historical storefront-area point based on [publicly geotagged 2008 mural photograph](https://www.flickr.com/photos/brent_nashville/2209263556), about 12 meters from the original source lead; photo location is not a survey or exact filming spot, and the current address-point database no longer returns that address. No current operation implied. Private gatherings excluded.
+
 ## Coverage
 
 | Season | Points in this snapshot |
@@ -169,7 +171,7 @@ The audit considers the episode-specific eating lists and other distinguishable 
 | 5 | 54 |
 | 6 | 38 |
 | 7 | 49 |
-| 8 | 50 |
+| 8 | 51 |
 | 9 | 41 |
 | 10 | 49 |
 | 11 | 38 |
