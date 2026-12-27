@@ -2,7 +2,7 @@
 
 A work-in-progress, importable index of public places appearing in Anthony Bourdain: Parts Unknown. This is an independent fan project, not an official show resource.
 
-**Current snapshot (December 27, 2026): 608 public map points across all 12 seasons. First search pass and initial audit of all 93 official destination guides complete; 46 missing or misidentified source references have been identified. Corrections and historical location verification are in progress.** A map match is not independent proof that Bourdain visited the exact point. The collection includes public restaurants, markets, hotels, bars, cultural sites and geographic references, not just restaurants.
+**Current snapshot (December 27, 2026): 611 public map points across all 12 seasons. First search pass and initial audit of all 93 official destination guides complete; 46 missing or misidentified source references have been identified. Corrections and historical location verification are in progress.** A map match is not independent proof that Bourdain visited the exact point. The collection includes public restaurants, markets, hotels, bars, cultural sites and geographic references, not just restaurants.
 
 ## Download & import
 
@@ -220,6 +220,8 @@ The audit considers the episode-specific eating lists and other distinguishable 
 
 - Senegal (S07E06, [official guide](https://www.explorepartsunknown.com/senegal/senegal-episode-facts/)): all five named public stops now have independent geographic evidence. [Marché Kermel](https://sn.geoview.info/marche_kermel%2C217819343w) is the market area, not a particular stall. [Huîtres de Sokone](https://mapcarta.com/fr/N4741883330) is the mapped seafood restaurant at Pointe des Almadies; corroborating [historical restaurant listing](https://www.tripadvisor.fr/Restaurant_Review-g669224-d8835397-Reviews-Huitres_de_Sokone-Pointe_des_Almadies_Dakar_Region.html) matches the beach, but current phone numbers differ. [Bazoff's operator](https://bazoff.fr/contact) confirms Sicap Rue 10 no. 3070, matching the [mapped venue](https://mapcarta.com/N8207436817). [Le Jardin de l’Amitié](https://mapcarta.com/fr/N5235224708) at 4011 Allée Seydou Nourou Tall matches the [directory address and telephone](https://www.annuaire-senegal.com/restaurant/le-jardin-de-l-amitie-s157444.html). Recovered [Dibiterie Le Mboté](https://sn.geoview.info/dibiterie_le_mbote%2C4190682211n) in Médina, with [Rue 6 × 11 operator listing](https://www.findglocal.com/SN/Dakar/111428471793013/Dibiterie-Le-Mbot%C3%A9-Officiel), not the other branches. [Chef Pierre Thiam remembers the street-vendor meal in Saint-Louis](https://explorepartsunknown.com/bourdains-impact/he-saw-beauty-in-the-poorest-corners-of-dakar/); added [city-area reference](https://mapcarta.com/Saint-Louis), not an invented vendor pin. [Boulangerie SMBIS](https://www.iambeezy.app/beezpages/boulangerie-smbis-lm16) (Rue Seydou Tall, public plus code 2FHW+4C6) and [Lake Retba](https://mapcarta.com/16838816) have geographic evidence only; specific appearance in the episode remains unverified. Private meals excluded. [OpenStreetMap contributors](https://www.openstreetmap.org/copyright).
 
+- Huế, Vietnam (S04E04, [official guide](https://www.explorepartsunknown.com/vietnam/__trashed-4/)): reconciled three specifically named food locations, plus two historical visitor sites. [Đông Ba Market](https://mapcarta.com/W161714451) is at 2 Trần Hưng Đạo in Huế, not the erroneous Ho Chi Minh City address in the guide ([Huế government](https://huongthuy.hue.gov.vn/Du-khach/Thong-tin-du-khach/Thong-tin-can-biet/tb/Cho-Dong-Ba-Hue-416086?page=1)); market area only. [Duyên Anh](https://tanitour.vn/nha-hang-duyen-anh/) at Provincial Road 10A, Vinh Vệ, is corroborated by the [national tourism database](https://csdl.vietnamtourism.gov.vn/rest/?item=1066); 10 is the road number, not street address 10. Recovered [An Hiên Garden House](https://mapcarta.com/35926852), a [publicly visitable heritage property](https://huetripo.hue.gov.vn/diem-tham-quan/di-tich/nha-vuon-an-hien-128645) at 58 Nguyễn Phúc Nguyên. The [episode listing](https://tv.apple.com/us/episode/vietnam/umc.cmc.shnzo8m1aw4j1yh45t1gv5gk?showId=umc.cmc.xrp2ed2i1jymk90cwwglpfdf) identifies Vịnh Mốc tunnels and the Citadel; added [tunnel visitor museum](https://mapcarta.com/N1016630582) and [Imperial Citadel visitor site](https://mapcarta.com/N5182931945) as area references, not exact scenes. Beach meal near the tunnels remains unlocated. [Quán bánh O Lé](https://toididau.net/place/quan-banh-o-le/27090) is a public restaurant at Kiệt 104, 17/9 Kim Long, but the official guide names An Hiên for the cakes; no reliable exact visit evidence or independent numeric coordinate for O Lé, so retain the candidate label. Unidentified stalls and private locations omitted. [OpenStreetMap contributors](https://www.openstreetmap.org/copyright).
+
 ## Coverage
 
 | Season | Points in this snapshot |
@@ -227,7 +229,7 @@ The audit considers the episode-specific eating lists and other distinguishable 
 | 1 | 60 |
 | 2 | 54 |
 | 3 | 51 |
-| 4 | 56 |
+| 4 | 59 |
 | 5 | 54 |
 | 6 | 38 |
 | 7 | 52 |
