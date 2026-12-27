@@ -9862,21 +9862,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -61.514368,
-          10.668743
+          -61.51406,
+          10.66886
         ]
       },
       "properties": {
         "id": "S09-042",
         "season": 9,
-        "name": "Queen's Park Savannah",
+        "name": "Queen’s Park Savannah (park area)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=10.668743%2C-61.514368",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "external_public_park_coordinate_approximate",
+        "match_status": "official_episode_named_public_park_area",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=10.66886%2C-61.51406",
+        "episode": "S09E07",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/trinidad/episode-intel-from-trinidad/",
+        "coordinate_evidence_url": "https://mapcarta.com/19493416"
       }
     },
     {
@@ -9884,21 +9884,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -61.364611,
-          10.270288
+          -61.36471,
+          10.2703
         ]
       },
       "properties": {
         "id": "S09-043",
         "season": 9,
-        "name": "Ali's Doubles",
+        "name": "Ali’s Doubles (Princes Town; episode vendor unverified)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=10.270288%2C-61.364611",
+        "coordinate_status": "external_public_venue_coordinate_corroborated",
+        "match_status": "fan_map_candidate_episode_vendor_unverified",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=10.2703%2C-61.36471",
         "episode": "",
         "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_evidence_url": "https://poiexplorer.com/north-america/trinidad-and-tobago/princes-town/food/ali-s-doubles-n1327517769"
       }
     },
     {
@@ -10075,6 +10075,50 @@
         "episode": "S09E06",
         "episode_evidence_url": "https://www.explorepartsunknown.com/oman/episode-intel-from-oman/",
         "coordinate_evidence_url": "https://mapcarta.com/32569578"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -61.510282,
+          10.66555
+        ]
+      },
+      "properties": {
+        "id": "S09-X004",
+        "season": 9,
+        "name": "Ta’am Faqat – Jus Foods (historical Queen’s Park Savannah food strip area)",
+        "source_map": "https://www.explorepartsunknown.com/trinidad/episode-intel-from-trinidad/",
+        "coordinate_status": "external_public_food_market_area_coordinate_approximate",
+        "match_status": "official_episode_named_vendor_exact_stall_unverified",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=10.66555%2C-61.510282",
+        "episode": "S09E07",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/trinidad/episode-intel-from-trinidad/",
+        "coordinate_evidence_url": "https://visittrinbago.tt/kiosk-cuisine/queens-park-savannah-food-strip/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -61.52971,
+          10.66698
+        ]
+      },
+      "properties": {
+        "id": "S09-X005",
+        "season": 9,
+        "name": "Phase II Pan Groove Panyard (Hamilton Street; associated venue)",
+        "source_map": "https://www.explorepartsunknown.com/trinidad/episode-intel-from-trinidad/",
+        "coordinate_status": "external_public_venue_property_coordinate_corroborated",
+        "match_status": "official_episode_participant_associated_venue_exact_filming_unverified",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=10.66698%2C-61.52971",
+        "episode": "S09E07",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/trinidad/episode-intel-from-trinidad/",
+        "coordinate_evidence_url": "https://mapcarta.com/W154371330"
       }
     },
     {
