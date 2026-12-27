@@ -10126,21 +10126,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          6.961111,
-          45.948333
+          6.960493,
+          45.94821
         ]
       },
       "properties": {
         "id": "S10-006",
         "season": 10,
-        "name": "Aiguille des Grands Montets",
+        "name": "Aiguille des Grands Montets (mountain reference; precise filmed meal site unknown)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=45.948333%2C6.961111",
+        "coordinate_status": "external_public_mountain_coordinate_not_route_guidance",
+        "match_status": "fan_map_peak_reference_episode_exact_summit_unverified",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=45.94821%2C6.960493",
         "episode": "",
         "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_evidence_url": "https://www.savoie-mont-blanc.com/offre/recherche/patrimoine-naturel/6/~chamonix-mont-blanc~~~/%28page%29/1"
       }
     },
     {
@@ -10148,21 +10148,43 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          6.933092,
-          45.97755
+          6.936056,
+          45.966718
+        ]
+      },
+      "properties": {
+        "id": "S10-007",
+        "season": 10,
+        "name": "La Table de Plan Joran (mountain restaurant, now Plan Joran Food Court)",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
+        "coordinate_status": "external_public_tourism_venue_coordinate",
+        "match_status": "official_episode_named_venue_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=45.966718%2C6.936056",
+        "episode": "S10E02",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/french-alps/eat-like-bourdain-2/",
+        "coordinate_evidence_url": "https://www.outdooractive.com/de/highlight/vallee-de-chamonix-mont-blanc/plan-joran-altitude-1923-m/808597367/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.9353,
+          45.9783
         ]
       },
       "properties": {
         "id": "S10-008",
         "season": 10,
-        "name": "Crémerie du Glacier",
+        "name": "La Crèmerie du Glacier (766 Chemin de la Glacière, Argentière)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=45.97755%2C6.933092",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "external_public_trail_venue_coordinate_approximate",
+        "match_status": "official_episode_named_venue_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=45.9783%2C6.9353",
+        "episode": "S10E02",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/french-alps/eat-like-bourdain-2/",
+        "coordinate_evidence_url": "https://www.chamonix360.com/pointsofinterest/cremerie-du-glacier"
       }
     },
     {
@@ -10170,21 +10192,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          6.919353,
-          46.019488
+          6.919555,
+          46.019499
         ]
       },
       "properties": {
         "id": "S10-009",
         "season": 10,
-        "name": "Hôtel du Buet",
+        "name": "Hôtel du Buet restaurant (2026 Route du Col, Vallorcine)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=46.019488%2C6.919353",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "external_public_tourism_venue_coordinate",
+        "match_status": "official_episode_named_venue_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=46.019499%2C6.919555",
+        "episode": "S10E02",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/french-alps/eat-like-bourdain-2/",
+        "coordinate_evidence_url": "https://www.cirkwi.com/en/point-interet/1394100-restaurant-bar-du-buet"
       }
     },
     {
@@ -10192,21 +10214,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          6.865704,
-          45.919702
+          6.86574,
+          45.9197
         ]
       },
       "properties": {
         "id": "S10-011",
         "season": 10,
-        "name": "ChaChaCha",
+        "name": "ChaChaCha (134 Avenue Ravanel le Rouge; episode association unverified)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=45.919702%2C6.865704",
+        "coordinate_status": "external_public_venue_coordinate",
+        "match_status": "fan_map_lead_episode_visit_unverified",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=45.9197%2C6.86574",
         "episode": "",
         "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_evidence_url": "https://mapcarta.com/fr/N7471045093"
       }
     },
     {
@@ -10214,21 +10236,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          7.470107,
-          45.740613
+          7.47017,
+          45.74055
         ]
       },
       "properties": {
         "id": "S10-013",
         "season": 10,
-        "name": "Farmhouse Maison Rosset",
+        "name": "Maison Rosset agriturismo restaurant (Passaggio Rosset 1, Nus)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=45.740613%2C7.470107",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "external_public_restaurant_coordinate",
+        "match_status": "official_episode_named_venue_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=45.74055%2C7.47017",
+        "episode": "S10E02",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/french-alps/eat-like-bourdain-2/",
+        "coordinate_evidence_url": "https://it.geoview.info/agriturismo_maison_rosset%2C5078638511n"
       }
     },
     {
