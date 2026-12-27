@@ -11182,21 +11182,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -56.056511,
-          -34.889852
+          -56.05655,
+          -34.88982
         ]
       },
       "properties": {
         "id": "S11-007",
         "season": 11,
-        "name": "Bar Arocena",
+        "name": "Bar Arocena (Av. Alfredo Arocena 1564)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=-34.889852%2C-56.056511",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "external_public_property_coordinate_approximate",
+        "match_status": "official_episode_named_venue_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=-34.88982%2C-56.05655",
+        "episode": "S11E02",
+        "episode_evidence_url": "https://explorepartsunknown.com/uruguay/uruguay-what-to-eat/",
+        "coordinate_evidence_url": "https://mapcarta.com/es/N3886186959"
       }
     },
     {
@@ -11204,21 +11204,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -56.207967,
-          -34.908406
+          -56.20793,
+          -34.90847
         ]
       },
       "properties": {
         "id": "S11-008",
         "season": 11,
-        "name": "Jacinto",
+        "name": "Jacinto (Sarandí 349; restaurant property)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=-34.908406%2C-56.207967",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "external_public_property_coordinate_approximate",
+        "match_status": "official_episode_named_venue_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=-34.90847%2C-56.20793",
+        "episode": "S11E02",
+        "episode_evidence_url": "https://explorepartsunknown.com/uruguay/uruguay-what-to-eat/",
+        "coordinate_evidence_url": "https://mapcarta.com/es/N5534395148"
       }
     },
     {
@@ -11226,21 +11226,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -56.171158,
-          -34.906536
+          -56.17101,
+          -34.9065
         ]
       },
       "properties": {
         "id": "S11-009",
         "season": 11,
-        "name": "Escaramuza Libros",
+        "name": "Escaramuza Libros y Café (Pablo de María 1185)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=-34.906536%2C-56.171158",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "external_public_property_coordinate_approximate",
+        "match_status": "official_episode_named_venue_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=-34.9065%2C-56.17101",
+        "episode": "S11E02",
+        "episode_evidence_url": "https://explorepartsunknown.com/uruguay/uruguay-what-to-eat/",
+        "coordinate_evidence_url": "https://mapcarta.com/es/N4426372895"
       }
     },
     {
@@ -11248,21 +11248,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -56.171794,
-          -34.907899
+          -56.1720161,
+          -34.9079514
         ]
       },
       "properties": {
         "id": "S11-010",
         "season": 11,
-        "name": "Bar Las Flores",
+        "name": "Bar Las Flores (Bulevar España 2051)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=-34.907899%2C-56.171794",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "external_public_property_coordinate_approximate",
+        "match_status": "official_episode_named_venue_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=-34.9079514%2C-56.1720161",
+        "episode": "S11E02",
+        "episode_evidence_url": "https://explorepartsunknown.com/uruguay/uruguay-what-to-eat/",
+        "coordinate_evidence_url": "https://untappd.com/v/bar-las-flores/4467288"
       }
     },
     {
@@ -11277,14 +11277,14 @@
       "properties": {
         "id": "S11-011",
         "season": 11,
-        "name": "Cantina del Vigía",
+        "name": "Cantina del Vigía (Zelmar Michelini 744, Maldonado)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
+        "coordinate_status": "external_public_property_coordinate_approximate",
+        "match_status": "official_episode_named_venue_and_locality_matched",
         "google_maps_url": "https://www.google.com/maps/search/?api=1&query=-34.910493%2C-54.960748",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "episode": "S11E02",
+        "episode_evidence_url": "https://explorepartsunknown.com/uruguay/uruguay-what-to-eat/",
+        "coordinate_evidence_url": "https://www.yellowpages.net/phone-598-42268075-an-hui-restaurant-Maldonado-UYEN58488.html"
       }
     },
     {
@@ -11292,21 +11292,43 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -54.633755,
-          -34.842234
+          -54.9370929,
+          -34.9383844
+        ]
+      },
+      "properties": {
+        "id": "S11-012",
+        "season": 11,
+        "name": "Las Nenas Steakhouse (Pernambuco & Avenida París; current operation unverified)",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
+        "coordinate_status": "external_historical_property_coordinate_approximate",
+        "match_status": "official_episode_named_venue_current_operation_unverified",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=-34.9383844%2C-54.9370929",
+        "episode": "S11E02",
+        "episode_evidence_url": "https://explorepartsunknown.com/uruguay/uruguay-what-to-eat/",
+        "coordinate_evidence_url": "https://uy.near-place.com/las-nenas-steak-house-pernambuco-av-paris-punta-del-este"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -54.56291,
+          -34.77701
         ]
       },
       "properties": {
         "id": "S11-013",
         "season": 11,
-        "name": "Parador La Huella",
+        "name": "Parador La Caracola (historical Laguna Garzón area; demolished, not La Huella)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=-34.842234%2C-54.633755",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "external_public_area_coordinate_approximate",
+        "match_status": "official_episode_historical_area_confirmed",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=-34.77701%2C-54.56291",
+        "episode": "S11E02",
+        "episode_evidence_url": "https://explorepartsunknown.com/uruguay/uruguay-what-to-eat/",
+        "coordinate_evidence_url": "https://mapcarta.com/19230760"
       }
     },
     {
@@ -12099,6 +12121,28 @@
         "episode": "S11E08",
         "episode_evidence_url": "https://www.explorepartsunknown.com/bhutan/eat-like-bourdain-bhutan/",
         "coordinate_evidence_url": "https://drukneykor.gov.bt/job/chimi-lhakhang/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -56.200053,
+          -34.909668
+        ]
+      },
+      "properties": {
+        "id": "S11-X003",
+        "season": 11,
+        "name": "La Ronda Café (Ciudadela 1182; reopened under new ownership)",
+        "source_map": "https://explorepartsunknown.com/uruguay/uruguay-what-to-eat/",
+        "coordinate_status": "external_public_property_coordinate_approximate",
+        "match_status": "official_episode_historical_venue_confirmed",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=-34.909668%2C-56.200053",
+        "episode": "S11E02",
+        "episode_evidence_url": "https://explorepartsunknown.com/uruguay/uruguay-what-to-eat/",
+        "coordinate_evidence_url": "https://www.corner.inc/place/p9egQbeAem3q"
       }
     },
     {
