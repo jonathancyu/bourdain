@@ -7904,21 +7904,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -86.749294,
-          36.181146
+          -86.74914997394067,
+          36.18112577151236
         ]
       },
       "properties": {
         "id": "S08-007",
         "season": 8,
-        "name": "Dino's Bar",
+        "name": "Dino's (411 Gallatin Ave)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=36.181146%2C-86.749294",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "external_public_property_coordinate_corrected",
+        "match_status": "official_episode_named_venue_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=36.18112577151236%2C-86.74914997394067",
+        "episode": "S08E02",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/nashville/episode-intel-from-nashville/",
+        "coordinate_evidence_url": "https://maps.nashville.gov/arcgis/rest/services/Addressing/AddressPoints/MapServer/0/query?where=FullAddress%3D%27411%20GALLATIN%20AVE%27&outFields=OBJECTID%2Capn%2CFullAddress%2CCity&returnGeometry=true&outSR=4326&f=json"
       }
     },
     {
@@ -7926,21 +7926,43 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -86.761396,
-          36.174049
+          -86.775678,
+          36.153504
+        ]
+      },
+      "properties": {
+        "id": "S08-008",
+        "season": 8,
+        "name": "Dandgure's Cafeteria (historical storefront area, 538 Lafayette St; closed June 2022)",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
+        "coordinate_status": "external_public_historical_geotagged_photo_area_approximate",
+        "match_status": "official_episode_historical_venue_closed",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=36.153504%2C-86.775678",
+        "episode": "S08E02",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/nashville/episode-intel-from-nashville/",
+        "coordinate_evidence_url": "https://www.flickr.com/photos/brent_nashville/2209263556"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -86.76135809126774,
+          36.17399886690453
         ]
       },
       "properties": {
         "id": "S08-009",
         "season": 8,
-        "name": "Bolton's Spicy Chicken & Fish",
+        "name": "Bolton's Spicy Chicken & Fish (624 Main St)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=36.174049%2C-86.761396",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "external_public_property_coordinate_corrected",
+        "match_status": "official_episode_named_venue_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=36.17399886690453%2C-86.76135809126774",
+        "episode": "S08E02",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/nashville/episode-intel-from-nashville/",
+        "coordinate_evidence_url": "https://maps.nashville.gov/arcgis/rest/services/Addressing/AddressPoints/MapServer/0/query?where=FullAddress%3D%27624%20MAIN%20ST%27&outFields=OBJECTID%2Capn%2CFullAddress%2CCity&returnGeometry=true&outSR=4326&f=json"
       }
     },
     {
@@ -7948,21 +7970,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -86.787262,
-          36.176923
+          -86.78711846917425,
+          36.17697417667937
         ]
       },
       "properties": {
         "id": "S08-011",
         "season": 8,
-        "name": "City House",
+        "name": "City House (1222 4th Ave N)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=36.176923%2C-86.787262",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "external_public_property_coordinate_corrected",
+        "match_status": "official_episode_named_venue_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=36.17697417667937%2C-86.78711846917425",
+        "episode": "S08E02",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/nashville/episode-intel-from-nashville/",
+        "coordinate_evidence_url": "https://maps.nashville.gov/arcgis/rest/services/Addressing/AddressPoints/MapServer/0/query?where=FullAddress%3D%271222%204TH%20AVE%20N%27&outFields=OBJECTID%2Capn%2CFullAddress%2CCity&returnGeometry=true&outSR=4326&f=json"
       }
     },
     {
@@ -7992,21 +8014,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -86.794081,
-          36.151278
+          -86.79403945896793,
+          36.15122269014143
         ]
       },
       "properties": {
         "id": "S08-014",
         "season": 8,
-        "name": "The Patterson House",
+        "name": "The Patterson House (historical ground floor, 1711 Division St; relocated 2025)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
-        "coordinate_status": "historical_or_relocated_check",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=36.151278%2C-86.794081",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "external_public_historical_property_coordinate_approximate",
+        "match_status": "official_episode_historical_venue_relocated",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=36.15122269014143%2C-86.79403945896793",
+        "episode": "S08E02",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/nashville/episode-intel-from-nashville/",
+        "coordinate_evidence_url": "https://maps.nashville.gov/arcgis/rest/services/Addressing/AddressPoints/MapServer/0/query?where=FullAddress%3D%271711%20DIVISION%20ST%27&outFields=OBJECTID%2Capn%2CFullAddress%2CCity&returnGeometry=true&outSR=4326&f=json"
       }
     },
     {
@@ -8014,21 +8036,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -86.794101,
-          36.15128
+          -86.79403945896793,
+          36.15122269014143
         ]
       },
       "properties": {
         "id": "S08-015",
         "season": 8,
-        "name": "The Catbird Seat",
+        "name": "The Catbird Seat (historical upper floor, 1711 Division St; relocated 2025)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
-        "coordinate_status": "historical_or_relocated_check",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=36.15128%2C-86.794101",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "external_public_historical_property_coordinate_approximate",
+        "match_status": "official_episode_historical_venue_relocated",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=36.15122269014143%2C-86.79403945896793",
+        "episode": "S08E02",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/nashville/episode-intel-from-nashville/",
+        "coordinate_evidence_url": "https://maps.nashville.gov/arcgis/rest/services/Addressing/AddressPoints/MapServer/0/query?where=FullAddress%3D%271711%20DIVISION%20ST%27&outFields=OBJECTID%2Capn%2CFullAddress%2CCity&returnGeometry=true&outSR=4326&f=json"
       }
     },
     {
@@ -8036,21 +8058,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -86.767778,
-          36.158383
+          -86.76774,
+          36.15829
         ]
       },
       "properties": {
         "id": "S08-017",
         "season": 8,
-        "name": "Pinewood Social",
+        "name": "Pinewood Social (33 Peabody St, Trolley Barns)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=36.158383%2C-86.767778",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "external_public_property_coordinate_corrected",
+        "match_status": "official_episode_named_venue_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=36.15829%2C-86.76774",
+        "episode": "S08E02",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/nashville/episode-intel-from-nashville/",
+        "coordinate_evidence_url": "https://mapcarta.com/W430869264"
       }
     },
     {
