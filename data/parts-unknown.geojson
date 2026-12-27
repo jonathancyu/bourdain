@@ -9224,21 +9224,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -1.985492,
-          43.323411
+          -1.98553,
+          43.3234
         ]
       },
       "properties": {
         "id": "S09-008",
         "season": 9,
-        "name": "Ganbara",
+        "name": "Ganbara (San Jeronimo Kalea 21)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=43.323411%2C-1.985492",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "external_public_venue_coordinate",
+        "match_status": "official_episode_named_venue_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=43.3234%2C-1.98553",
+        "episode": "S09E02",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/san-sebastian/episode-intel-from-san-sebastian/",
+        "coordinate_evidence_url": "https://mapcarta.com/N1662752185"
       }
     },
     {
@@ -9246,21 +9246,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -1.925842,
-          43.329162
+          -1.92594,
+          43.32921
         ]
       },
       "properties": {
         "id": "S09-009",
         "season": 9,
-        "name": "Albaola Itsas Kultur Faktoria",
+        "name": "Albaola Itsas Kultur Faktoria (Ondartxo, Pasaia; production visit confirmed)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=43.329162%2C-1.925842",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "external_public_museum_coordinate",
+        "match_status": "contemporaneous_production_visit_reported_broadcast_scene_not_independently_verified",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=43.32921%2C-1.92594",
+        "episode": "S09E02",
+        "episode_evidence_url": "https://gipuzkoadigital.com/tag/albaola-ha-cumplido-3-anos/",
+        "coordinate_evidence_url": "https://mapcarta.com/N3971804099"
       }
     },
     {
@@ -9275,13 +9275,13 @@
       "properties": {
         "id": "S09-010",
         "season": 9,
-        "name": "Elkano (Getaria)",
+        "name": "Elkano (Herrerieta Kalea 2, Getaria)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
         "coordinate_status": "external_public_venue_coordinate_corrected_from_fan_map",
         "match_status": "official_episode_named_venue_and_locality_matched",
         "google_maps_url": "https://www.google.com/maps/search/?api=1&query=43.303%2C-2.20499",
-        "episode": "",
-        "episode_evidence_url": "https://www.explorepartsunknown.com/destination/san-sebastian/",
+        "episode": "S09E02",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/san-sebastian/episode-intel-from-san-sebastian/",
         "coordinate_evidence_url": "https://es.geoview.info/elkano%2C2131687818n"
       }
     },
@@ -9290,21 +9290,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -1.949292,
-          43.321449
+          -1.94924,
+          43.32148
         ]
       },
       "properties": {
         "id": "S09-011",
         "season": 9,
-        "name": "Arzak",
+        "name": "Arzak (Alcalde Elósegui 273)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=43.321449%2C-1.949292",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "external_public_venue_coordinate",
+        "match_status": "official_episode_named_venue_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=43.32148%2C-1.94924",
+        "episode": "S09E02",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/san-sebastian/episode-intel-from-san-sebastian/",
+        "coordinate_evidence_url": "https://mapcarta.com/N277280401"
       }
     },
     {
@@ -9312,21 +9312,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -1.597212,
-          43.400445
+          -1.597846,
+          43.400756
         ]
       },
       "properties": {
         "id": "S09-012",
         "season": 9,
-        "name": "Ostalapia",
+        "name": "La Ferme Ostalapia (2621 Chemin Ostalapia, Ahetze, France)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=43.400445%2C-1.597212",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "external_public_tourism_venue_coordinate_approximate",
+        "match_status": "official_episode_named_venue_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=43.400756%2C-1.597846",
+        "episode": "S09E02",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/san-sebastian/episode-intel-from-san-sebastian/",
+        "coordinate_evidence_url": "https://www.cirkwi.com/en/point-interet/889504-restaurant-ferme-ostalapia"
       }
     },
     {
@@ -9334,21 +9334,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -1.987381,
-          43.323656
+          -1.98738,
+          43.32367
         ]
       },
       "properties": {
         "id": "S09-013",
         "season": 9,
-        "name": "Sociedad Aizepe",
+        "name": "Sociedad Aizepe (members-only gastronomic association; production visit)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=43.323656%2C-1.987381",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "external_registered_association_coordinate",
+        "match_status": "contemporaneous_production_visit_reported_members_only_not_public_restaurant",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=43.32367%2C-1.98738",
+        "episode": "S09E02",
+        "episode_evidence_url": "https://www.mundodeportivo.com/futbol/real-sociedad/20170311/42797906016/el-presidente-de-kaiarriba-actor-improvisado-en-un-spot-para-el-derbi.html",
+        "coordinate_evidence_url": "https://mapcarta.com/es/N13517916679"
       }
     },
     {
@@ -9356,21 +9356,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -2.598469,
-          43.115872
+          -2.59844,
+          43.11591
         ]
       },
       "properties": {
         "id": "S09-014",
         "season": 9,
-        "name": "Asador Etxebarri",
+        "name": "Asador Etxebarri (San Juan Plaza 1, Axpe, Atxondo)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=43.115872%2C-2.598469",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "external_public_venue_coordinate",
+        "match_status": "official_episode_named_venue_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=43.11591%2C-2.59844",
+        "episode": "S09E02",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/san-sebastian/episode-intel-from-san-sebastian/",
+        "coordinate_evidence_url": "https://mapcarta.com/N4973313023"
       }
     },
     {
@@ -9378,21 +9378,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -1.984459,
-          43.323337
+          -1.98441,
+          43.32334
         ]
       },
       "properties": {
         "id": "S09-015",
         "season": 9,
-        "name": "Casa Urola",
+        "name": "Casa Urola (Fermin Calbeton Kalea 20)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=43.323337%2C-1.984459",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "external_public_venue_coordinate",
+        "match_status": "official_episode_named_venue_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=43.32334%2C-1.98441",
+        "episode": "S09E02",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/san-sebastian/episode-intel-from-san-sebastian/",
+        "coordinate_evidence_url": "https://mapcarta.com/N2160061581"
       }
     },
     {
@@ -9987,6 +9987,28 @@
         "episode": "S09E03",
         "episode_evidence_url": "https://www.explorepartsunknown.com/laos/episode-intel-from-laos/",
         "coordinate_evidence_url": "https://mapcarta.com/N689779427"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.98558,
+          43.32351
+        ]
+      },
+      "properties": {
+        "id": "S09-X002",
+        "season": 9,
+        "name": "Zapore Jai (San Jeronimo Kalea 21; deli distinct from Ganbara)",
+        "source_map": "https://www.explorepartsunknown.com/san-sebastian/episode-intel-from-san-sebastian/",
+        "coordinate_status": "external_public_venue_coordinate",
+        "match_status": "official_episode_photo_caption_named_venue_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=43.32351%2C-1.98558",
+        "episode": "S09E02",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/san-sebastian/episode-intel-from-san-sebastian/",
+        "coordinate_evidence_url": "https://mapcarta.com/N13519805364"
       }
     },
     {
