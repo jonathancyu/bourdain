@@ -9752,21 +9752,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          58.563091,
-          23.619344
+          58.56383,
+          23.61932
         ]
       },
       "properties": {
         "id": "S09-037",
         "season": 9,
-        "name": "Mutrah Souq",
+        "name": "Mutrah Souq (market area; exact episode visit unverified)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=23.619344%2C58.563091",
+        "coordinate_status": "external_public_area_coordinate_corroborated",
+        "match_status": "fan_map_area_geography_only_episode_visit_unverified",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=23.61932%2C58.56383",
         "episode": "",
         "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_evidence_url": "https://mapcarta.com/W35683630"
       }
     },
     {
@@ -9774,21 +9774,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          58.572933,
-          23.622831
+          58.5622,
+          23.622208
         ]
       },
       "properties": {
         "id": "S09-038",
         "season": 9,
-        "name": "Mutrah Corniche",
+        "name": "Muttrah Corniche (waterfront area, not a specific filming point)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=23.622831%2C58.572933",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "external_public_area_coordinate_approximate",
+        "match_status": "official_episode_named_restaurant_context_area",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=23.622208%2C58.5622",
+        "episode": "S09E06",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/oman/episode-intel-from-oman/",
+        "coordinate_evidence_url": "https://commons.wikimedia.org/wiki/File%3AMuscat%2C_lungomare_di_al-mutrah.jpg"
       }
     },
     {
@@ -9796,21 +9796,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          58.561146,
-          23.62462
+          58.56114,
+          23.62442
         ]
       },
       "properties": {
         "id": "S09-039",
         "season": 9,
-        "name": "Bait Al Luban Restaurant",
+        "name": "Bait Al Luban (original Muttrah Corniche, Al Mina St)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=23.62462%2C58.561146",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "external_public_venue_coordinate_corroborated",
+        "match_status": "official_episode_named_venue_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=23.62442%2C58.56114",
+        "episode": "S09E06",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/oman/episode-intel-from-oman/",
+        "coordinate_evidence_url": "https://mapcarta.com/N4204738597"
       }
     },
     {
@@ -9818,21 +9818,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          57.28751,
-          23.102551
+          57.29374,
+          23.11833
         ]
       },
       "properties": {
         "id": "S09-040",
         "season": 9,
-        "name": "Al Hamra",
+        "name": "Al Hamra (town area only)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=23.102551%2C57.28751",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "external_public_town_coordinate_approximate",
+        "match_status": "official_episode_photo_caption_town_area_only_private_home_excluded",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=23.11833%2C57.29374",
+        "episode": "S09E06",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/oman/episode-intel-from-oman/",
+        "coordinate_evidence_url": "https://mapcarta.com/12924232"
       }
     },
     {
@@ -9840,21 +9840,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          58.72224,
-          22.399969
+          58.71,
+          21.75
         ]
       },
       "properties": {
         "id": "S09-041",
         "season": 9,
-        "name": "Sharqiya Sands",
+        "name": "Sharqiya / Wahiba Sands (desert region, exact camp unverified)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=22.399969%2C58.72224",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "external_public_region_coordinate_approximate",
+        "match_status": "official_episode_named_region_exact_camp_unverified",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=21.75%2C58.71",
+        "episode": "S09E06",
+        "episode_evidence_url": "https://cnnpressroom.blogs.cnn.com/2017/04/11/an-alternative-tour-of-los-angeles-kicks-off-season-nine-of-cnn-original-series-anthony-bourdain-parts-unknown-sunday-april-30-at-9pm/amp/",
+        "coordinate_evidence_url": "https://mapcarta.com/Wahiba_Sands"
       }
     },
     {
@@ -10053,6 +10053,28 @@
         "episode": "S09E02",
         "episode_evidence_url": "https://www.explorepartsunknown.com/san-sebastian/episode-intel-from-san-sebastian/",
         "coordinate_evidence_url": "https://mapcarta.com/N13519805364"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          58.44601,
+          23.6086
+        ]
+      },
+      "properties": {
+        "id": "S09-X003",
+        "season": 9,
+        "name": "Feeney’s Restaurant & Bar (historical Beach Bay Hotel property)",
+        "source_map": "https://www.explorepartsunknown.com/oman/episode-intel-from-oman/",
+        "coordinate_status": "external_public_historical_property_coordinate_approximate",
+        "match_status": "official_episode_named_historical_venue_current_status_unverified",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=23.6086%2C58.44601",
+        "episode": "S09E06",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/oman/episode-intel-from-oman/",
+        "coordinate_evidence_url": "https://mapcarta.com/32569578"
       }
     },
     {
