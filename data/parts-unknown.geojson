@@ -12502,21 +12502,43 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -103.250164,
-          29.249819
+          -104.0178,
+          30.3099
+        ]
+      },
+      "properties": {
+        "id": "S12-019",
+        "season": 12,
+        "name": "Lost Horse Saloon (historical, 306 E San Antonio St)",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
+        "coordinate_status": "external_public_historical_property_coordinate_approximate",
+        "match_status": "official_episode_named_historical_venue_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=30.3099%2C-104.0178",
+        "episode": "S12E05",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/west-texas/eat-like-bourdain-west-texas/",
+        "coordinate_evidence_url": "https://pintown.com/dir/marfa-tx/bars-and-pubs/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -103.205894470215,
+          29.3278388977051
         ]
       },
       "properties": {
         "id": "S12-020",
         "season": 12,
-        "name": "Big Bend National Park",
+        "name": "Big Bend National Park (area, exact meal site unknown)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=29.249819%2C-103.250164",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "external_public_area_coordinate_approximate",
+        "match_status": "official_episode_area_not_exact_scene",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=29.3278388977051%2C-103.205894470215",
+        "episode": "S12E05",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/west-texas/eat-like-bourdain-west-texas/",
+        "coordinate_evidence_url": "https://www.nps.gov/npgallery/AssetDetail/a1647b7e-fdee-4350-891a-afbd28331d1c"
       }
     },
     {
@@ -12524,21 +12546,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -104.412181,
-          29.564045
+          -104.4121813,
+          29.5640454
         ]
       },
       "properties": {
         "id": "S12-021",
         "season": 12,
-        "name": "El Mexico de Ayer",
+        "name": "El México de Ayer (Calle Sexta 1711, Ojinaga)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=29.564045%2C-104.412181",
-        "episode": "",
+        "coordinate_status": "external_public_venue_coordinate",
+        "match_status": "official_episode_named_venue_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=29.5640454%2C-104.4121813",
+        "episode": "S12E05",
         "episode_evidence_url": "https://www.explorepartsunknown.com/west-texas/eat-like-bourdain-west-texas/",
-        "coordinate_evidence_url": ""
+        "coordinate_evidence_url": "https://es.restaurantguru.com/El-Mexico-De-Ayer-Chihuahua"
       }
     },
     {
@@ -12546,21 +12568,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -103.246126,
-          30.206854
+          -103.24613,
+          30.20688
         ]
       },
       "properties": {
         "id": "S12-022",
         "season": 12,
-        "name": "White Buffalo Bar",
+        "name": "White Buffalo Bar (Gage Hotel property, 102 NW 1st St)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=30.206854%2C-103.246126",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "external_public_property_coordinate_approximate",
+        "match_status": "independent_episode_filming_venue_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=30.20688%2C-103.24613",
+        "episode": "S12E05",
+        "episode_evidence_url": "https://www.expressnews.com/food-culture/article/best-Texas-road-trip-restaurant-stops-17211793.php",
+        "coordinate_evidence_url": "https://mapcarta.com/W273574077"
       }
     },
     {
@@ -12568,21 +12590,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -104.01929,
-          30.30666
+          -104.0195,
+          30.3067
         ]
       },
       "properties": {
         "id": "S12-025",
         "season": 12,
-        "name": "Marfa Burrito",
+        "name": "Marfa Burrito (original 515 S Highland Ave)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=30.30666%2C-104.01929",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "external_public_property_coordinate_approximate",
+        "match_status": "official_episode_named_venue_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=30.3067%2C-104.0195",
+        "episode": "S12E05",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/west-texas/eat-like-bourdain-west-texas/",
+        "coordinate_evidence_url": "https://pintown.com/dir/marfa-tx/restaurants/"
       }
     },
     {
@@ -12744,21 +12766,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -103.246152,
-          30.2068652
+          -103.24613,
+          30.20688
         ]
       },
       "properties": {
         "id": "S12-X001",
         "season": 12,
-        "name": "12 Gage Restaurant (Gage Hotel property)",
+        "name": "12 Gage Restaurant (Gage Hotel property, 102 NW 1st St)",
         "source_map": "https://www.explorepartsunknown.com/west-texas/eat-like-bourdain-west-texas/",
         "coordinate_status": "external_public_property_coordinate_approximate",
         "match_status": "official_episode_named_venue_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=30.2068652%2C-103.246152",
-        "episode": "",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=30.20688%2C-103.24613",
+        "episode": "S12E05",
         "episode_evidence_url": "https://www.explorepartsunknown.com/west-texas/eat-like-bourdain-west-texas/",
-        "coordinate_evidence_url": "https://opengovny.com/place/ChIJyYi_PUbL8YYRuMIJDhXHu8c"
+        "coordinate_evidence_url": "https://mapcarta.com/W273574077"
       }
     },
     {
