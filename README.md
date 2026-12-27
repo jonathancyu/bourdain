@@ -2,7 +2,7 @@
 
 A work-in-progress, importable index of public places appearing in Anthony Bourdain: Parts Unknown. This is an independent fan project, not an official show resource.
 
-**Current snapshot (December 27, 2026): 580 public map points across all 12 seasons. First search pass and initial audit of all 93 official destination guides complete; 46 missing or misidentified source references have been identified. Corrections and historical location verification are in progress.** A map match is not independent proof that Bourdain visited the exact point. The collection includes public restaurants, markets, hotels, bars, cultural sites and geographic references, not just restaurants.
+**Current snapshot (December 27, 2026): 582 public map points across all 12 seasons. First search pass and initial audit of all 93 official destination guides complete; 46 missing or misidentified source references have been identified. Corrections and historical location verification are in progress.** A map match is not independent proof that Bourdain visited the exact point. The collection includes public restaurants, markets, hotels, bars, cultural sites and geographic references, not just restaurants.
 
 ## Download & import
 
@@ -184,6 +184,8 @@ The audit considers the episode-specific eating lists and other distinguishable 
 
 - Uruguay (S11E02): all nine public venue/area references in the [official episode guide](https://explorepartsunknown.com/uruguay/uruguay-what-to-eat/), including previously recovered Parrillada El Alemán, now have independently published geographic evidence. Bar Arocena (1564 Av. Alfredo Arocena), Jacinto (Sarandí 349), Escaramuza café (Pablo de María 1185), Bar Las Flores (Bulevar España 2051, not the Garibaldi namesake), and Cantina del Vigía (Zelmar Michelini 744) are mapped at the named properties. **Las Nenas Steakhouse** recovered at [Pernambuco and Av. París](https://uy.near-place.com/las-nenas-steak-house-pernambuco-av-paris-punta-del-este); current operation is not confirmed. **La Ronda Café** recovered at Ciudadela 1182, marked closed in the 2018 guide but [reopened December 2020 under new ownership](https://www.busqueda.com.uy/Gastronomia/Coraje-y-creatividad-siete-nuevas-propuestas-gastronomicas-de-Montevideo-uc784288) and [mapped at the same address](https://www.corner.inc/place/p9egQbeAem3q). **La Caracola**, not La Huella, is the Parts Unknown dinner site; [contemporaneous 2015 reporting](https://www.uol.com.br/nossa/viagem/noticias/2015/03/06/restaurantes-paradores-no-litoral-do-uruguai-sao-as-estrelas-do-verao.htm) places it by Laguna Garzón, while [2025 judicial-inspection reporting](https://correopuntadeleste.com/inspeccion-judicial-en-el-sitio-del-desaparecido-restaurante-la-caracola-en-laguna-garzon/) confirms the former building no longer exists. The replacement point represents the [lagoon area](https://mapcarta.com/19230760), not an exact site or access permission; observe [protected-area rules](https://www.ambiente.gub.uy/oan/snap/laguna-garzon/). La Huella is associated with [Bourdain's 2008 visit for a separate show](https://www.elpais.com.uy/informacion/descubriendo-un-paraiso-de-carne-y-fuego), not independently confirmed as his S11E02 dinner venue. Private family meal excluded. Coordinates approximate. [OpenStreetMap contributors](https://www.openstreetmap.org/copyright).
 
+- Bhutan (S11E08): all five public venue/area references in the [official episode guide](https://explorepartsunknown.com/bhutan/eat-like-bourdain-bhutan/) now have independent geographic evidence. **Menzu Shiri** recovered at [Norzin Lam 1, Thimphu](https://bt.near-place.com/menzu-shiri-fj9qpvq-norzin-lam-1-thimphu), at the named restaurant's directory point rather than the nearby Silver Wok coordinate; current operation remains unconfirmed. **Folk Heritage Restaurant** mapped at the [museum compound](https://www.windhorsetours.com/sights/folk-heritage-restaurant/). Chimi Lhakhang temple was previously recovered. **Pele La** and **Trongsa** are [pass](https://mapcarta.com/27638258) and [town](https://mapcarta.com/Trongsa) area references only; the guide does not identify the meal spots. **Mebartsho** is independently corroborated by [episode companion Darren Aronofsky](https://www.explorepartsunknown.com/bhutan/anthony-bourdain-darren-aronofsky/), with the existing geographic area reference retained. Phallus Centre Shop remains an unverified fan-map lead, not an identified filming venue. [OpenStreetMap contributors](https://www.openstreetmap.org/copyright).
+
 ## Coverage
 
 | Season | Points in this snapshot |
@@ -198,7 +200,7 @@ The audit considers the episode-specific eating lists and other distinguishable 
 | 8 | 51 |
 | 9 | 41 |
 | 10 | 49 |
-| 11 | 49 |
+| 11 | 51 |
 | 12 | 28 |
 
 Contributions and corrections welcome: include the season/episode, place name, location, and a source supporting the correction. A zero count does not mean a season has no places; it means it hasn't been processed in this snapshot.
