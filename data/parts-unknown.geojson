@@ -2514,21 +2514,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          74.867982,
-          31.634631
+          74.86797,
+          31.63458
         ]
       },
       "properties": {
         "id": "S03-000",
         "season": 3,
-        "name": "Pritam Dhaba",
+        "name": "Pritam Dhaba (opposite Amritsar railway station; episode visit unverified)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=31.634631%2C74.867982",
-        "episode": "",
+        "coordinate_status": "external_public_venue_coordinate",
+        "match_status": "fan_map_candidate_episode_visit_unverified",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=31.63458%2C74.86797",
+        "episode": "S03E01",
         "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_evidence_url": "https://indiarestros.com/r/pritam-dhaba-amritsar-junction-g1t8ca5wk8"
       }
     },
     {
@@ -2536,21 +2536,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          74.876474,
-          31.619962
+          74.8778821,
+          31.6195207
         ]
       },
       "properties": {
         "id": "S03-001",
         "season": 3,
-        "name": "Golden Temple",
+        "name": "Golden Temple — Guru ka Langar (community kitchen)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=31.619962%2C74.876474",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "external_public_venue_coordinate_corrected",
+        "match_status": "official_episode_named_venue_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=31.6195207%2C74.8778821",
+        "episode": "S03E01",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/punjab/punjab-episode-facts/",
+        "coordinate_evidence_url": "https://www.latlong.net/poi/langar-ghar-free-community-kitchen-459532"
       }
     },
     {
@@ -2558,21 +2558,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          74.869506,
-          31.649675
+          74.8694571,
+          31.6496992
         ]
       },
       "properties": {
         "id": "S03-002",
         "season": 3,
-        "name": "All India Famous Amritsari Kulcha",
+        "name": "All India Famous Amritsari Kulcha (Maqbool Road, shop 1)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=31.649675%2C74.869506",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "external_public_venue_coordinate",
+        "match_status": "official_episode_named_venue_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=31.6496992%2C74.8694571",
+        "episode": "S03E01",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/punjab/punjab-episode-facts/",
+        "coordinate_evidence_url": "https://eatoutmap.com/en/india/amritsar/all-india-famous-amritsari-kulcha"
       }
     },
     {
@@ -2580,21 +2580,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          74.884223,
-          31.642487
+          74.8840358,
+          31.6421862
         ]
       },
       "properties": {
         "id": "S03-003",
         "season": 3,
-        "name": "Beera Chicken House",
+        "name": "Beera Chicken House (100 Majitha Road)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=31.642487%2C74.884223",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "external_public_venue_coordinate",
+        "match_status": "official_episode_named_venue_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=31.6421862%2C74.8840358",
+        "episode": "S03E01",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/punjab/punjab-episode-facts/",
+        "coordinate_evidence_url": "https://www.latlong.net/poi/beera-chicken-house-675192"
       }
     },
     {
@@ -2602,21 +2602,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          77.173403,
-          31.104814
+          77.1708,
+          31.104
         ]
       },
       "properties": {
         "id": "S03-005",
         "season": 3,
-        "name": "Shimla",
+        "name": "Shimla (city area)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=31.104814%2C77.173403",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "external_public_geographic_area_coordinate",
+        "match_status": "official_episode_named_geographic_area_not_exact_scene",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=31.104%2C77.1708",
+        "episode": "S03E01",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/punjab/punjab-episode-facts/",
+        "coordinate_evidence_url": "https://mapcarta.com/Shimla"
       }
     },
     {
@@ -2624,21 +2624,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          77.178964,
-          31.108946
+          77.179065,
+          31.10882
         ]
       },
       "properties": {
         "id": "S03-006",
         "season": 3,
-        "name": "Chapslee",
+        "name": "Chapslee heritage hotel (Elysium Hill, Shimla)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=31.108946%2C77.178964",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "external_public_property_coordinate",
+        "match_status": "operator_confirms_episode_meal_and_location",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=31.10882%2C77.179065",
+        "episode": "S03E01",
+        "episode_evidence_url": "https://chapslee.co.in/pages/anglo-indian-cuisine.php",
+        "coordinate_evidence_url": "https://mcslogin.hp.gov.in/SecureFileStructure/DepartmentDetails/Doc/Fire%20Disaster%20Management%20Plan%20_2020-21_3_22_2022_17_219.pdf#page=112"
       }
     },
     {
@@ -3570,21 +3570,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          74.87282,
-          31.6242
+          74.8729981,
+          31.6242351
         ]
       },
       "properties": {
         "id": "S03-X001",
         "season": 3,
-        "name": "Kesar Da Dhaba (original)",
+        "name": "Kesar Da Dhaba (original, Chowk Passian)",
         "source_map": "https://www.explorepartsunknown.com/punjab/punjab-episode-facts/",
-        "coordinate_status": "external_public_venue_coordinate",
+        "coordinate_status": "external_public_venue_coordinate_corrected",
         "match_status": "official_episode_named_venue_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=31.6242%2C74.87282",
-        "episode": "",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=31.6242351%2C74.8729981",
+        "episode": "S03E01",
         "episode_evidence_url": "https://www.explorepartsunknown.com/punjab/punjab-episode-facts/",
-        "coordinate_evidence_url": "https://indiarestros.com/r/kesar-da-dhaba-hathi-gate-28j4t06sr0"
+        "coordinate_evidence_url": "https://www.kesardadhaba.com/contact-us/"
       }
     },
     {
