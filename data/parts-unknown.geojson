@@ -10001,12 +10001,12 @@
       "properties": {
         "id": "S10-000",
         "season": 10,
-        "name": "545 Whampoa Prawn Noodles (Tekka Centre)",
+        "name": "545 Whampoa Prawn Noodles (Tekka Centre #01-326)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
         "coordinate_status": "external_public_venue_coordinate_corrected_from_fan_map",
         "match_status": "official_episode_named_venue_and_locality_matched",
         "google_maps_url": "https://www.google.com/maps/search/?api=1&query=1.30585%2C103.85045",
-        "episode": "",
+        "episode": "S10E01",
         "episode_evidence_url": "https://www.explorepartsunknown.com/singapore/eat-like-bourdain/",
         "coordinate_evidence_url": "https://mapcarta.com/N12208677011"
       }
@@ -10016,21 +10016,43 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          103.885663,
-          1.31418
+          103.8590384,
+          1.3032005
+        ]
+      },
+      "properties": {
+        "id": "S10-001",
+        "season": 10,
+        "name": "Sabar Menanti II (historical 747 North Bridge Road; moved to 737)",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
+        "coordinate_status": "external_historical_public_property_coordinate",
+        "match_status": "official_episode_named_historical_venue_relocated",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=1.3032005%2C103.8590384",
+        "episode": "S10E01",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/singapore/eat-like-bourdain/",
+        "coordinate_evidence_url": "https://www.singaporeexpats.com/maps/1.30320052466271/103.859038439504/HOTEL-JJH/747-NORTH-BRIDGE-ROAD-HOTEL-JJH-SINGAPORE-198715/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.8855591,
+          1.3139098
         ]
       },
       "properties": {
         "id": "S10-002",
         "season": 10,
-        "name": "Lorong 29 Geylang",
+        "name": "Sing Lian Eating House (549 Geylang Road; filming branch disputed)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=1.31418%2C103.885663",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "external_public_venue_coordinate_approximate",
+        "match_status": "episode_location_disputed_guide_addresses_east_coast_road_guest_describes_geylang_coffeeshop",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=1.3139098%2C103.8855591",
+        "episode": "S10E01",
+        "episode_evidence_url": "https://sudhirtv.com/2018/07/25/two-weeks-with-tony/",
+        "coordinate_evidence_url": "https://untappd.com/v/lorong-29-xing-lian-eating-house/8795858/photos"
       }
     },
     {
@@ -10038,21 +10060,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          103.901215,
-          1.313282
+          103.90123,
+          1.31332
         ]
       },
       "properties": {
         "id": "S10-003",
         "season": 10,
-        "name": "Guan Hoe Soon Restaurant",
+        "name": "Guan Hoe Soon (historical 38–40 Joo Chiat Place; moved to 200 Joo Chiat Road)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=1.313282%2C103.901215",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "external_historical_public_commercial_property_coordinate_approximate",
+        "match_status": "official_episode_named_historical_venue_relocated",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=1.31332%2C103.90123",
+        "episode": "S10E01",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/singapore/eat-like-bourdain/",
+        "coordinate_evidence_url": "https://www.myguidesingapore.com/restaurants/guan-hoe-soon-restaurant"
       }
     },
     {
@@ -10060,21 +10082,43 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          103.803704,
-          1.285784
+          103.8036322,
+          1.2857419
         ]
       },
       "properties": {
         "id": "S10-004",
         "season": 10,
-        "name": "Keng Eng Kee Seafood",
+        "name": "Keng Eng Kee Seafood (124 Bukit Merah Lane 1; related restaurant, not filmed meal)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=1.285784%2C103.803704",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "external_public_venue_coordinate",
+        "match_status": "official_guide_related_restaurant_private_home_meal_not_restaurant_visit",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=1.2857419%2C103.8036322",
+        "episode": "S10E01",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/singapore/eat-like-bourdain/",
+        "coordinate_evidence_url": "https://opengovsg.com/place/ChIJu1Ef88sb2jER3Fc3W0QRoq8"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.84582,
+          1.28529
+        ]
+      },
+      "properties": {
+        "id": "S10-005",
+        "season": 10,
+        "name": "Hong Lim Market and Food Centre (531A Upper Cross Street; precise stall unconfirmed)",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
+        "coordinate_status": "external_public_market_building_coordinate",
+        "match_status": "official_episode_named_public_market_exact_stall_unconfirmed",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=1.28529%2C103.84582",
+        "episode": "S10E01",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/singapore/eat-like-bourdain/",
+        "coordinate_evidence_url": "https://mapcarta.com/W125836967"
       }
     },
     {
@@ -11065,6 +11109,50 @@
         "episode": "S10E08",
         "episode_evidence_url": "https://www.explorepartsunknown.com/southern-italy/eat-like-bourdain-8/",
         "coordinate_evidence_url": "https://monopolitourism.com/tour/civilita-marinara/porto-di-monopoli/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.86393,
+          1.28194
+        ]
+      },
+      "properties": {
+        "id": "S10-X005",
+        "season": 10,
+        "name": "Supertree by IndoChine (historical, closed 2019; now Supertree Observatory)",
+        "source_map": "https://www.explorepartsunknown.com/singapore/eat-like-bourdain/",
+        "coordinate_status": "external_historical_public_property_coordinate",
+        "match_status": "official_episode_named_historical_venue_closed",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=1.28194%2C103.86393",
+        "episode": "S10E01",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/singapore/eat-like-bourdain/",
+        "coordinate_evidence_url": "https://mapcarta.com/N8485491035"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.84572,
+          1.28073
+        ]
+      },
+      "properties": {
+        "id": "S10-X006",
+        "season": 10,
+        "name": "B28 whisky bar (historical 28 Ann Siang Road; closed)",
+        "source_map": "https://www.explorepartsunknown.com/singapore/eat-like-bourdain/",
+        "coordinate_status": "external_historical_public_property_coordinate",
+        "match_status": "official_episode_named_historical_venue_closed",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=1.28073%2C103.84572",
+        "episode": "S10E01",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/singapore/eat-like-bourdain/",
+        "coordinate_evidence_url": "https://www.sgpostalcode.com/postal/069708"
       }
     },
     {
