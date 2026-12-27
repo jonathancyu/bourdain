@@ -11556,21 +11556,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          114.152739,
-          22.282944
+          114.1527465,
+          22.2829476
         ]
       },
       "properties": {
         "id": "S11-029",
         "season": 11,
-        "name": "Leaf Dessert",
+        "name": "Leaf Dessert (2 Elgin Street)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=22.282944%2C114.152739",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "external_public_property_coordinate_approximate",
+        "match_status": "official_episode_named_venue_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=22.2829476%2C114.1527465",
+        "episode": "S11E05",
+        "episode_evidence_url": "https://explorepartsunknown.com/hong-kong/hong-kong-what-to-eat/",
+        "coordinate_evidence_url": "https://www.corner.inc/place/pZHSNmHWwud3"
       }
     },
     {
@@ -11585,13 +11585,13 @@
       "properties": {
         "id": "S11-030",
         "season": 11,
-        "name": "Keung Kee Dai Pai Dong",
+        "name": "Keung Kee Dai Pai Dong (episode-era Yiu Tung Street; exact stall coordinates unverified)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
         "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
+        "match_status": "official_episode_named_street_exact_stall_unverified",
         "google_maps_url": "https://www.google.com/maps/search/?api=1&query=22.328144%2C114.162698",
-        "episode": "",
-        "episode_evidence_url": "",
+        "episode": "S11E05",
+        "episode_evidence_url": "https://explorepartsunknown.com/hong-kong/hong-kong-what-to-eat/",
         "coordinate_evidence_url": ""
       }
     },
@@ -11600,21 +11600,65 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          114.172811,
-          22.296395
+          113.86362,
+          22.25415
+        ]
+      },
+      "properties": {
+        "id": "S11-031",
+        "season": 11,
+        "name": "Tai O fishing village (town area; exact meal spot unconfirmed)",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
+        "coordinate_status": "external_public_area_coordinate_approximate",
+        "match_status": "official_episode_public_area_confirmed",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=22.25415%2C113.86362",
+        "episode": "S11E05",
+        "episode_evidence_url": "https://explorepartsunknown.com/hong-kong/hong-kong-what-to-eat/",
+        "coordinate_evidence_url": "https://mapcarta.com/15983046"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.166913,
+          22.319732
+        ]
+      },
+      "properties": {
+        "id": "S11-032",
+        "season": 11,
+        "name": "China Cafe (historical 1077A Canton Road; closed 2019)",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
+        "coordinate_status": "external_historical_property_coordinate_approximate",
+        "match_status": "official_episode_historical_venue_confirmed",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=22.319732%2C114.166913",
+        "episode": "S11E05",
+        "episode_evidence_url": "https://explorepartsunknown.com/hong-kong/hong-kong-what-to-eat/",
+        "coordinate_evidence_url": "https://www.dresscodefinder.com/hong-kong/china-cafe"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.17285,
+          22.29639
         ]
       },
       "properties": {
         "id": "S11-033",
         "season": 11,
-        "name": "Sher-E-Punjab",
+        "name": "Sher-E-Punjab (Chungking Mansions, 1/F shop 102; building point)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=22.296395%2C114.172811",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "external_public_property_coordinate_approximate",
+        "match_status": "official_episode_named_venue_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=22.29639%2C114.17285",
+        "episode": "S11E05",
+        "episode_evidence_url": "https://explorepartsunknown.com/hong-kong/hong-kong-what-to-eat/",
+        "coordinate_evidence_url": "https://mapcarta.com/W39315991"
       }
     },
     {
@@ -11622,21 +11666,65 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          114.128236,
-          22.282966
+          114.12813,
+          22.282931
         ]
       },
       "properties": {
         "id": "S11-034",
         "season": 11,
-        "name": "Sun Hing Restaurant",
+        "name": "Sun Hing Restaurant (Shop C, 8 Smithfield Road)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=22.282966%2C114.128236",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "external_public_property_coordinate_approximate",
+        "match_status": "official_episode_named_venue_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=22.282931%2C114.12813",
+        "episode": "S11E05",
+        "episode_evidence_url": "https://explorepartsunknown.com/hong-kong/hong-kong-what-to-eat/",
+        "coordinate_evidence_url": "https://www.dresscodefinder.com/hong-kong/sun-hing-restaurant"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.1519,
+          22.28272
+        ]
+      },
+      "properties": {
+        "id": "S11-035",
+        "season": 11,
+        "name": "Happy Paradise (historical UG/F 52–56 Staunton Street; closed 2022)",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
+        "coordinate_status": "external_historical_property_coordinate_approximate",
+        "match_status": "official_episode_historical_venue_confirmed",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=22.28272%2C114.1519",
+        "episode": "S11E05",
+        "episode_evidence_url": "https://explorepartsunknown.com/hong-kong/hong-kong-what-to-eat/",
+        "coordinate_evidence_url": "https://www.dresscodefinder.com/hong-kong/happy-paradise"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.1630699,
+          22.3322331
+        ]
+      },
+      "properties": {
+        "id": "S11-036",
+        "season": 11,
+        "name": "Lau Sum Kee Noodle (48 Kweilin Street branch)",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
+        "coordinate_status": "external_public_property_coordinate_approximate",
+        "match_status": "official_episode_named_venue_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=22.3322331%2C114.1630699",
+        "episode": "S11E05",
+        "episode_evidence_url": "https://explorepartsunknown.com/hong-kong/hong-kong-what-to-eat/",
+        "coordinate_evidence_url": "https://www.corner.inc/place/pcq2QjdbmjP6"
       }
     },
     {
