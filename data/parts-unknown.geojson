@@ -4032,21 +4032,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          107.588518,
-          16.472564
+          107.58866,
+          16.47253
         ]
       },
       "properties": {
         "id": "S04-020",
         "season": 4,
-        "name": "Dong Ba Market",
+        "name": "Đông Ba Market (2 Trần Hưng Đạo, Huế; market area)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=16.472564%2C107.588518",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "external_public_geographic_area_coordinate",
+        "match_status": "official_episode_named_geographic_area_not_exact_scene",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=16.47253%2C107.58866",
+        "episode": "S04E04",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/vietnam/__trashed-4/",
+        "coordinate_evidence_url": "https://mapcarta.com/W161714451"
       }
     },
     {
@@ -4054,21 +4054,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          107.623218,
-          16.493693
+          107.6231091,
+          16.4939893
         ]
       },
       "properties": {
         "id": "S04-021",
         "season": 4,
-        "name": "Nhà hàng Duyên Anh",
+        "name": "Nhà hàng Duyên Anh (Tỉnh Lộ 10A, Vinh Vệ)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=16.493693%2C107.623218",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "external_public_venue_coordinate",
+        "match_status": "official_episode_named_venue_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=16.4939893%2C107.6231091",
+        "episode": "S04E04",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/vietnam/__trashed-4/",
+        "coordinate_evidence_url": "https://tanitour.vn/nha-hang-duyen-anh/"
       }
     },
     {
@@ -4083,10 +4083,10 @@
       "properties": {
         "id": "S04-023",
         "season": 4,
-        "name": "Quán bánh O Lé",
+        "name": "Quán bánh O Lé (Kim Long; episode visit unverified)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
         "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
+        "match_status": "fan_map_candidate_episode_visit_unverified",
         "google_maps_url": "https://www.google.com/maps/search/?api=1&query=16.460823%2C107.559677",
         "episode": "",
         "episode_evidence_url": "",
@@ -4861,6 +4861,72 @@
         "episode": "S04E07",
         "episode_evidence_url": "https://www.explorepartsunknown.com/massachusetts/eat-like-bourdain-massachusetts/",
         "coordinate_evidence_url": "https://arcgisserver.digital.mass.gov/arcgisserver/rest/services/AGOL/MassGIS_Master_Address_Points/MapServer/0/query?where=MASTER_ADDRESS_ID%3D218672&outFields=FULL_NUMBER_STANDARDIZED%2CSTREET_NAME%2CGEOGRAPHIC_TOWN%2CMASTER_ADDRESS_ID%2CPOINT_TYPE&returnGeometry=true&outSR=4326&f=json"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          107.55177,
+          16.45485
+        ]
+      },
+      "properties": {
+        "id": "S04-X005",
+        "season": 4,
+        "name": "An Hiên Garden House (58 Nguyễn Phúc Nguyên; public heritage property)",
+        "source_map": "https://www.explorepartsunknown.com/vietnam/__trashed-4/",
+        "coordinate_status": "external_public_property_coordinate_approximate",
+        "match_status": "official_episode_named_venue_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=16.45485%2C107.55177",
+        "episode": "S04E04",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/vietnam/__trashed-4/",
+        "coordinate_evidence_url": "https://mapcarta.com/35926852"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          107.1128,
+          17.07467
+        ]
+      },
+      "properties": {
+        "id": "S04-X006",
+        "season": 4,
+        "name": "Vịnh Mốc Tunnels (visitor museum area)",
+        "source_map": "https://tv.apple.com/us/episode/vietnam/umc.cmc.shnzo8m1aw4j1yh45t1gv5gk?showId=umc.cmc.xrp2ed2i1jymk90cwwglpfdf",
+        "coordinate_status": "external_public_geographic_area_coordinate",
+        "match_status": "episode_named_geographic_area_not_exact_scene",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=17.07467%2C107.1128",
+        "episode": "S04E04",
+        "episode_evidence_url": "https://tv.apple.com/us/episode/vietnam/umc.cmc.shnzo8m1aw4j1yh45t1gv5gk?showId=umc.cmc.xrp2ed2i1jymk90cwwglpfdf",
+        "coordinate_evidence_url": "https://mapcarta.com/N1016630582"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          107.57813,
+          16.46897
+        ]
+      },
+      "properties": {
+        "id": "S04-X007",
+        "season": 4,
+        "name": "Huế Imperial Citadel (visitor site area)",
+        "source_map": "https://tv.apple.com/us/episode/vietnam/umc.cmc.shnzo8m1aw4j1yh45t1gv5gk?showId=umc.cmc.xrp2ed2i1jymk90cwwglpfdf",
+        "coordinate_status": "external_public_geographic_area_coordinate",
+        "match_status": "episode_named_geographic_area_not_exact_scene",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=16.46897%2C107.57813",
+        "episode": "S04E04",
+        "episode_evidence_url": "https://tv.apple.com/us/episode/vietnam/umc.cmc.shnzo8m1aw4j1yh45t1gv5gk?showId=umc.cmc.xrp2ed2i1jymk90cwwglpfdf",
+        "coordinate_evidence_url": "https://mapcarta.com/N5182931945"
       }
     },
     {
