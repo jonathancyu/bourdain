@@ -3780,7 +3780,7 @@
         "coordinate_status": "external_public_property_coordinate_approximate",
         "match_status": "official_episode_named_venue_and_locality_matched",
         "google_maps_url": "https://www.google.com/maps/search/?api=1&query=40.861518%2C-73.898408",
-        "episode": "S04E03",
+        "episode": "S04E02",
         "episode_evidence_url": "https://www.explorepartsunknown.com/the-bronx/episode-intel-from-the-bronx/",
         "coordinate_evidence_url": "https://hellgatenyc.com/188-cuchifritos-bronx-review/"
       }
@@ -3846,7 +3846,7 @@
         "coordinate_status": "external_public_property_coordinate_approximate",
         "match_status": "official_episode_named_venue_and_locality_matched",
         "google_maps_url": "https://www.google.com/maps/search/?api=1&query=40.8948613%2C-73.856258",
-        "episode": "S04E03",
+        "episode": "S04E02",
         "episode_evidence_url": "https://www.explorepartsunknown.com/the-bronx/episode-intel-from-the-bronx/",
         "coordinate_evidence_url": "https://www.google.com/maps/place/Barry's+restaurant,+707+East+235th+Street,+Bronx,+NY/data=!4m5!3m4!1s0x89c2f32780ab8b5f:0x82cf2821ad6b8bcd!8m2!3d40.8948613!4d-73.856258"
       }
@@ -3868,7 +3868,7 @@
         "coordinate_status": "external_historical_storefront_property_coordinate_approximate",
         "match_status": "official_episode_venue_confirmed_with_2014_streetview_corrected_address",
         "google_maps_url": "https://www.google.com/maps/search/?api=1&query=40.8908697%2C-73.8488212",
-        "episode": "S04E03",
+        "episode": "S04E02",
         "episode_evidence_url": "https://www.explorepartsunknown.com/the-bronx/episode-intel-from-the-bronx/",
         "coordinate_evidence_url": "https://www.google.com/maps/@40.8907513,-73.8488974,40a,75y,35.51h,90t/data=!3m8!1e1!3m6!1st4WKx0dVJgpuz6iZ7T9kog!2e0!5s20141001T000000!6shttps:%2F%2Fstreetviewpixels-pa.clients6.google.com%2Fv1%2Fthumbnail%3Fcb_client%3Dmaps_sv.tactile%26w%3D900%26h%3D600%26pitch%3D0%26panoid%3Dt4WKx0dVJgpuz6iZ7T9kog%26yaw%3D35.510834!7i13312!8i6656"
       }
@@ -3890,7 +3890,7 @@
         "coordinate_status": "external_public_property_coordinate_approximate",
         "match_status": "official_episode_named_venue_and_locality_matched",
         "google_maps_url": "https://www.google.com/maps/search/?api=1&query=40.8541999%2C-73.7909125",
-        "episode": "S04E03",
+        "episode": "S04E02",
         "episode_evidence_url": "https://www.explorepartsunknown.com/the-bronx/episode-intel-from-the-bronx/",
         "coordinate_evidence_url": "https://www.google.com/maps/place/Sea+Shore+Restaurant/data=!4m6!3m5!1s0x89c28c7c7ad48611:0x9c6428ccc99d5cc2!8m2!3d40.8541999!4d-73.7909125!16s%2Fg%2F1tgw5z0j"
       }
@@ -3912,7 +3912,7 @@
         "coordinate_status": "external_public_property_coordinate_approximate",
         "match_status": "official_episode_named_venue_and_locality_matched",
         "google_maps_url": "https://www.google.com/maps/search/?api=1&query=40.885583%2C-73.909705",
-        "episode": "S04E03",
+        "episode": "S04E02",
         "episode_evidence_url": "https://www.explorepartsunknown.com/the-bronx/episode-intel-from-the-bronx/",
         "coordinate_evidence_url": "https://bronx.lehman.cuny.edu/api/views/mt6q-sf39/rows.pdf?accessType=DOWNLOAD#page=1353"
       }
@@ -3934,7 +3934,7 @@
         "coordinate_status": "external_public_property_coordinate_approximate",
         "match_status": "official_episode_named_venue_exact_branch_matched",
         "google_maps_url": "https://www.google.com/maps/search/?api=1&query=40.865605%2C-73.862309",
-        "episode": "S04E03",
+        "episode": "S04E02",
         "episode_evidence_url": "https://www.explorepartsunknown.com/the-bronx/episode-intel-from-the-bronx/",
         "coordinate_evidence_url": "https://bronx.lehman.cuny.edu/api/views/mt6q-sf39/rows.pdf?accessType=DOWNLOAD#page=541"
       }
@@ -3966,21 +3966,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -57.634918,
-          -25.282017
+          -57.63504,
+          -25.282026
         ]
       },
       "properties": {
         "id": "S04-016",
         "season": 4,
-        "name": "Lido Bar",
+        "name": "Lido Bar (historic Palma and Chile location; now Bar Nacional)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=-25.282017%2C-57.634918",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "external_public_historical_property_coordinate",
+        "match_status": "official_episode_named_venue_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=-25.282026%2C-57.63504",
+        "episode": "S04E03",
+        "episode_evidence_url": "https://explorepartsunknown.com/paraguay/eat-like-bourdain-paraguay/",
+        "coordinate_evidence_url": "https://maps.me/catalog/food/amenity-fast_food/lido-bar-960629289/"
       }
     },
     {
@@ -3988,21 +3988,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -57.61901,
-          -25.300919
+          -57.62311,
+          -25.29894
         ]
       },
       "properties": {
         "id": "S04-017",
         "season": 4,
-        "name": "Mercado Cuatro",
+        "name": "Mercado Municipal No. 4 (Asunción market area)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=-25.300919%2C-57.61901",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "external_public_geographic_area_coordinate",
+        "match_status": "official_episode_named_geographic_area_not_exact_scene",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=-25.29894%2C-57.62311",
+        "episode": "S04E03",
+        "episode_evidence_url": "https://explorepartsunknown.com/paraguay/eat-like-bourdain-paraguay/",
+        "coordinate_evidence_url": "https://mapcarta.com/W274735847"
       }
     },
     {
@@ -4010,21 +4010,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -57.818323,
-          -20.939102
+          -57.5246,
+          -25.0929
         ]
       },
       "properties": {
         "id": "S04-018",
         "season": 4,
-        "name": "Paraguay River",
+        "name": "Nueva Burdeos / Villa Hayes (Paraguay River meal region; exact boat location unknown)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=-20.939102%2C-57.818323",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "external_public_geographic_area_coordinate_corrected",
+        "match_status": "official_episode_named_geographic_area_not_exact_scene",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=-25.0929%2C-57.5246",
+        "episode": "S04E03",
+        "episode_evidence_url": "https://explorepartsunknown.com/paraguay/eat-like-bourdain-paraguay/",
+        "coordinate_evidence_url": "https://mapcarta.com/19219128"
       }
     },
     {
