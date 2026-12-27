@@ -2,7 +2,7 @@
 
 A work-in-progress, importable index of public places appearing in Anthony Bourdain: Parts Unknown. This is an independent fan project, not an official show resource.
 
-**Current snapshot (December 26, 2026): 561 public map points across all 12 seasons. First search pass and initial audit of all 93 official destination guides complete; 46 missing or misidentified source references have been identified. Corrections and historical location verification are in progress.** A map match is not independent proof that Bourdain visited the exact point. The collection includes public restaurants, markets, hotels, bars, cultural sites and geographic references, not just restaurants.
+**Current snapshot (December 26, 2026): 562 public map points across all 12 seasons. First search pass and initial audit of all 93 official destination guides complete; 46 missing or misidentified source references have been identified. Corrections and historical location verification are in progress.** A map match is not independent proof that Bourdain visited the exact point. The collection includes public restaurants, markets, hotels, bars, cultural sites and geographic references, not just restaurants.
 
 ## Download & import
 
@@ -162,11 +162,13 @@ The audit considers the episode-specific eating lists and other distinguishable 
 
 - Charleston (S06E08): the five named public businesses in the [official episode guide](https://www.explorepartsunknown.com/charleston/charleston-what-to-eat/) have additional geographic corroboration. The Griffon (18 Vendue Range) and FIG (232 Meeting) have local guide structured geographic metadata, and Husk (76 Queen) has an independent business-directory coordinate. **Waffle House #411, 325 Savannah Highway**, is the exact [operator-confirmed branch](https://locations.wafflehouse.com/charleston-sc-411/) with an approximate independently published address-coordinate reference. **Scott’s Bar-B-Que is the original family property at 2734 Hemingway Highway, Hemingway**, not Rodney Scott’s later Charleston restaurant; the [SC Picture Project](https://www.scpictureproject.org/williamsburg-county/scotts-bar-b-que.html) records its GPS location. The private home meal and unidentified cookout and fishing dock are not exported as exact filming pins; the named private home is intentionally not mapped.
 
+- Québec (S01E04): all six public businesses listed in the [official episode guide](https://www.explorepartsunknown.com/quebec/episode-intel-from-quebec/) now have an independent location reference. Le Continental (26 Rue Saint-Louis), L’Affaire est Ketchup (46 Rue Saint-Joseph Est), Wilensky’s (34 Avenue Fairmount Ouest), Liverpool House (2501 Rue Notre-Dame Ouest), and the Mirabel sugar shack Cabane à Sucre Au Pied de Cochon (11382 Rang de la Fresnière) have property-level corroboration from Wikivoyage, OpenStreetMap-derived listings, and the [cheese supplier’s mapped venue](https://missiska.com/points-de-vente/25/laurentides/mirabel/cabane-sucre-au-pied-de-cochon). Joe Beef (2491 Rue Notre-Dame Ouest) is an additional **guide-listed association**, not independently established as an on-camera dining stop; the episode follows its chefs and the guide lists the restaurant, but the original fan catalog omits it. It is classified separately from the five explicitly meal-described eateries. Coordinates are approximate. OpenStreetMap contributors: [ODbL attribution](https://www.openstreetmap.org/copyright).
+
 ## Coverage
 
 | Season | Points in this snapshot |
 |---:|---:|
-| 1 | 59 |
+| 1 | 60 |
 | 2 | 54 |
 | 3 | 47 |
 | 4 | 53 |
