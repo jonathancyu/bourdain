@@ -4098,21 +4098,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          39.189817,
-          -6.163206
+          39.18981,
+          -6.1633
         ]
       },
       "properties": {
         "id": "S04-024",
         "season": 4,
-        "name": "Jaw's Corner",
+        "name": "Jaws Corner (Baghani Street, Stone Town; public square)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=-6.163206%2C39.189817",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "external_public_geographic_area_coordinate",
+        "match_status": "official_episode_named_geographic_area_not_exact_scene",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=-6.1633%2C39.18981",
+        "episode": "S04E05",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/tanzania/eat-like-bourdain-11/",
+        "coordinate_evidence_url": "https://mapcarta.com/W355519347"
       }
     },
     {
@@ -4120,21 +4120,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          39.545223,
-          -6.315592
+          39.5468,
+          -6.3219
         ]
       },
       "properties": {
         "id": "S04-025",
         "season": 4,
-        "name": "Jambiani",
+        "name": "Jambiani (village area; episode visit unverified)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=-6.315592%2C39.545223",
+        "coordinate_status": "external_public_geographic_area_coordinate",
+        "match_status": "fan_map_candidate_episode_visit_unverified",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=-6.3219%2C39.5468",
         "episode": "",
         "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_evidence_url": "https://mapcarta.com/Jambiani"
       }
     },
     {
@@ -4142,21 +4142,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          39.526155,
-          -6.435086
+          39.1888,
+          -6.1606
         ]
       },
       "properties": {
         "id": "S04-026",
         "season": 4,
-        "name": "Forodhani Gardens",
+        "name": "Forodhani Gardens Night Market (Mizingani Road, Stone Town)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=-6.435086%2C39.526155",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "external_public_geographic_area_coordinate_corrected",
+        "match_status": "official_episode_named_geographic_area_not_exact_scene",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=-6.1606%2C39.1888",
+        "episode": "S04E05",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/tanzania/eat-like-bourdain-11/",
+        "coordinate_evidence_url": "https://tz.geoview.info/forodhani_park%2C1380038636w"
       }
     },
     {
@@ -4164,21 +4164,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          39.192073,
-          -6.162222
+          39.19,
+          -6.1627
         ]
       },
       "properties": {
         "id": "S04-027",
         "season": 4,
-        "name": "Stone Town",
+        "name": "Stone Town (historic district area)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=-6.162222%2C39.192073",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "external_public_geographic_area_coordinate",
+        "match_status": "official_episode_named_geographic_area_not_exact_scene",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=-6.1627%2C39.19",
+        "episode": "S04E05",
+        "episode_evidence_url": "https://explorepartsunknown.com/tanzania/bourdains-field-notes-tanzania/",
+        "coordinate_evidence_url": "https://mapcarta.com/Stone_Town"
       }
     },
     {
@@ -4186,21 +4186,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          36.682993,
-          -3.386925
+          36.6881,
+          -3.3697
         ]
       },
       "properties": {
         "id": "S04-028",
         "season": 4,
-        "name": "Arusha",
+        "name": "Arusha (city area; episode visit unverified)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=-3.386925%2C36.682993",
+        "coordinate_status": "external_public_geographic_area_coordinate",
+        "match_status": "fan_map_candidate_episode_visit_unverified",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=-3.3697%2C36.6881",
         "episode": "",
         "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_evidence_url": "https://mapcarta.com/Arusha"
       }
     },
     {
@@ -4208,21 +4208,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          35.58767,
-          -3.161752
+          35.58333,
+          -3.16667
         ]
       },
       "properties": {
         "id": "S04-029",
         "season": 4,
-        "name": "Ngorongoro Crater",
+        "name": "Ngorongoro Crater (conservation area; not exact safari stop)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=-3.161752%2C35.58767",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "external_public_geographic_area_coordinate",
+        "match_status": "official_episode_named_geographic_area_not_exact_scene",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=-3.16667%2C35.58333",
+        "episode": "S04E05",
+        "episode_evidence_url": "https://explorepartsunknown.com/tanzania/bourdains-field-notes-tanzania/",
+        "coordinate_evidence_url": "https://mapcarta.com/12648894"
       }
     },
     {
@@ -4230,21 +4230,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          35.499125,
-          -3.23991
+          35.49912,
+          -3.23956
         ]
       },
       "properties": {
         "id": "S04-030",
         "season": 4,
-        "name": "andBeyond Ngorongoro Crater Lodge",
+        "name": "&Beyond Ngorongoro Crater Lodge (historical property, closed for rebuild)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=-3.23991%2C35.499125",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "external_public_historical_property_coordinate",
+        "match_status": "official_episode_named_venue_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=-3.23956%2C35.49912",
+        "episode": "S04E05",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/tanzania/eat-like-bourdain-11/",
+        "coordinate_evidence_url": "https://mapcarta.com/35202122"
       }
     },
     {
@@ -4252,21 +4252,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          35.538423,
-          -3.192754
+          35.5357,
+          -3.1933
         ]
       },
       "properties": {
         "id": "S04-031",
         "season": 4,
-        "name": "Lake Magadi",
+        "name": "Lake Magadi (Ngorongoro Crater; episode visit unverified)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=-3.192754%2C35.538423",
+        "coordinate_status": "external_public_geographic_area_coordinate",
+        "match_status": "fan_map_candidate_episode_visit_unverified",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=-3.1933%2C35.5357",
         "episode": "",
         "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_evidence_url": "https://mapcarta.com/12656458"
       }
     },
     {
