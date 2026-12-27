@@ -2,7 +2,7 @@
 
 A work-in-progress, importable index of public places appearing in Anthony Bourdain: Parts Unknown. This is an independent fan project, not an official show resource.
 
-**Current snapshot (December 27, 2026): 569 public map points across all 12 seasons. First search pass and initial audit of all 93 official destination guides complete; 46 missing or misidentified source references have been identified. Corrections and historical location verification are in progress.** A map match is not independent proof that Bourdain visited the exact point. The collection includes public restaurants, markets, hotels, bars, cultural sites and geographic references, not just restaurants.
+**Current snapshot (December 27, 2026): 571 public map points across all 12 seasons. First search pass and initial audit of all 93 official destination guides complete; 46 missing or misidentified source references have been identified. Corrections and historical location verification are in progress.** A map match is not independent proof that Bourdain visited the exact point. The collection includes public restaurants, markets, hotels, bars, cultural sites and geographic references, not just restaurants.
 
 ## Download & import
 
@@ -174,6 +174,8 @@ The audit considers the episode-specific eating lists and other distinguishable 
 
 - Montana (S07E04): all three named public dining/drinking venues in the [official guide](https://explorepartsunknown.com/montana/montana-episode-facts/) have geographic corroboration. Lydia’s Supper Club (4915 Harrison Ave, Butte) matches [Montana’s official tourism dataset](https://data.visitmt.com/data/site/13664); Silver Dollar Saloon (133 S Main, Butte) and The Mint (102 N Main, Livingston) are supported by photographed historic property markers ([Silver Dollar](https://www.hmdb.org/m.asp?m=185547), [Mint](https://www.hmdb.org/m.asp?m=191387)) and current operator/address listings. The [CNN press release](https://cnnpressroom.blogs.cnn.com/2016/04/06/season-seven-of-anthony-bourdain-parts-unknown-the-peabody-emmy-award-winning-cnn-original-series-premieres-sunday-april-24-with-a-trip-to-manila/) specifically confirms the **Orphan Boy Mine** visit. The original fan point in central Butte is inconsistent with [Montana Tech’s Underground Mine Education Center](https://mtech.edu/research/umec/index.html) and [pre-episode reporting](https://www.mtpr.org/montana-news/2013-10-08/when-your-lab-class-is-100-feet-underground). Corrected to the public Montana Tech campus marker at 1300 W Park St, an institutional area reference only, not a mine entrance, exact underground scene, or permission to enter the research facility. The Crow Reservation visit is confirmed, but the fan-map Medicine Tail Coulee scene association is not independently established; no exact event location inferred. Private meals/hunting positions excluded.
 
+- Newfoundland (S11E03): the [official eating guide](https://www.explorepartsunknown.com/newfoundland/newfoundland-what-to-eat/) names five establishments and two geographic areas. Chafe's Landing (11 Main Road) has an [OSM property reference](https://mapcarta.com/W322683385) and [current operator address](https://chafeslanding.ca/contact-1); Christian's Pub (23 George Street) matches its [operator](https://christianspub.com/) and independent mapped location. **Raymonds** recovered as the former restaurant at 95 Water Street; the [heritage register map](https://heritagenl.ca/heritage-property/javelin-house-city-of-st-johns-heritage-site/) identifies the building, and the restaurant is reported permanently closed. **Big R** corrected from its Blackmarsh-area point to the [historical Harvey Road branch](https://firmania.ca/st-john-s/big-r-463798) at 69 Harvey; [local reporting](https://theindependent.ca/commentary/saluting-st-johns-culinary-casualties/) confirms its September 2020 closure, and [a later occupant](https://wanderlog.com/place/details/3995304/the-nook-and-cannery) corroborates the address. **Jack Axes** recovered at its original 152 Water Street, corroborated by [contemporary university reporting](https://dai.mun.ca/pdfs/muse/TheMusevol67issue0805January2017.pdf#page=11) and [another business's 152 Water Street mapped property](https://www.corner.inc/place/p2cWhLQdf3mj); the [current operator](https://halimac.com/st-johns-newfoundland) lists 187 Water Street, not the filming site. Beothuk Lake (formerly Red Indian Lake) is a [Canadian federal geographical reference](https://geonames.nrcan.gc.ca/search-place-names/unique?id=ACZWC&wbdisable=false), not the exact hunting camp. Saint Pierre and Miquelon is an [archipelago-level mapping reference](https://mapcarta.com/Saint_Pierre_and_Miquelon) only; the private residence is intentionally excluded. All geographic and historical property locations are approximate. [OpenStreetMap contributors](https://www.openstreetmap.org/copyright).
+
 ## Coverage
 
 | Season | Points in this snapshot |
@@ -188,7 +190,7 @@ The audit considers the episode-specific eating lists and other distinguishable 
 | 8 | 51 |
 | 9 | 41 |
 | 10 | 49 |
-| 11 | 38 |
+| 11 | 40 |
 | 12 | 28 |
 
 Contributions and corrections welcome: include the season/episode, place name, location, and a source supporting the correction. A zero count does not mean a season has no places; it means it hasn't been processed in this snapshot.
