@@ -6540,21 +6540,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -79.926184,
-          32.779021
+          -79.926215,
+          32.778981
         ]
       },
       "properties": {
         "id": "S06-043",
         "season": 6,
-        "name": "The Griffon",
+        "name": "The Griffon (18 Vendue Range)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=32.779021%2C-79.926184",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "external_public_venue_coordinate",
+        "match_status": "official_episode_named_venue_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=32.778981%2C-79.926215",
+        "episode": "S06E08",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/charleston/charleston-what-to-eat/",
+        "coordinate_evidence_url": "https://bellyupcharleston.com/places/griffon/"
       }
     },
     {
@@ -6562,21 +6562,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -79.966271,
-          32.780785
+          -79.9661178589,
+          32.7807922363
         ]
       },
       "properties": {
         "id": "S06-044",
         "season": 6,
-        "name": "Waffle House",
+        "name": "Waffle House #411 (325 Savannah Hwy)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=32.780785%2C-79.966271",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "external_public_property_coordinate_approximate",
+        "match_status": "official_episode_named_venue_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=32.7807922363%2C-79.9661178589",
+        "episode": "S06E08",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/charleston/charleston-what-to-eat/",
+        "coordinate_evidence_url": "https://gist.github.com/jrzief/f35a004c32efb63aadfa0f3491abfdc9"
       }
     },
     {
@@ -6606,21 +6606,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -79.932103,
-          32.778074
+          -79.9321060180664,
+          32.7780418395996
         ]
       },
       "properties": {
         "id": "S06-046",
         "season": 6,
-        "name": "Husk",
+        "name": "Husk (76 Queen St, Charleston)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=32.778074%2C-79.932103",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "external_public_venue_coordinate",
+        "match_status": "official_episode_named_venue_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=32.7780418395996%2C-79.9321060180664",
+        "episode": "S06E08",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/charleston/charleston-what-to-eat/",
+        "coordinate_evidence_url": "https://www.whereorg.com/husk-37985779"
       }
     },
     {
@@ -6628,21 +6628,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -79.931575,
-          32.782351
+          -79.931529,
+          32.782437
         ]
       },
       "properties": {
         "id": "S06-048",
         "season": 6,
-        "name": "FIG",
+        "name": "FIG (232 Meeting St, Charleston)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=32.782351%2C-79.931575",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "external_public_venue_coordinate",
+        "match_status": "official_episode_named_venue_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=32.782437%2C-79.931529",
+        "episode": "S06E08",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/charleston/charleston-what-to-eat/",
+        "coordinate_evidence_url": "https://bellyupcharleston.com/places/fig/"
       }
     },
     {
@@ -6650,21 +6650,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -79.475035,
-          33.743331
+          -79.475009,
+          33.743319
         ]
       },
       "properties": {
         "id": "S06-051",
         "season": 6,
-        "name": "Scott’s Bar-B-Que",
+        "name": "Scott’s Bar-B-Que (original, 2734 Hemingway Hwy)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=33.743331%2C-79.475035",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "external_public_venue_coordinate",
+        "match_status": "official_episode_named_venue_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=33.743319%2C-79.475009",
+        "episode": "S06E08",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/charleston/charleston-what-to-eat/",
+        "coordinate_evidence_url": "https://www.scpictureproject.org/williamsburg-county/scotts-bar-b-que.html"
       }
     },
     {
