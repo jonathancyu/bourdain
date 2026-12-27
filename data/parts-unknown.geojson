@@ -9092,21 +9092,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -118.330162,
-          34.040104
+          -118.330147,
+          34.040081
         ]
       },
       "properties": {
         "id": "S09-000",
         "season": 9,
-        "name": "Gish Bac",
+        "name": "Gish Bac (closed; former 4163 W Washington Blvd)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
-        "coordinate_status": "historical_or_relocated_check",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=34.040104%2C-118.330162",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "external_public_historical_property_coordinate",
+        "match_status": "official_episode_named_historical_venue",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=34.040081%2C-118.330147",
+        "episode": "S09E01",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/los-angeles/fact-sheet-mexican-los-angeles/",
+        "coordinate_evidence_url": "https://www.blufmi.com/restaurant.php?id=67DD9A0FCF798E1D"
       }
     },
     {
@@ -9114,21 +9114,43 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -118.237385,
-          34.058003
+          -118.2320375,
+          34.0344502
+        ]
+      },
+      "properties": {
+        "id": "S09-001",
+        "season": 9,
+        "name": "La Reyna taco stand (historical, 2000 E 7th St area)",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
+        "coordinate_status": "external_public_historical_property_coordinate_approximate",
+        "match_status": "official_episode_photo_caption_historical_street_vendor_area",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=34.0344502%2C-118.2320375",
+        "episode": "S09E01",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/los-angeles/fact-sheet-mexican-los-angeles/",
+        "coordinate_evidence_url": "https://steller.co/p/guerrilla-tacos-4GFgUELUKDAYr4FwpNAYseg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.237419,
+          34.058025
         ]
       },
       "properties": {
         "id": "S09-002",
         "season": 9,
-        "name": "Cielito Lindo",
+        "name": "Cielito Lindo (23 Olvera St)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=34.058003%2C-118.237385",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "external_public_venue_coordinate_corroborated",
+        "match_status": "official_episode_named_venue_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=34.058025%2C-118.237419",
+        "episode": "S09E01",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/los-angeles/fact-sheet-mexican-los-angeles/",
+        "coordinate_evidence_url": "https://www.blufmi.com/restaurant.php?id=29C7C446E59ECE5"
       }
     },
     {
@@ -9136,21 +9158,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -118.328981,
-          34.099487
+          -118.329,
+          34.0995
         ]
       },
       "properties": {
         "id": "S09-003",
         "season": 9,
-        "name": "Trejo's Cantina - Hollywood",
+        "name": "Trejo’s Cantina (Hollywood, 1556 N Cahuenga Blvd)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=34.099487%2C-118.328981",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "external_public_venue_coordinate_corroborated",
+        "match_status": "official_episode_named_venue_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=34.0995%2C-118.329",
+        "episode": "S09E01",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/los-angeles/fact-sheet-mexican-los-angeles/",
+        "coordinate_evidence_url": "https://untappd.com/b/boomtown-brewery-trejo-s-cerveza/1568744/photos"
       }
     },
     {
@@ -9158,21 +9180,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -118.361203,
-          33.944736
+          -118.3612027,
+          33.9447359
         ]
       },
       "properties": {
         "id": "S09-004",
         "season": 9,
-        "name": "Mariscos Chente",
+        "name": "Mariscos Chente El Original (10020 S Inglewood Ave)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=33.944736%2C-118.361203",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "external_public_directory_link_coordinate_corroborated",
+        "match_status": "official_episode_named_venue_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=33.9447359%2C-118.3612027",
+        "episode": "S09E01",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/los-angeles/fact-sheet-mexican-los-angeles/",
+        "coordinate_evidence_url": "https://locgen.net/US/worldcup/mariscos-chente-el-original-worldcup/"
       }
     },
     {
@@ -9180,21 +9202,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -118.26352,
-          34.043274
+          -118.26387,
+          34.043365
         ]
       },
       "properties": {
         "id": "S09-005",
         "season": 9,
-        "name": "Broken Spanish",
+        "name": "Broken Spanish (closed original; 1050 S Flower St)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
-        "coordinate_status": "historical_or_relocated_check",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=34.043274%2C-118.26352",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "external_public_historical_property_coordinate_approximate",
+        "match_status": "official_episode_named_historical_venue",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=34.043365%2C-118.26387",
+        "episode": "S09E01",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/los-angeles/fact-sheet-mexican-los-angeles/",
+        "coordinate_evidence_url": "https://www.blufmi.com/restaurant.php?id=5CD4572F81EC9BFC"
       }
     },
     {
@@ -9202,21 +9224,43 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -118.26326,
-          34.044129
+          -118.263229,
+          34.044041
         ]
       },
       "properties": {
         "id": "S09-006",
         "season": 9,
-        "name": "Caña Rum Bar",
+        "name": "Caña Rum Bar (714 W Olympic Blvd)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=34.044129%2C-118.26326",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "external_public_venue_coordinate_corroborated",
+        "match_status": "official_episode_named_venue_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=34.044041%2C-118.263229",
+        "episode": "S09E01",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/los-angeles/fact-sheet-mexican-los-angeles/",
+        "coordinate_evidence_url": "https://www.blufmi.com/restaurant.php?id=21C7EDBBA7FAAD94"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.224365,
+          34.042149
+        ]
+      },
+      "properties": {
+        "id": "S09-007",
+        "season": 9,
+        "name": "Tacos Indiana 2 (historical 4th & Clarence street-cart area)",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
+        "coordinate_status": "external_public_historical_property_coordinate_approximate",
+        "match_status": "official_episode_named_street_vendor_area_exact_stall_unverified",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=34.042149%2C-118.224365",
+        "episode": "S09E01",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/los-angeles/fact-sheet-mexican-los-angeles/",
+        "coordinate_evidence_url": "https://www.whereorg.com/r-w-zant-co-1232168"
       }
     },
     {
