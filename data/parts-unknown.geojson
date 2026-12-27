@@ -11468,21 +11468,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          44.515749,
-          40.180587
+          44.51585,
+          40.18054
         ]
       },
       "properties": {
         "id": "S11-021",
         "season": 11,
-        "name": "Dolmama - Armenia's Restaurant",
+        "name": "Dolmama (10 Pushkin Street, Yerevan)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=40.180587%2C44.515749",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "external_public_property_coordinate_approximate",
+        "match_status": "official_episode_named_venue_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=40.18054%2C44.51585",
+        "episode": "S11E04",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/armenia/armenia-what-to-eat/",
+        "coordinate_evidence_url": "https://mapcarta.com/N6566646015"
       }
     },
     {
@@ -11490,21 +11490,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          44.514863,
-          40.167572
+          44.51502,
+          40.16721
         ]
       },
       "properties": {
         "id": "S11-022",
         "season": 11,
-        "name": "Gum Market",
+        "name": "GUM Market (Yerevan; episode association unverified)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
+        "coordinate_status": "external_public_area_coordinate_approximate",
         "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=40.167572%2C44.514863",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=40.16721%2C44.51502",
         "episode": "",
         "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_evidence_url": "https://mapcarta.com/W31651862"
       }
     },
     {
@@ -11512,21 +11512,43 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          46.65508,
-          39.796249
+          44.50807,
+          40.18362
+        ]
+      },
+      "properties": {
+        "id": "S11-025",
+        "season": 11,
+        "name": "Dargett Brewpub (72 Aram Street, Yerevan)",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
+        "coordinate_status": "external_public_property_coordinate_approximate",
+        "match_status": "official_episode_named_venue_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=40.18362%2C44.50807",
+        "episode": "S11E04",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/armenia/armenia-what-to-eat/",
+        "coordinate_evidence_url": "https://mapcarta.com/N4117504595"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          46.7478,
+          39.7606
         ]
       },
       "properties": {
         "id": "S11-026",
         "season": 11,
-        "name": "Nagorno-Karabakh",
+        "name": "Nagorno-Karabakh (Shusha/Shushi area; historical episode, DO NOT TRAVEL)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=39.796249%2C46.65508",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "external_public_area_coordinate_approximate",
+        "match_status": "official_episode_historical_area_confirmed_not_travel_recommendation",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=39.7606%2C46.7478",
+        "episode": "S11E04",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/armenia/armenia-what-to-eat/",
+        "coordinate_evidence_url": "https://mapcarta.com/Shusha"
       }
     },
     {
@@ -11534,21 +11556,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          43.838416,
-          40.788011
+          43.83837,
+          40.78806
         ]
       },
       "properties": {
         "id": "S11-027",
         "season": 11,
-        "name": "Restaurant Poloz Mukuch",
+        "name": "Poloz Mukuch restaurant (75 Jivani Street, Gyumri)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=40.788011%2C43.838416",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "external_public_property_coordinate_approximate",
+        "match_status": "official_episode_named_venue_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=40.78806%2C43.83837",
+        "episode": "S11E04",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/armenia/armenia-what-to-eat/",
+        "coordinate_evidence_url": "https://mapcarta.com/N4292821790"
       }
     },
     {
