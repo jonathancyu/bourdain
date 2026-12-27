@@ -12194,21 +12194,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          36.780192,
-          -1.307261
+          36.78051,
+          -1.30805
         ]
       },
       "properties": {
         "id": "S12-001",
         "season": 12,
-        "name": "Toi Main Market",
+        "name": "Toi Market (market area, exact stall unknown)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=-1.307261%2C36.780192",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "external_public_area_coordinate_approximate",
+        "match_status": "independent_episode_visit_area_not_exact_scene",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=-1.30805%2C36.78051",
+        "episode": "S12E01",
+        "episode_evidence_url": "https://nairobilawmonthly.com/anthony-bourdains-premiere-posthumous-episode-was-a-tribute-to-kenyas-diversity/",
+        "coordinate_evidence_url": "https://mapcarta.com/W686808212"
       }
     },
     {
@@ -12216,21 +12216,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          36.791376,
-          -1.312217
+          36.789,
+          -1.31133
         ]
       },
       "properties": {
         "id": "S12-002",
         "season": 12,
-        "name": "Kibera (neighborhood)",
+        "name": "Kibera (neighborhood area, exact venues unknown)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=-1.312217%2C36.791376",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "external_public_area_coordinate_approximate",
+        "match_status": "official_episode_area_not_exact_scene",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=-1.31133%2C36.789",
+        "episode": "S12E01",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/kenya/eat-like-bourdain-kenya/",
+        "coordinate_evidence_url": "https://mapcarta.com/12730668"
       }
     },
     {
@@ -12238,21 +12238,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          36.826777,
-          -1.283298
+          36.8269844,
+          -1.2832375
         ]
       },
       "properties": {
         "id": "S12-003",
         "season": 12,
-        "name": "Nyeri Shuttle Matatu Stage",
+        "name": "Nyeri Shuttle Matatu Stage (episode boarding point unconfirmed)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=-1.283298%2C36.826777",
+        "coordinate_status": "external_public_place_plus_code_approximate",
+        "match_status": "fan_map_named_place_episode_visit_unconfirmed",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=-1.2832375%2C36.8269844",
         "episode": "",
         "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_evidence_url": "https://wanderlog.com/place/details/10040482/nyeri-shuttle-matatu-stage"
       }
     },
     {
@@ -12913,6 +12913,28 @@
         "episode": "S12E03",
         "episode_evidence_url": "https://jungle-run.com/projects/anthony-bourdain-parts-unknown/",
         "coordinate_evidence_url": "https://basaibubali.org/Library"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          36.80207,
+          -1.26632
+        ]
+      },
+      "properties": {
+        "id": "S12-X007",
+        "season": 12,
+        "name": "Nyama Mama Delta (historical; probable branch, broadcast unconfirmed)",
+        "source_map": "https://www.theeastafrican.co.ke/tea/magazine/nyama-mama-opens-second-branch-in-nairobi-10925454",
+        "coordinate_status": "external_public_historical_property_coordinate_approximate",
+        "match_status": "reported_production_visit_branch_inferred_broadcast_unconfirmed",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=-1.26632%2C36.80207",
+        "episode": "S12E01",
+        "episode_evidence_url": "https://www.theeastafrican.co.ke/tea/magazine/nyama-mama-opens-second-branch-in-nairobi-10925454",
+        "coordinate_evidence_url": "https://mapcarta.com/N5355439113"
       }
     }
   ]
