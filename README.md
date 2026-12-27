@@ -2,7 +2,7 @@
 
 A work-in-progress, importable index of public places appearing in Anthony Bourdain: Parts Unknown. This is an independent fan project, not an official show resource.
 
-**Current snapshot (December 27, 2026): 578 public map points across all 12 seasons. First search pass and initial audit of all 93 official destination guides complete; 46 missing or misidentified source references have been identified. Corrections and historical location verification are in progress.** A map match is not independent proof that Bourdain visited the exact point. The collection includes public restaurants, markets, hotels, bars, cultural sites and geographic references, not just restaurants.
+**Current snapshot (December 27, 2026): 580 public map points across all 12 seasons. First search pass and initial audit of all 93 official destination guides complete; 46 missing or misidentified source references have been identified. Corrections and historical location verification are in progress.** A map match is not independent proof that Bourdain visited the exact point. The collection includes public restaurants, markets, hotels, bars, cultural sites and geographic references, not just restaurants.
 
 ## Download & import
 
@@ -182,6 +182,8 @@ The audit considers the episode-specific eating lists and other distinguishable 
 
 - Armenia (S11E04): the [official episode guide](https://www.explorepartsunknown.com/armenia/armenia-what-to-eat/) names Dolmama (10 Pushkin), Dargett Brewpub (72 Aram, recovered), and Poloz Mukuch (75 Jivani, Gyumri, not the similarly named memorial); each has independently mapped venue coordinates and the first two have [operator](https://www.dolmamarestaurant.am/en/contact-us) or [Yerevan tourism](https://visityerevan.am/restaurants/details/183/en/) address corroboration. **At Gayane's** is confirmed by the [family's own website](https://gayanes.weebly.com/), but it is their former home restaurant and [reported closed](https://wanderlog.com/place/details/837877/at-gayanes); current public operation/residential status cannot be assured, so no precise pin is published. The two other private or home meals are likewise excluded. **Nagorno-Karabakh** is a historical episode-area reference, adjusted from a generic region point to the [nearby city of Shusha/Shushi](https://mapcarta.com/Shusha), not the actual wilderness meal or route. Do not attempt to visit: the [US State Department's current travel advisory](https://travel.state.gov/en/international-travel/travel-advisories/azerbaijan.html) advises against travel to Shusha and surrounding affected districts due to landmines. GUM Market has an independent [market building reference](https://mapcarta.com/W31651862), but the episode association remains a fan-map lead and is not counted as confirmed. [OpenStreetMap contributors](https://www.openstreetmap.org/copyright).
 
+- Uruguay (S11E02): all nine public venue/area references in the [official episode guide](https://explorepartsunknown.com/uruguay/uruguay-what-to-eat/), including previously recovered Parrillada El Alemán, now have independently published geographic evidence. Bar Arocena (1564 Av. Alfredo Arocena), Jacinto (Sarandí 349), Escaramuza café (Pablo de María 1185), Bar Las Flores (Bulevar España 2051, not the Garibaldi namesake), and Cantina del Vigía (Zelmar Michelini 744) are mapped at the named properties. **Las Nenas Steakhouse** recovered at [Pernambuco and Av. París](https://uy.near-place.com/las-nenas-steak-house-pernambuco-av-paris-punta-del-este); current operation is not confirmed. **La Ronda Café** recovered at Ciudadela 1182, marked closed in the 2018 guide but [reopened December 2020 under new ownership](https://www.busqueda.com.uy/Gastronomia/Coraje-y-creatividad-siete-nuevas-propuestas-gastronomicas-de-Montevideo-uc784288) and [mapped at the same address](https://www.corner.inc/place/p9egQbeAem3q). **La Caracola**, not La Huella, is the Parts Unknown dinner site; [contemporaneous 2015 reporting](https://www.uol.com.br/nossa/viagem/noticias/2015/03/06/restaurantes-paradores-no-litoral-do-uruguai-sao-as-estrelas-do-verao.htm) places it by Laguna Garzón, while [2025 judicial-inspection reporting](https://correopuntadeleste.com/inspeccion-judicial-en-el-sitio-del-desaparecido-restaurante-la-caracola-en-laguna-garzon/) confirms the former building no longer exists. The replacement point represents the [lagoon area](https://mapcarta.com/19230760), not an exact site or access permission; observe [protected-area rules](https://www.ambiente.gub.uy/oan/snap/laguna-garzon/). La Huella is associated with [Bourdain's 2008 visit for a separate show](https://www.elpais.com.uy/informacion/descubriendo-un-paraiso-de-carne-y-fuego), not independently confirmed as his S11E02 dinner venue. Private family meal excluded. Coordinates approximate. [OpenStreetMap contributors](https://www.openstreetmap.org/copyright).
+
 ## Coverage
 
 | Season | Points in this snapshot |
@@ -196,7 +198,7 @@ The audit considers the episode-specific eating lists and other distinguishable 
 | 8 | 51 |
 | 9 | 41 |
 | 10 | 49 |
-| 11 | 47 |
+| 11 | 49 |
 | 12 | 28 |
 
 Contributions and corrections welcome: include the season/episode, place name, location, and a source supporting the correction. A zero count does not mean a season has no places; it means it hasn't been processed in this snapshot.
