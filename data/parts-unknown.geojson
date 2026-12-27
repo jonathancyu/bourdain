@@ -7266,21 +7266,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -112.508611,
-          45.949167
+          -112.5086814,
+          45.9491222
         ]
       },
       "properties": {
         "id": "S07-023",
         "season": 7,
-        "name": "Lydia's Supper Club",
+        "name": "Lydia’s Supper Club (4915 Harrison Ave, Butte)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=45.949167%2C-112.508611",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "external_public_tourism_property_coordinate",
+        "match_status": "official_episode_named_venue_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=45.9491222%2C-112.5086814",
+        "episode": "S07E04",
+        "episode_evidence_url": "https://explorepartsunknown.com/montana/montana-episode-facts/",
+        "coordinate_evidence_url": "https://data.visitmt.com/data/site/13664"
       }
     },
     {
@@ -7288,21 +7288,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -112.535695,
-          46.011425
+          -112.53553333333333,
+          46.0114
         ]
       },
       "properties": {
         "id": "S07-024",
         "season": 7,
-        "name": "Silver Dollar Saloon",
+        "name": "Silver Dollar Saloon (133 S Main, Butte)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=46.011425%2C-112.535695",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "external_public_historical_marker_property_coordinate_approximate",
+        "match_status": "official_episode_named_venue_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=46.0114%2C-112.53553333333333",
+        "episode": "S07E04",
+        "episode_evidence_url": "https://explorepartsunknown.com/montana/montana-episode-facts/",
+        "coordinate_evidence_url": "https://www.hmdb.org/m.asp?m=185547"
       }
     },
     {
@@ -7310,21 +7310,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -112.538634,
-          46.011038
+          -112.5578,
+          46.0125
         ]
       },
       "properties": {
         "id": "S07-025",
         "season": 7,
-        "name": "Orphan Boy Mine",
+        "name": "Orphan Boy Mine (Montana Tech campus area; research facility, access restricted)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=46.011038%2C-112.538634",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "external_public_campus_area_reference_not_mine_entrance",
+        "match_status": "official_network_episode_named_mine_campus_area_only",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=46.0125%2C-112.5578",
+        "episode": "S07E04",
+        "episode_evidence_url": "https://cnnpressroom.blogs.cnn.com/2016/04/06/season-seven-of-anthony-bourdain-parts-unknown-the-peabody-emmy-award-winning-cnn-original-series-premieres-sunday-april-24-with-a-trip-to-manila/",
+        "coordinate_evidence_url": "https://www.hmdb.org/m.asp?m=308495"
       }
     },
     {
@@ -7332,21 +7332,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -110.55995,
-          45.661578
+          -110.5602,
+          45.661683333333336
         ]
       },
       "properties": {
         "id": "S07-027",
         "season": 7,
-        "name": "The Mint",
+        "name": "The Mint Bar & Grill (102 N Main, Livingston)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=45.661578%2C-110.55995",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "external_public_historical_marker_property_coordinate_approximate",
+        "match_status": "official_episode_named_venue_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=45.661683333333336%2C-110.5602",
+        "episode": "S07E04",
+        "episode_evidence_url": "https://explorepartsunknown.com/montana/montana-episode-facts/",
+        "coordinate_evidence_url": "https://www.hmdb.org/m.asp?m=191387"
       }
     },
     {
