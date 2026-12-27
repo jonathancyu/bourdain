@@ -4780,21 +4780,43 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -80.131467,
-          25.785292
+          -80.41636071011288,
+          25.732336723371738
+        ]
+      },
+      "properties": {
+        "id": "S05-006",
+        "season": 5,
+        "name": "Islas Canarias Cafe, Restaurant & Bakery (3804 SW 137th Ave)",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
+        "coordinate_status": "external_public_property_coordinate_corrected",
+        "match_status": "official_episode_named_venue_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=25.732336723371738%2C-80.41636071011288",
+        "episode": "S05E02",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/miami/eat-like-bourdain-miami/",
+        "coordinate_evidence_url": "https://gisweb.miamidade.gov/ArcGIS/rest/services/CommunityServices/MD_Parcel/MapServer/0/query?where=FOLIO%3D%273049150330010%27&outFields=FOLIO%2CHSE_NUM%2CPRE_DIR%2CST_NAME%2CST_TYPE%2CMUNIC_NAME&returnGeometry=true&outSR=4326&f=json"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.13151217963957,
+          25.78528319439084
         ]
       },
       "properties": {
         "id": "S05-007",
         "season": 5,
-        "name": "Mac's Club Deuce",
+        "name": "Mac's Club Deuce (222 14th St, Miami Beach)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=25.785292%2C-80.131467",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "external_public_property_coordinate_corrected",
+        "match_status": "official_episode_named_venue_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=25.78528319439084%2C-80.13151217963957",
+        "episode": "S05E02",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/miami/eat-like-bourdain-miami/",
+        "coordinate_evidence_url": "https://gisweb.miamidade.gov/ArcGIS/rest/services/CommunityServices/MD_Parcel/MapServer/0/query?where=FOLIO%3D%270232340081000%27&outFields=FOLIO%2CHSE_NUM%2CPRE_DIR%2CST_NAME%2CST_TYPE%2CMUNIC_NAME&returnGeometry=true&outSR=4326&f=json"
       }
     },
     {
@@ -4802,21 +4824,65 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -80.224659,
-          25.830082
+          -80.18353174678931,
+          25.894540987857546
+        ]
+      },
+      "properties": {
+        "id": "S05-008",
+        "season": 5,
+        "name": "Captain Jim's Seafood (historical property, 12950 W Dixie Hwy; closed June 2026)",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
+        "coordinate_status": "external_public_historical_property_coordinate_approximate",
+        "match_status": "official_episode_historical_venue_closed",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=25.894540987857546%2C-80.18353174678931",
+        "episode": "S05E02",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/miami/eat-like-bourdain-miami/",
+        "coordinate_evidence_url": "https://gisweb.miamidade.gov/ArcGIS/rest/services/CommunityServices/MD_Parcel/MapServer/0/query?where=FOLIO%3D%270622300060660%27&outFields=FOLIO%2CHSE_NUM%2CPRE_DIR%2CST_NAME%2CST_TYPE%2CMUNIC_NAME&returnGeometry=true&outSR=4326&f=json"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.14026703825583,
+          25.78911469329763
+        ]
+      },
+      "properties": {
+        "id": "S05-009",
+        "season": 5,
+        "name": "Yardbird Southern Table & Bar (historical original, 1600 Lenox Ave; closed August 2026)",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
+        "coordinate_status": "external_public_historical_property_coordinate_approximate",
+        "match_status": "official_episode_historical_venue_closed",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=25.78911469329763%2C-80.14026703825583",
+        "episode": "S05E02",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/miami/eat-like-bourdain-miami/",
+        "coordinate_evidence_url": "https://gisweb.miamidade.gov/ArcGIS/rest/services/CommunityServices/MD_Parcel/MapServer/0/query?where=FOLIO%3D%270232340180190%27&outFields=FOLIO%2CHSE_NUM%2CPRE_DIR%2CST_NAME%2CST_TYPE%2CMUNIC_NAME&returnGeometry=true&outSR=4326&f=json"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.23872619125456,
+          25.83152155462247
         ]
       },
       "properties": {
         "id": "S05-010",
         "season": 5,
-        "name": "MLK(My Little Kitchen) Restaurant",
+        "name": "MLK Restaurant (historical 2469 NW 62nd St; relocated)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=25.830082%2C-80.224659",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "external_public_historical_property_coordinate_approximate",
+        "match_status": "official_episode_historical_venue_relocated",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=25.83152155462247%2C-80.23872619125456",
+        "episode": "S05E02",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/miami/eat-like-bourdain-miami/",
+        "coordinate_evidence_url": "https://gisweb.miamidade.gov/ArcGIS/rest/services/CommunityServices/MD_Parcel/MapServer/0/query?where=FOLIO%3D%273031150300050%27&outFields=FOLIO%2CHSE_NUM%2CPRE_DIR%2CST_NAME%2CST_TYPE%2CMUNIC_NAME&returnGeometry=true&outSR=4326&f=json"
       }
     },
     {
@@ -4824,21 +4890,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -80.192421,
-          25.847761
+          -80.1923809857676,
+          25.847744663934627
         ]
       },
       "properties": {
         "id": "S05-011",
         "season": 5,
-        "name": "B & M Market",
+        "name": "B&M Market (219 NE 79th St)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=25.847761%2C-80.192421",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "external_public_property_coordinate_corrected",
+        "match_status": "official_episode_named_venue_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=25.847744663934627%2C-80.1923809857676",
+        "episode": "S05E02",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/miami/eat-like-bourdain-miami/",
+        "coordinate_evidence_url": "https://gisweb.miamidade.gov/ArcGIS/rest/services/CommunityServices/MD_Parcel/MapServer/0/query?where=FOLIO%3D%270132070300010%27&outFields=FOLIO%2CHSE_NUM%2CPRE_DIR%2CST_NAME%2CST_TYPE%2CMUNIC_NAME&returnGeometry=true&outSR=4326&f=json"
       }
     },
     {
@@ -4846,21 +4912,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -80.370215,
-          25.826597
+          -80.37037868399499,
+          25.826592808830895
         ]
       },
       "properties": {
         "id": "S05-012",
         "season": 5,
-        "name": "Pepito's Plaza",
+        "name": "Pepito's Plaza (original Doral, 10701 NW 58th St)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=25.826597%2C-80.370215",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "external_public_property_coordinate_corrected",
+        "match_status": "official_episode_named_venue_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=25.826592808830895%2C-80.37037868399499",
+        "episode": "S05E02",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/miami/eat-like-bourdain-miami/",
+        "coordinate_evidence_url": "https://gisweb.miamidade.gov/ArcGIS/rest/services/CommunityServices/MD_Parcel/MapServer/0/query?where=FOLIO%3D%273530180150030%27&outFields=FOLIO%2CHSE_NUM%2CPRE_DIR%2CST_NAME%2CST_TYPE%2CMUNIC_NAME&returnGeometry=true&outSR=4326&f=json"
       }
     },
     {
