@@ -7552,21 +7552,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -17.428777,
-          14.670573
+          -17.42893,
+          14.67045
         ]
       },
       "properties": {
         "id": "S07-040",
         "season": 7,
-        "name": "Marché Kermel",
+        "name": "Marché Kermel (market area, Dakar)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=14.670573%2C-17.428777",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "external_public_geographic_area_coordinate",
+        "match_status": "official_episode_named_geographic_area_not_exact_scene",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=14.67045%2C-17.42893",
+        "episode": "S07E06",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/senegal/senegal-episode-facts/",
+        "coordinate_evidence_url": "https://sn.geoview.info/marche_kermel%2C217819343w"
       }
     },
     {
@@ -7574,21 +7574,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -17.528887,
-          14.745837
+          -17.5287,
+          14.74576
         ]
       },
       "properties": {
         "id": "S07-042",
         "season": 7,
-        "name": "Huitres De Sokone",
+        "name": "Huîtres de Sokone (Pointe des Almadies)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=14.745837%2C-17.528887",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "external_public_venue_coordinate",
+        "match_status": "official_episode_named_venue_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=14.74576%2C-17.5287",
+        "episode": "S07E06",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/senegal/senegal-episode-facts/",
+        "coordinate_evidence_url": "https://mapcarta.com/fr/N4741883330"
       }
     },
     {
@@ -7596,21 +7596,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -17.460121,
-          14.706005
+          -17.46007,
+          14.70589
         ]
       },
       "properties": {
         "id": "S07-043",
         "season": 7,
-        "name": "Restaurant le BAZOFF",
+        "name": "Bazoff Pub-Restaurant (Sicap Rue 10, no. 3070)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=14.706005%2C-17.460121",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "external_public_venue_coordinate",
+        "match_status": "official_episode_named_venue_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=14.70589%2C-17.46007",
+        "episode": "S07E06",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/senegal/senegal-episode-facts/",
+        "coordinate_evidence_url": "https://mapcarta.com/N8207436817"
       }
     },
     {
@@ -7618,21 +7618,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -16.504029,
-          16.027779
+          -16.503984375,
+          16.0277875
         ]
       },
       "properties": {
         "id": "S07-044",
         "season": 7,
-        "name": "Boulangerie SMBIS",
+        "name": "Boulangerie SMBIS (Saint-Louis; episode visit unverified)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=16.027779%2C-16.504029",
+        "coordinate_status": "external_public_venue_coordinate_approximate",
+        "match_status": "fan_map_candidate_episode_visit_unverified",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=16.0277875%2C-16.503984375",
         "episode": "",
         "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_evidence_url": "https://www.iambeezy.app/beezpages/boulangerie-smbis-lm16"
       }
     },
     {
@@ -7640,21 +7640,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -17.461216,
-          14.702448
+          -17.46112,
+          14.70271
         ]
       },
       "properties": {
         "id": "S07-046",
         "season": 7,
-        "name": "Le jardin de l'Amitié",
+        "name": "Le Jardin de l’Amitié (4011 Allée Seydou Nourou Tall)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=14.702448%2C-17.461216",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "external_public_venue_coordinate",
+        "match_status": "official_episode_named_venue_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=14.70271%2C-17.46112",
+        "episode": "S07E06",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/senegal/senegal-episode-facts/",
+        "coordinate_evidence_url": "https://mapcarta.com/fr/N5235224708"
       }
     },
     {
@@ -7662,21 +7662,43 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -17.234132,
-          14.838784
+          -17.45164,
+          14.6767
+        ]
+      },
+      "properties": {
+        "id": "S07-047",
+        "season": 7,
+        "name": "Dibiterie Le Mboté (Médina, Rue 6 × 11)",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
+        "coordinate_status": "external_public_venue_coordinate",
+        "match_status": "official_episode_named_venue_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=14.6767%2C-17.45164",
+        "episode": "S07E06",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/senegal/senegal-episode-facts/",
+        "coordinate_evidence_url": "https://sn.geoview.info/dibiterie_le_mbote%2C4190682211n"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -17.23115,
+          14.83866
         ]
       },
       "properties": {
         "id": "S07-048",
         "season": 7,
-        "name": "Lac Rose",
+        "name": "Lac Rose / Lake Retba (area; episode location unverified)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=14.838784%2C-17.234132",
+        "coordinate_status": "external_public_geographic_area_coordinate",
+        "match_status": "fan_map_candidate_episode_visit_unverified",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=14.83866%2C-17.23115",
         "episode": "",
         "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_evidence_url": "https://mapcarta.com/16838816"
       }
     },
     {
@@ -7985,6 +8007,28 @@
         "episode": "S07E08",
         "episode_evidence_url": "https://www.explorepartsunknown.com/buenos-aires/buenos-aires-fact-sheet/",
         "coordinate_evidence_url": "https://mapcarta.com/es/N2038426439"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -16.5049,
+          16.028
+        ]
+      },
+      "properties": {
+        "id": "S07-X002",
+        "season": 7,
+        "name": "Saint-Louis (city area; street-vendor meal location unresolved)",
+        "source_map": "https://explorepartsunknown.com/bourdains-impact/he-saw-beauty-in-the-poorest-corners-of-dakar/",
+        "coordinate_status": "external_public_geographic_area_coordinate",
+        "match_status": "episode_participant_confirms_city_not_exact_scene",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=16.028%2C-16.5049",
+        "episode": "S07E06",
+        "episode_evidence_url": "https://explorepartsunknown.com/bourdains-impact/he-saw-beauty-in-the-poorest-corners-of-dakar/",
+        "coordinate_evidence_url": "https://mapcarta.com/Saint-Louis"
       }
     },
     {
