@@ -11644,21 +11644,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          13.452073,
-          52.510477
+          13.45209,
+          52.51047
         ]
       },
       "properties": {
         "id": "S11-037",
         "season": 11,
-        "name": "Domke Nino Fleischerei",
+        "name": "Fleischerei Domke (Warschauer Straße 64)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=52.510477%2C13.452073",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "external_public_property_coordinate_approximate",
+        "match_status": "official_episode_named_venue_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=52.51047%2C13.45209",
+        "episode": "S11E06",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/berlin/berlin-what-to-eat/",
+        "coordinate_evidence_url": "https://mapcarta.com/N1663350369"
       }
     },
     {
@@ -11666,21 +11666,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          13.447854,
-          52.504567
+          13.44796,
+          52.50462
         ]
       },
       "properties": {
         "id": "S11-038",
         "season": 11,
-        "name": "Michelberger Hotel",
+        "name": "Michelberger Hotel restaurant (Warschauer Straße 39–40)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=52.504567%2C13.447854",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "external_public_property_coordinate_approximate",
+        "match_status": "official_episode_named_venue_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=52.50462%2C13.44796",
+        "episode": "S11E06",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/berlin/berlin-what-to-eat/",
+        "coordinate_evidence_url": "https://mapcarta.com/N1033893408"
       }
     },
     {
@@ -11688,21 +11688,43 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          13.402435,
-          52.54124
+          13.31805,
+          52.50107
+        ]
+      },
+      "properties": {
+        "id": "S11-039",
+        "season": 11,
+        "name": "Grosz (historical Haus Cumberland, Kurfürstendamm 193/194; closed 2019)",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
+        "coordinate_status": "external_historical_property_coordinate_approximate",
+        "match_status": "official_episode_historical_venue_confirmed",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=52.50107%2C13.31805",
+        "episode": "S11E06",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/berlin/berlin-what-to-eat/",
+        "coordinate_evidence_url": "https://mapcarta.com/W1501440529"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.40231,
+          52.54135
         ]
       },
       "properties": {
         "id": "S11-041",
         "season": 11,
-        "name": "Mauerpark (flea market area)",
+        "name": "Flohmarkt am Mauerpark (market area)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=52.54124%2C13.402435",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "external_public_area_coordinate_approximate",
+        "match_status": "independent_episode_public_area_confirmed",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=52.54135%2C13.40231",
+        "episode": "S11E06",
+        "episode_evidence_url": "https://www.vanityfair.com/hollywood/2021/07/anthony-bourdain-favorite-song-roadrunner-doc",
+        "coordinate_evidence_url": "https://mapcarta.com/W991853654"
       }
     },
     {
@@ -11710,21 +11732,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          13.414197,
-          52.540919
+          13.4141,
+          52.54085
         ]
       },
       "properties": {
         "id": "S11-042",
         "season": 11,
-        "name": "Zum Schusterjungen",
+        "name": "Zum Schusterjungen (Danziger Straße 9, Prenzlauer Berg)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=52.540919%2C13.414197",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "external_public_property_coordinate_approximate",
+        "match_status": "official_episode_named_venue_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=52.54085%2C13.4141",
+        "episode": "S11E06",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/berlin/berlin-what-to-eat/",
+        "coordinate_evidence_url": "https://de.wikivoyage.org/wiki/Essen_und_Trinken_in_Berlin"
       }
     },
     {
@@ -11732,21 +11754,43 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          13.407824,
-          52.536486
+          13.414150194444446,
+          52.54305561111111
         ]
       },
       "properties": {
         "id": "S11-043",
         "season": 11,
-        "name": "Lichtblick-Kino",
+        "name": "Lichtblick-Kino (Kastanienallee 77)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=52.536486%2C13.407824",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "external_public_property_coordinate_approximate",
+        "match_status": "official_episode_named_venue_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=52.54305561111111%2C13.414150194444446",
+        "episode": "S11E06",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/berlin/berlin-what-to-eat/",
+        "coordinate_evidence_url": "https://www.wikidata.org/wiki/Q26254837"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.43778,
+          52.49356
+        ]
+      },
+      "properties": {
+        "id": "S11-044",
+        "season": 11,
+        "name": "Bellman Bar (historical Reichenberger Straße 103; closed)",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
+        "coordinate_status": "external_historical_property_coordinate_approximate",
+        "match_status": "official_episode_historical_venue_confirmed",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=52.49356%2C13.43778",
+        "episode": "S11E06",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/berlin/berlin-what-to-eat/",
+        "coordinate_evidence_url": "https://mapcarta.com/N410135898"
       }
     },
     {
