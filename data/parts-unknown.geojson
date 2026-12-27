@@ -578,21 +578,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -71.206962,
-          46.811897
+          -71.20693,
+          46.81189
         ]
       },
       "properties": {
         "id": "S01-037",
         "season": 1,
-        "name": "Le Continental",
+        "name": "Le Continental (26 Rue Saint-Louis)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "official_episode_named_venue_coordinate_pending_independent_verification",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=46.811897%2C-71.206962",
+        "coordinate_status": "external_public_property_coordinate_approximate",
+        "match_status": "official_episode_named_venue_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=46.81189%2C-71.20693",
         "episode": "S01E04",
         "episode_evidence_url": "https://www.explorepartsunknown.com/quebec/episode-intel-from-quebec/",
-        "coordinate_evidence_url": ""
+        "coordinate_evidence_url": "https://en.wikivoyage.org/wiki/Quebec_City"
       }
     },
     {
@@ -600,21 +600,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -71.230514,
-          46.812439
+          -71.23057,
+          46.81236
         ]
       },
       "properties": {
         "id": "S01-038",
         "season": 1,
-        "name": "L'Affaire est Ketchup",
+        "name": "L’Affaire est Ketchup (46 Rue Saint-Joseph Est)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "official_episode_named_venue_coordinate_pending_independent_verification",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=46.812439%2C-71.230514",
+        "coordinate_status": "external_public_property_coordinate_approximate",
+        "match_status": "official_episode_named_venue_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=46.81236%2C-71.23057",
         "episode": "S01E04",
         "episode_evidence_url": "https://www.explorepartsunknown.com/quebec/episode-intel-from-quebec/",
-        "coordinate_evidence_url": ""
+        "coordinate_evidence_url": "https://mapcarta.com/N4330071789"
       }
     },
     {
@@ -622,21 +622,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -73.594783,
-          45.523362
+          -73.59483,
+          45.52332
         ]
       },
       "properties": {
         "id": "S01-040",
         "season": 1,
-        "name": "Wilensky's Light Lunch Inc",
+        "name": "Wilensky’s Light Lunch (34 Avenue Fairmount Ouest)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "official_episode_named_venue_coordinate_pending_independent_verification",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=45.523362%2C-73.594783",
+        "coordinate_status": "external_public_property_coordinate_approximate",
+        "match_status": "official_episode_named_venue_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=45.52332%2C-73.59483",
         "episode": "S01E04",
         "episode_evidence_url": "https://www.explorepartsunknown.com/quebec/episode-intel-from-quebec/",
-        "coordinate_evidence_url": ""
+        "coordinate_evidence_url": "https://mapcarta.com/N1655424856"
       }
     },
     {
@@ -644,21 +644,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -74.0528,
-          45.572234
+          -74.052745889387,
+          45.572435027776
         ]
       },
       "properties": {
         "id": "S01-041",
         "season": 1,
-        "name": "Cabane à Sucre Au Pied De Cochon",
+        "name": "Cabane à Sucre Au Pied de Cochon (11382 Rang de la Fresnière)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "official_episode_named_venue_coordinate_pending_independent_verification",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=45.572234%2C-74.0528",
+        "coordinate_status": "external_public_property_coordinate_approximate",
+        "match_status": "official_episode_named_venue_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=45.572435027776%2C-74.052745889387",
         "episode": "S01E04",
         "episode_evidence_url": "https://www.explorepartsunknown.com/quebec/episode-intel-from-quebec/",
-        "coordinate_evidence_url": ""
+        "coordinate_evidence_url": "https://missiska.com/points-de-vente/25/laurentides/mirabel/cabane-sucre-au-pied-de-cochon"
       }
     },
     {
@@ -666,21 +666,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -73.575425,
-          45.482999
+          -73.5753751,
+          45.4829637
         ]
       },
       "properties": {
         "id": "S01-042",
         "season": 1,
-        "name": "Liverpool House",
+        "name": "Liverpool House (2501 Rue Notre-Dame Ouest)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "official_episode_named_venue_coordinate_pending_independent_verification",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=45.482999%2C-73.575425",
+        "coordinate_status": "external_public_property_coordinate_approximate",
+        "match_status": "official_episode_named_venue_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=45.4829637%2C-73.5753751",
         "episode": "S01E04",
         "episode_evidence_url": "https://www.explorepartsunknown.com/quebec/episode-intel-from-quebec/",
-        "coordinate_evidence_url": ""
+        "coordinate_evidence_url": "https://directindex.org/r/liverpoolhouse.ca"
       }
     },
     {
@@ -1297,6 +1297,28 @@
         "episode": "S01E08",
         "episode_evidence_url": "https://www.explorepartsunknown.com/congo/eat-like-bourdain-congo/",
         "coordinate_evidence_url": "https://mapcarta.com/12756526"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.575126,
+          45.482972
+        ]
+      },
+      "properties": {
+        "id": "S01-X002",
+        "season": 1,
+        "name": "Joe Beef (2491 Rue Notre-Dame Ouest; episode guide reference)",
+        "source_map": "https://www.explorepartsunknown.com/quebec/episode-intel-from-quebec/",
+        "coordinate_status": "external_public_property_coordinate_approximate",
+        "match_status": "official_episode_guide_listed_venue_direct_visit_unconfirmed",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=45.482972%2C-73.575126",
+        "episode": "S01E04",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/quebec/episode-intel-from-quebec/",
+        "coordinate_evidence_url": "https://en.wikipedia.org/wiki/Joe_Beef_(restaurant)"
       }
     },
     {
