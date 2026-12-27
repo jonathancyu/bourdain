@@ -2,7 +2,7 @@
 
 A work-in-progress, importable index of public places appearing in Anthony Bourdain: Parts Unknown. This is an independent fan project, not an official show resource.
 
-**Current snapshot (December 26, 2026): 553 public map points across all 12 seasons. First search pass and initial audit of all 93 official destination guides complete; 46 missing or misidentified source references have been identified. Corrections and historical location verification are in progress.** A map match is not independent proof that Bourdain visited the exact point. The collection includes public restaurants, markets, hotels, bars, cultural sites and geographic references, not just restaurants.
+**Current snapshot (December 26, 2026): 554 public map points across all 12 seasons. First search pass and initial audit of all 93 official destination guides complete; 46 missing or misidentified source references have been identified. Corrections and historical location verification are in progress.** A map match is not independent proof that Bourdain visited the exact point. The collection includes public restaurants, markets, hotels, bars, cultural sites and geographic references, not just restaurants.
 
 ## Download & import
 
@@ -152,6 +152,8 @@ The audit considers the episode-specific eating lists and other distinguishable 
 
 - Chicago (S07E02): all six named public restaurants/bars from the [official Chicago guide](https://www.explorepartsunknown.com/chicago/eat-like-bourdain-chicago/) now have municipal property-coordinate evidence from [Chicago Food Inspections](https://data.cityofchicago.org/Health-Human-Services/Food-Inspections/4ijn-s7e5). Old Town Ale House (219 W North), Valois (1518 E 53rd), Longman & Eagle (2657 N Kedzie, correcting a truncated street number in the episode guide; [operator address](https://www.longmanandeagle.com/contact)), Ricobene’s original 252 W 26th, and Topo Gigio (1514–1516 N Wells) are distinct verified branches. The city dataset lists both Szechuan Cuisine and later Hunan Bistro at 2414 S Wentworth and the same geocoded property, further corroborating the historical Sze Chuan Cuisine pin; the current tenant is not an episode visit. Private home and private art studio excluded.
 
+- Massachusetts (S04E07): all seven named public business/event properties from the [official guide](https://www.explorepartsunknown.com/massachusetts/eat-like-bourdain-massachusetts/) now have [MassGIS Master Address Points](https://www.mass.gov/info-details/massgis-data-master-address-data-basic-address-points) corroboration: Lobster Pot (321 Commercial St), Atlantic House (6 Masonic Place), Old Colony Tap (323 Commercial St), People's Pint (24 Federal St, Greenfield), Shady Glen (7 Avenue A, Turners Falls), and newly exported Brad's Place (353 Main St, Greenfield), plus the Turners Falls Schuetzen Verein member-clambake property (55 Barton Cove Rd, Gill). The latter is a property-level reference, not a public-access guarantee or an exact position of the clambake. The prior People's Pint supplement now has a government address point rather than the general map page. Recent [local reporting](https://www.aol.com/articles/5-cape-cod-spots-were-090812000.html) corroborates the restaurant identities; check current hours before visiting.
+
 ## Coverage
 
 | Season | Points in this snapshot |
@@ -159,7 +161,7 @@ The audit considers the episode-specific eating lists and other distinguishable 
 | 1 | 59 |
 | 2 | 54 |
 | 3 | 47 |
-| 4 | 52 |
+| 4 | 53 |
 | 5 | 51 |
 | 6 | 38 |
 | 7 | 49 |
