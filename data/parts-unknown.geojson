@@ -4274,21 +4274,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          51.404215,
-          35.723621
+          51.404203125,
+          35.7236125
         ]
       },
       "properties": {
         "id": "S04-033",
         "season": 4,
-        "name": "(Tabbakhi Neshat) طباخی نشاط‎‎",
+        "name": "Tabbakhi Neshat (Fathi Shaqaqi Street, Tehran)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=35.723621%2C51.404215",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "external_public_property_coordinate_approximate",
+        "match_status": "official_episode_named_venue_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=35.7236125%2C51.404203125",
+        "episode": "S04E06",
+        "episode_evidence_url": "https://explorepartsunknown.com/iran/episode-intel-from-iran/",
+        "coordinate_evidence_url": "https://www.waze.com/live-map/directions/ir/tehran-province/tehran/neshat-tabbakhi?to=place.ChIJE7iSp4ABjj8R16-WQuQ2pm0"
       }
     },
     {
@@ -4296,21 +4296,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          51.394381,
-          35.756512
+          51.418359375,
+          35.7129875
         ]
       },
       "properties": {
         "id": "S04-034",
         "season": 4,
-        "name": "DiziBar Persian Cuisine",
+        "name": "Dizi Sara Iranshahr (52 Mousa Kalantari Street, Tehran)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=35.756512%2C51.394381",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "external_public_property_coordinate_corrected",
+        "match_status": "official_episode_named_venue_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=35.7129875%2C51.418359375",
+        "episode": "S04E06",
+        "episode_evidence_url": "https://explorepartsunknown.com/iran/episode-intel-from-iran/",
+        "coordinate_evidence_url": "https://wanderlog.com/place/details/1162348/dizi-sara"
       }
     },
     {
@@ -4318,21 +4318,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          51.388974,
-          35.689197
+          51.3896,
+          35.6893
         ]
       },
       "properties": {
         "id": "S04-035",
         "season": 4,
-        "name": "Tehran",
+        "name": "Tehran (city area)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=35.689197%2C51.388974",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "external_public_geographic_area_coordinate",
+        "match_status": "official_episode_named_geographic_area_not_exact_scene",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=35.6893%2C51.3896",
+        "episode": "S04E06",
+        "episode_evidence_url": "https://cnnpressroom.blogs.cnn.com/2014/09/10/peabody-emmy-award-winning-anthony-bourdain-parts-unknown-launches-season-four-with-a-tour-of-shanghai-sun-sept-28/",
+        "coordinate_evidence_url": "https://mapcarta.com/Tehran"
       }
     },
     {
@@ -4340,21 +4340,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          51.657691,
-          32.636342
+          51.65776,
+          32.63635
         ]
       },
       "properties": {
         "id": "S04-036",
         "season": 4,
-        "name": "Bethlehem Church",
+        "name": "Holy Bethlehem Church (New Julfa, Isfahan; episode visit unverified)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=32.636342%2C51.657691",
+        "coordinate_status": "external_public_property_coordinate",
+        "match_status": "fan_map_candidate_episode_visit_unverified",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=32.63635%2C51.65776",
         "episode": "",
         "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_evidence_url": "https://mapcarta.com/39562014"
       }
     },
     {
@@ -4362,21 +4362,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          51.683715,
-          32.667732
+          51.68397,
+          32.66793
         ]
       },
       "properties": {
         "id": "S04-037",
         "season": 4,
-        "name": "Haaj Mahmoud Shefa'at Beryani",
+        "name": "Haaj Mahmoud Shefa'at Beryani (historic bazaar, near Imam Ali Square, Isfahan)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=32.667732%2C51.683715",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "external_public_property_coordinate",
+        "match_status": "official_episode_named_venue_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=32.66793%2C51.68397",
+        "episode": "S04E06",
+        "episode_evidence_url": "https://explorepartsunknown.com/iran/episode-intel-from-iran/",
+        "coordinate_evidence_url": "https://mapcarta.com/N1799092066"
       }
     },
     {
@@ -4384,21 +4384,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          51.677506,
-          32.654554
+          51.6784,
+          32.65476
         ]
       },
       "properties": {
         "id": "S04-038",
         "season": 4,
-        "name": "Abbasi Great Mosque",
+        "name": "Shah Mosque / Imam Mosque (Isfahan; specific episode site unverified)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=32.654554%2C51.677506",
+        "coordinate_status": "external_public_geographic_area_coordinate",
+        "match_status": "fan_map_candidate_episode_visit_unverified",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=32.65476%2C51.6784",
         "episode": "",
         "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_evidence_url": "https://ir.geoview.info/msjd_jam_basy%2C1627974r"
       }
     },
     {
@@ -4406,21 +4406,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          51.375321,
-          35.744842
+          51.37496,
+          35.74422
         ]
       },
       "properties": {
         "id": "S04-040",
         "season": 4,
-        "name": "Milad Tower",
+        "name": "Milad Tower (Tehran)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=35.744842%2C51.375321",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "external_public_property_coordinate",
+        "match_status": "official_episode_named_venue_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=35.74422%2C51.37496",
+        "episode": "S04E06",
+        "episode_evidence_url": "https://cnnpressroom.blogs.cnn.com/2014/09/10/peabody-emmy-award-winning-anthony-bourdain-parts-unknown-launches-season-four-with-a-tour-of-shanghai-sun-sept-28/",
+        "coordinate_evidence_url": "https://mapcarta.com/28506032"
       }
     },
     {
@@ -4927,6 +4927,50 @@
         "episode": "S04E04",
         "episode_evidence_url": "https://tv.apple.com/us/episode/vietnam/umc.cmc.shnzo8m1aw4j1yh45t1gv5gk?showId=umc.cmc.xrp2ed2i1jymk90cwwglpfdf",
         "coordinate_evidence_url": "https://mapcarta.com/N5182931945"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.42948,
+          35.81352
+        ]
+      },
+      "properties": {
+        "id": "S04-X008",
+        "season": 4,
+        "name": "Darband (Tehran hillside neighborhood; geographic area)",
+        "source_map": "https://explorepartsunknown.com/iran/episode-intel-from-iran/",
+        "coordinate_status": "external_public_geographic_area_coordinate",
+        "match_status": "official_episode_named_geographic_area_not_exact_scene",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=35.81352%2C51.42948",
+        "episode": "S04E06",
+        "episode_evidence_url": "https://explorepartsunknown.com/iran/episode-intel-from-iran/",
+        "coordinate_evidence_url": "https://mapcarta.com/13154484"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.67767,
+          32.65737
+        ]
+      },
+      "properties": {
+        "id": "S04-X009",
+        "season": 4,
+        "name": "Naqsh-e Jahan Square / Imam Square (Isfahan; public square area)",
+        "source_map": "https://cnnpressroom.blogs.cnn.com/2014/09/10/peabody-emmy-award-winning-anthony-bourdain-parts-unknown-launches-season-four-with-a-tour-of-shanghai-sun-sept-28/",
+        "coordinate_status": "external_public_geographic_area_coordinate",
+        "match_status": "official_episode_named_geographic_area_not_exact_scene",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=32.65737%2C51.67767",
+        "episode": "S04E06",
+        "episode_evidence_url": "https://cnnpressroom.blogs.cnn.com/2014/09/10/peabody-emmy-award-winning-anthony-bourdain-parts-unknown-launches-season-four-with-a-tour-of-shanghai-sun-sept-28/",
+        "coordinate_evidence_url": "https://mapcarta.com/25412424"
       }
     },
     {
