@@ -2,7 +2,7 @@
 
 A work-in-progress, importable index of public places appearing in Anthony Bourdain: Parts Unknown. This is an independent fan project, not an official show resource.
 
-**Current snapshot (December 27, 2026): 611 public map points across all 12 seasons. First search pass and initial audit of all 93 official destination guides complete; 46 missing or misidentified source references have been identified. Corrections and historical location verification are in progress.** A map match is not independent proof that Bourdain visited the exact point. The collection includes public restaurants, markets, hotels, bars, cultural sites and geographic references, not just restaurants.
+**Current snapshot (December 27, 2026): 613 public map points across all 12 seasons. First search pass and initial audit of all 93 official destination guides complete; 46 missing or misidentified source references have been identified. Corrections and historical location verification are in progress.** A map match is not independent proof that Bourdain visited the exact point. The collection includes public restaurants, markets, hotels, bars, cultural sites and geographic references, not just restaurants.
 
 ## Download & import
 
@@ -226,6 +226,8 @@ The audit considers the episode-specific eating lists and other distinguishable 
 
 - Tanzania (S04E05, [official guide](https://www.explorepartsunknown.com/tanzania/eat-like-bourdain-11/)): five of six named public food/area references have geographic evidence, including earlier additions Lake Masek and Livingstone Beach Restaurant. **Forodhani Gardens Night Market** corrected from the source's southeast-coast point to the actual [Stone Town waterfront park](https://tz.geoview.info/forodhani_park%2C1380038636w), independently corroborated by [2016-era Mizingani Road visitor listing](https://www.myguidetanzania.com/things-to-do/forodhani-park); market area, not exact food stall. [Jaws Corner](https://mapcarta.com/W355519347) is the pedestrian gathering square, not a separate cafe. [&Beyond Ngorongoro Crater Lodge](https://mapcarta.com/35202122) is the historical lodge property; [operator confirms it is closed for rebuilding with a December 2027 reopening plan](https://www.andbeyond.com/lodge-editorial/ngorongoro-crater-lodge/), not an operating lodge now. [Bourdain’s field notes](https://explorepartsunknown.com/tanzania/bourdains-field-notes-tanzania/) support [Stone Town](https://mapcarta.com/Stone_Town) and the [Ngorongoro Crater](https://mapcarta.com/12648894) at area level. [Jambiani](https://mapcarta.com/Jambiani), [Arusha](https://mapcarta.com/Arusha) and [Lake Magadi in Ngorongoro](https://mapcarta.com/12656458) have geographic evidence only; episode visits unverified. Juma's on Stone Town's outskirts and Ndutu Camp remain unresolved; no invented restaurant match. No precise wildlife or private-meal locations added. [OpenStreetMap contributors](https://www.openstreetmap.org/copyright).
 
+- Iran (S04E06, [official guide](https://explorepartsunknown.com/iran/episode-intel-from-iran/)): all three named eateries reconciled. [Tabbakhi Neshat](https://www.waze.com/live-map/directions/ir/tehran-province/tehran/neshat-tabbakhi?to=place.ChIJE7iSp4ABjj8R16-WQuQ2pm0) on Fathi Shaqaqi Street is independently mapped by its public Plus Code PCF3+CMW (coordinate at cell center); [Haaj Mahmoud Shefa'at Beryani](https://mapcarta.com/N1799092066) beside Imam Ali Square matches the official guide's phone number, not any newer branch. **Dizi Sara Iranshahr** replaces the source's wrong DiziBar pin in north Tehran: [historic 52 Mousa Kalantari Street address](https://www.toiran.com/index.php/en/city-tehran/restaurants/dizi_sara_iranshahr/7575) and [same phone number and Plus Code PC79+58X](https://wanderlog.com/list/geoCategory/77292) support the [public mapped restaurant](https://www.waze.com/live-map/directions/ir/tehran-province/tehran/dizi-sara?to=place.ChIJr16nGG8Bjj8RHtjQfjs-wmg). Coordinate is the Plus Code cell center, not a survey. [CNN's original episode announcement](https://cnnpressroom.blogs.cnn.com/2014/09/10/peabody-emmy-award-winning-anthony-bourdain-parts-unknown-launches-season-four-with-a-tour-of-shanghai-sun-sept-28/) names Tehran, Imam Square (the [UNESCO Naqsh-e Jahan Square](https://whc.unesco.org/en/list/115/), distinct from Imam Ali Square) and Milad Tower; the guide's photo caption identifies [Darband](https://mapcarta.com/13154484) at neighborhood level, with exact scene unknown. [Holy Bethlehem Church](https://mapcarta.com/39562014) and [Imam/Shah Mosque](https://ir.geoview.info/msjd_jam_basy%2C1627974r) have geographic evidence only; the CNN reference to mosques does not identify this specific visit. Unidentified private meals, unnamed pizza venue and unspecified caravanserai omitted. [OpenStreetMap contributors](https://www.openstreetmap.org/copyright).
+
 ## Coverage
 
 | Season | Points in this snapshot |
@@ -233,7 +235,7 @@ The audit considers the episode-specific eating lists and other distinguishable 
 | 1 | 60 |
 | 2 | 54 |
 | 3 | 51 |
-| 4 | 59 |
+| 4 | 61 |
 | 5 | 54 |
 | 6 | 38 |
 | 7 | 52 |
