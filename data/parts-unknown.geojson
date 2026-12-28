@@ -5528,21 +5528,43 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -4.283931,
-          55.865258
+          -4.28393,
+          55.86526
         ]
       },
       "properties": {
         "id": "S05-015",
         "season": 5,
-        "name": "Mother India Restaurant",
+        "name": "Mother India Restaurant (28 Westminster Terrace, Glasgow)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=55.865258%2C-4.283931",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "independent_public_coordinate_verified",
+        "match_status": "episode_guide_named_public_venue",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=55.86526%2C-4.28393",
+        "episode": "S05E03",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/scotland/eat-like-bourdain-scotland/",
+        "coordinate_evidence_url": "https://cityspy.network/place/mother-india-restaurant-glasgow"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.2537,
+          55.86
+        ]
+      },
+      "properties": {
+        "id": "S05-016",
+        "season": 5,
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
+        "name": "Rogano (historic 11 Exchange Place; closed since 2020)",
+        "coordinate_status": "historical_property_coordinate_approximate",
+        "match_status": "episode_guide_named_historical_venue",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=55.86%2C-4.2537",
+        "episode": "S05E03",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/scotland/eat-like-bourdain-scotland/",
+        "coordinate_evidence_url": "https://britishlistedbuildings.co.uk/200375468-roganos-11-exchange-place-glasgow-glasgow/maps"
       }
     },
     {
@@ -5557,10 +5579,10 @@
       "properties": {
         "id": "S05-017",
         "season": 5,
-        "name": "Tactical Edge",
+        "name": "Tactical Edge (fan-catalog location; exact filming venue unverified)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
         "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
+        "match_status": "source_map_candidate_exact_episode_venue_unverified",
         "google_maps_url": "https://www.google.com/maps/search/?api=1&query=56.562341%2C-2.584442",
         "episode": "",
         "episode_evidence_url": "",
@@ -5572,21 +5594,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -4.297691,
-          55.872035
+          -4.29773,
+          55.87203
         ]
       },
       "properties": {
         "id": "S05-018",
         "season": 5,
-        "name": "The University Cafe",
+        "name": "The University Café (87 Byres Road, Glasgow)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=55.872035%2C-4.297691",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "independent_public_coordinate_verified",
+        "match_status": "episode_guide_named_public_venue",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=55.87203%2C-4.29773",
+        "episode": "S05E03",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/scotland/eat-like-bourdain-scotland/",
+        "coordinate_evidence_url": "https://mapcarta.com/N601707709"
       }
     },
     {
@@ -5594,21 +5616,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -5.438059,
-          57.685319
+          -5.43529,
+          57.686
         ]
       },
       "properties": {
         "id": "S05-019",
         "season": 5,
-        "name": "Letterewe",
+        "name": "Letterewe (estate area, Loch Maree; exact meal location unverified)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=57.685319%2C-5.438059",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "independent_geographic_area_coordinate_approximate",
+        "match_status": "episode_guide_named_geographic_area",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=57.686%2C-5.43529",
+        "episode": "S05E03",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/scotland/eat-like-bourdain-scotland/",
+        "coordinate_evidence_url": "https://mapcarta.com/17634856"
       }
     },
     {
@@ -6533,6 +6555,28 @@
         "episode": "S05E08",
         "episode_evidence_url": "https://www.explorepartsunknown.com/beirut/episode-intel-from-beirut/",
         "coordinate_evidence_url": "https://lb.near-place.com/fransabank-hamra-branch-fransabank-beirut"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.24031,
+          55.8602
+        ]
+      },
+      "properties": {
+        "id": "S05-X009",
+        "season": 5,
+        "source_map": "https://podcasts.apple.com/us/podcast/scotland/id1594196193?i=1000553919875",
+        "name": "Old College Bar (historical 219 High Street; demolished 2021)",
+        "coordinate_status": "historical_property_coordinate_from_public_map_link",
+        "match_status": "episode_description_named_historical_venue",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=55.8602%2C-4.24031",
+        "episode": "S05E03",
+        "episode_evidence_url": "https://podcasts.apple.com/us/podcast/scotland/id1594196193?i=1000553919875",
+        "coordinate_evidence_url": "https://camra.org.uk/pubs/old-college-bar-glasgow-169072"
       }
     },
     {
