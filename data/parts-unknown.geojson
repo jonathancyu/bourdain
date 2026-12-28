@@ -6056,21 +6056,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          35.502418,
-          33.889117
+          35.5024179,
+          33.8891165
         ]
       },
       "properties": {
         "id": "S05-049",
         "season": 5,
-        "name": "Rizk Chicken",
+        "name": "Broasted Rizk (Basta branch)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=33.889117%2C35.502418",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "external_public_property_coordinate_approximate",
+        "match_status": "official_episode_named_venue_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=33.8891165%2C35.5024179",
+        "episode": "S05E08",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/beirut/episode-intel-from-beirut/",
+        "coordinate_evidence_url": "https://lb.near-place.com/rizk-chicken-bachoura-beirut"
       }
     },
     {
@@ -6078,21 +6078,65 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          35.469064,
-          33.895184
+          35.5255,
+          33.89706
+        ]
+      },
+      "properties": {
+        "id": "S05-050",
+        "season": 5,
+        "name": "Radio Beirut (Rue d'Armenie, Mar Mikhael; current operation unverified)",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
+        "coordinate_status": "external_public_property_coordinate_approximate",
+        "match_status": "official_episode_named_venue_and_locality_matched_current_operation_unverified",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=33.89706%2C35.5255",
+        "episode": "S05E08",
+        "episode_evidence_url": "https://www.youtube.com/watch?v=MQa8njR97nk",
+        "coordinate_evidence_url": "https://mapcarta.com/N2556851822"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.46871,
+          33.89542
         ]
       },
       "properties": {
         "id": "S05-051",
         "season": 5,
-        "name": "Al Rawda - Shatila - Restaurant",
+        "name": "Al Rawda Café (seafront, Manara)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=33.895184%2C35.469064",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "external_public_property_coordinate_approximate",
+        "match_status": "official_episode_named_venue_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=33.89542%2C35.46871",
+        "episode": "S05E08",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/beirut/episode-intel-from-beirut/",
+        "coordinate_evidence_url": "https://mapcarta.com/N6313935871"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.508403,
+          33.887336
+        ]
+      },
+      "properties": {
+        "id": "S05-052",
+        "season": 5,
+        "name": "Al Falamanki (original Sodeco, Damascus Road; not Raouche branch)",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
+        "coordinate_status": "external_public_property_coordinate_approximate",
+        "match_status": "official_episode_named_venue_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=33.887336%2C35.508403",
+        "episode": "S05E08",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/beirut/episode-intel-from-beirut/",
+        "coordinate_evidence_url": "https://www.daleeeel.com/en-lb/location/7367/al-falamanki-restaurant-achrafieh-sodeco-branch"
       }
     },
     {
@@ -6107,14 +6151,14 @@
       "properties": {
         "id": "S05-053",
         "season": 5,
-        "name": "MusicHall Starco",
+        "name": "MusicHall Starco (original theater, Starco Center)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
+        "coordinate_status": "external_public_property_coordinate_approximate",
+        "match_status": "episode_venue_corroborated_with_contemporary_reporting",
         "google_maps_url": "https://www.google.com/maps/search/?api=1&query=33.898952%2C35.499038",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "episode": "S05E08",
+        "episode_evidence_url": "https://www.youtube.com/watch?v=MQa8njR97nk",
+        "coordinate_evidence_url": "https://www.myguidebeirut.com/nightlife/musichall-starco"
       }
     },
     {
@@ -6122,21 +6166,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          35.47377,
-          33.895653
+          35.4737699,
+          33.8956531
         ]
       },
       "properties": {
         "id": "S05-054",
         "season": 5,
-        "name": "Abou Elie Pub",
+        "name": "Abou Elie Pub (Kuwait Street, Hamra)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=33.895653%2C35.47377",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "external_public_property_coordinate_approximate",
+        "match_status": "official_episode_named_venue_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=33.8956531%2C35.4737699",
+        "episode": "S05E08",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/beirut/episode-intel-from-beirut/",
+        "coordinate_evidence_url": "https://vymaps.com/LB/Abou-Elie-Pub-32744/"
       }
     },
     {
@@ -6291,6 +6335,28 @@
         "episode": "S05E05",
         "episode_evidence_url": "https://welovebudapest.com/en/article/2015/06/09/cnn-s-anthony-bourdain-visits-pleh-csarda-in-budapest/",
         "coordinate_evidence_url": "https://maps.me/catalog/attractions/historic-memorial/nemzeti-emlekhely-hosok-tere-4611686022115994104/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.4874,
+          33.8952
+        ]
+      },
+      "properties": {
+        "id": "S05-X008",
+        "season": 5,
+        "name": "Ram Café (historical Makdisi Street area near Fransabank; exact storefront unverified)",
+        "source_map": "https://www.explorepartsunknown.com/beirut/episode-intel-from-beirut/",
+        "coordinate_status": "external_public_street_area_coordinate_approximate_exact_venue_unverified",
+        "match_status": "official_episode_named_historical_venue_street_area_matched_current_operation_unverified",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=33.8952%2C35.4874",
+        "episode": "S05E08",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/beirut/episode-intel-from-beirut/",
+        "coordinate_evidence_url": "https://lb.near-place.com/fransabank-hamra-branch-fransabank-beirut"
       }
     },
     {
