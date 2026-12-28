@@ -5770,21 +5770,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          47.526909,
-          -18.907043
+          47.52679,
+          -18.90685
         ]
       },
       "properties": {
         "id": "S05-026",
         "season": 5,
-        "name": "Muguet",
+        "name": "Le Muguet (Ambondrona, Antananarivo; guide-listed)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=-18.907043%2C47.526909",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "independent_public_coordinate_verified",
+        "match_status": "episode_guide_listed_public_venue_scene_details_unverified",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=-18.90685%2C47.52679",
+        "episode": "S05E04",
+        "episode_evidence_url": "https://explorepartsunknown.com/madagascar/madagascar-episode-facts/",
+        "coordinate_evidence_url": "https://mapcarta.com/fr/N620900967"
       }
     },
     {
@@ -5792,21 +5792,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          47.529889,
-          -18.90052
+          47.52983,
+          -18.90081
         ]
       },
       "properties": {
         "id": "S05-027",
         "season": 5,
-        "name": "Look's Andravoahangy",
+        "name": "Look’s Chez Ramasy (Andravoahangy Ouest; directory location)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=-18.90052%2C47.529889",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "public_directory_coordinate_approximate",
+        "match_status": "episode_guide_named_public_venue",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=-18.90081%2C47.52983",
+        "episode": "S05E04",
+        "episode_evidence_url": "https://explorepartsunknown.com/madagascar/madagascar-episode-facts/",
+        "coordinate_evidence_url": "https://mindtrip.ai/restaurant/antananarivo/looks-andravoahangy/re-OVvJcwPZ"
       }
     },
     {
@@ -5814,21 +5814,43 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          47.419292,
-          -21.264061
+          47.52975,
+          -18.90971
+        ]
+      },
+      "properties": {
+        "id": "S05-028",
+        "season": 5,
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
+        "name": "Chez Mariette (historical Faravohitra neighborhood; exact property held)",
+        "coordinate_status": "independent_geographic_area_coordinate_approximate",
+        "match_status": "episode_guide_named_historical_venue_area",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=-18.90971%2C47.52975",
+        "episode": "S05E04",
+        "episode_evidence_url": "https://explorepartsunknown.com/madagascar/madagascar-episode-facts/",
+        "coordinate_evidence_url": "https://mapcarta.com/14475942"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          47.3903,
+          -21.3679
         ]
       },
       "properties": {
         "id": "S05-029",
         "season": 5,
-        "name": "Ranomafana National Park",
+        "name": "Ranomafana National Park (park area; exact trail unverified)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=-21.264061%2C47.419292",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "independent_geographic_area_coordinate_approximate",
+        "match_status": "episode_description_named_geographic_area",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=-21.3679%2C47.3903",
+        "episode": "S05E04",
+        "episode_evidence_url": "https://www.youtube.com/watch?v=WC7nvSaXQzo",
+        "coordinate_evidence_url": "https://mapcarta.com/Ranomafana_National_Park"
       }
     },
     {
@@ -5836,21 +5858,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          47.259476,
-          -21.445981
+          47.2595,
+          -21.44603
         ]
       },
       "properties": {
         "id": "S05-030",
         "season": 5,
-        "name": "Sahambavy train station",
+        "name": "Gare Sahambavy (route station; exact boarding/filming unverified)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=-21.445981%2C47.259476",
+        "coordinate_status": "independent_public_coordinate_verified",
+        "match_status": "route_context_source_candidate_exact_scene_unverified",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=-21.44603%2C47.2595",
         "episode": "",
         "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_evidence_url": "https://mapcarta.com/W428921476"
       }
     },
     {
@@ -5858,21 +5880,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          48.005983,
-          -22.143229
+          48.01135,
+          -22.14496
         ]
       },
       "properties": {
         "id": "S05-031",
         "season": 5,
-        "name": "Manakara",
+        "name": "Manakara (town area; exact seaside meal location unverified)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=-22.143229%2C48.005983",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "independent_geographic_area_coordinate_approximate",
+        "match_status": "episode_description_named_geographic_area",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=-22.14496%2C48.01135",
+        "episode": "S05E04",
+        "episode_evidence_url": "https://www.youtube.com/watch?v=WC7nvSaXQzo",
+        "coordinate_evidence_url": "https://mapcarta.com/14468888"
       }
     },
     {
