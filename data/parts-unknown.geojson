@@ -8564,21 +8564,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          105.851725,
-          21.034871
+          105.8517441,
+          21.0348353
         ]
       },
       "properties": {
         "id": "S08-000",
         "season": 8,
-        "name": "Bún ốc Giang phố cổ",
+        "name": "Bún Ốc Giang Phố Cổ (36 Lương Ngọc Quyến)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=21.034871%2C105.851725",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "external_public_property_coordinate_approximate",
+        "match_status": "official_episode_named_venue_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=21.0348353%2C105.8517441",
+        "episode": "S08E01",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/hanoi/fact-sheet/",
+        "coordinate_evidence_url": "https://mapstr.com/place/ujzt4snwlvg"
       }
     },
     {
@@ -8586,21 +8586,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          105.858014,
-          21.032025
+          105.8580136,
+          21.0320255
         ]
       },
       "properties": {
         "id": "S08-001",
         "season": 8,
-        "name": "Bánh Cuốn Nóng Kim Thoa",
+        "name": "Bánh Cuốn Nóng Kim Thoa (49 Hàm Tử Quan)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=21.032025%2C105.858014",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "external_public_property_coordinate_approximate",
+        "match_status": "official_episode_named_venue_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=21.0320255%2C105.8580136",
+        "episode": "S08E01",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/hanoi/fact-sheet/",
+        "coordinate_evidence_url": "https://mapstr.com/place/PCltmQyXMEg"
       }
     },
     {
@@ -8608,21 +8608,43 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          105.811214,
-          21.034337
+          105.8385,
+          21.0268
+        ]
+      },
+      "properties": {
+        "id": "S08-002",
+        "season": 8,
+        "name": "Bún Chửi / Bún Sườn (41 Ngô Sĩ Liên; approximate property)",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
+        "coordinate_status": "external_public_property_coordinate_approximate_directory_disagreement",
+        "match_status": "official_episode_named_venue_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=21.0268%2C105.8385",
+        "episode": "S08E01",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/hanoi/fact-sheet/",
+        "coordinate_evidence_url": "https://angibaygio.net/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.85835,
+          21.017668
         ]
       },
       "properties": {
         "id": "S08-003",
         "season": 8,
-        "name": "Bia Hải Xồm",
+        "name": "Bia Hải Xồm (22 Tăng Bạt Hổ, reported filming branch; secondary evidence)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=21.034337%2C105.811214",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "external_public_property_coordinate_corrected",
+        "match_status": "secondary_episode_branch_reported_exact_scene_not_independently_confirmed",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=21.017668%2C105.85835",
+        "episode": "S08E01",
+        "episode_evidence_url": "https://www.mazevietnam.com/2019/06/07/anthony-bourdain-food-vietnam/",
+        "coordinate_evidence_url": "https://www.tripadvisor.co.uk/Restaurant_Review-g293924-d8693136-Reviews-Bia_Hai_Xom_Draught_Beer-Hanoi.html"
       }
     },
     {
@@ -8630,21 +8652,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          107.044807,
-          20.971198
+          107.17156,
+          20.84306
         ]
       },
       "properties": {
         "id": "S08-004",
         "season": 8,
-        "name": "Hạ Long Bay",
+        "name": "Hạ Long Bay (Emeraude Classic cruise area; no fixed meal point)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=20.971198%2C107.044807",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "external_public_geographic_bay_area_coordinate_corrected",
+        "match_status": "official_episode_named_area_exact_cruise_position_unverified",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=20.84306%2C107.17156",
+        "episode": "S08E01",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/hanoi/fact-sheet/",
+        "coordinate_evidence_url": "https://www.marineregions.org/gazetteer.php?id=26849&p=details"
       }
     },
     {
@@ -8652,21 +8674,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          105.853897,
-          21.018135
+          105.8538968,
+          21.0181355
         ]
       },
       "properties": {
         "id": "S08-005",
         "season": 8,
-        "name": "Bún chả Hương Liên",
+        "name": "Bún Chả Hương Liên (original 24 Lê Văn Hưu, Obama meal)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=21.018135%2C105.853897",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "external_public_property_coordinate_approximate",
+        "match_status": "official_episode_named_venue_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=21.0181355%2C105.8538968",
+        "episode": "S08E01",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/hanoi/fact-sheet/",
+        "coordinate_evidence_url": "https://mapstr.com/place/TCDGTaI5J0g/bun-cha-huong-lien-ha-noi-restaurant-vietnamien--street_food-asiatique"
       }
     },
     {
@@ -9679,6 +9701,28 @@
         "episode": "S08E05",
         "episode_evidence_url": "https://www.houstonchronicle.com/entertainment/alison-cook/article/Review-Anthony-Bourdain-visits-Houston-for-10420978.php",
         "coordinate_evidence_url": "https://mapcarta.com/21762800"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          107.0318,
+          20.8742
+        ]
+      },
+      "properties": {
+        "id": "S08-X004",
+        "season": 8,
+        "name": "Hoa Cương fishing village (historical bay area; not a private home or current tour stop)",
+        "source_map": "https://vntravellive.com/en/doan-phim-cnn-den-tham-du-thuyen-emeraude-d25525.html",
+        "coordinate_status": "external_public_historical_geographic_area_coordinate_approximate",
+        "match_status": "contemporary_filming_report_named_area_exact_meal_location_unverified",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=20.8742%2C107.0318",
+        "episode": "S08E01",
+        "episode_evidence_url": "https://vntravellive.com/en/doan-phim-cnn-den-tham-du-thuyen-emeraude-d25525.html",
+        "coordinate_evidence_url": "https://vuir.vu.edu.au/48668/1/The_impact_of_the_COVID-19_pandemic_on_the_seawater_quality_of_Ha_Long_Viet_Nam.pdf#page=5"
       }
     },
     {
