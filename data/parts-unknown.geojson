@@ -9884,21 +9884,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          12.452386,
-          41.87774
+          12.4524,
+          41.877692
         ]
       },
       "properties": {
         "id": "S08-058",
         "season": 8,
-        "name": "Osteria dal 1931",
+        "name": "Osteria dal 1931 (44 Via di Donna Olimpia, Rome)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=41.87774%2C12.452386",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "independent_public_coordinate_verified",
+        "match_status": "episode_guide_named_public_venue",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=41.877692%2C12.4524",
+        "episode": "S08E09",
+        "episode_evidence_url": "https://explorepartsunknown.com/rome/rome-episode-facts/",
+        "coordinate_evidence_url": "https://www.turismoroma.it/en/hospitality/osteria-dal-1931"
       }
     },
     {
@@ -9906,21 +9906,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          12.575902,
-          41.856733
+          12.5372,
+          41.8786
         ]
       },
       "properties": {
         "id": "S08-059",
         "season": 8,
-        "name": "Gladiators",
+        "name": "Gladiators (historical 2016-era gym property; exact filming unverified)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=41.856733%2C12.575902",
+        "coordinate_status": "historical_property_coordinate_approximate",
+        "match_status": "source_map_candidate_historical_branch_location_corrected_scene_unverified",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=41.8786%2C12.5372",
         "episode": "",
         "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_evidence_url": "https://quidove.it/fitactive/roma/via-francesco-laparelli-85-00176-roma"
       }
     },
     {
@@ -9928,21 +9928,43 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          12.500707,
-          41.893028
+          12.263441,
+          41.7357158
+        ]
+      },
+      "properties": {
+        "id": "S08-060",
+        "season": 8,
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
+        "name": "L’angolo degli amici (historical Via Alcide Pedretti 50/52, Ostia)",
+        "coordinate_status": "historical_property_coordinate_approximate",
+        "match_status": "episode_guide_named_historical_venue",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=41.7357158%2C12.263441",
+        "episode": "S08E09",
+        "episode_evidence_url": "https://explorepartsunknown.com/rome/rome-episode-facts/",
+        "coordinate_evidence_url": "https://it.near-place.com/langolo-amici-via-alcide-pedretti-50-lido-di-ostia"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.500683,
+          41.893052
         ]
       },
       "properties": {
         "id": "S08-062",
         "season": 8,
-        "name": "Trattoria Morgana",
+        "name": "Trattoria Morgana (Via Mecenate 19–21, Rome)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=41.893028%2C12.500707",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "independent_public_coordinate_verified",
+        "match_status": "episode_guide_named_public_venue",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=41.893052%2C12.500683",
+        "episode": "S08E09",
+        "episode_evidence_url": "https://explorepartsunknown.com/rome/rome-episode-facts/",
+        "coordinate_evidence_url": "https://www.turismoroma.it/it/accoglienza/trattoria-morgana"
       }
     },
     {
@@ -9950,21 +9972,65 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          12.474545,
-          41.834059
+          12.55982,
+          41.92946
+        ]
+      },
+      "properties": {
+        "id": "S08-063",
+        "season": 8,
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
+        "name": "Bar Caffetteria (34 Via Attilio Benigni; exact scene unverified)",
+        "coordinate_status": "independent_public_coordinate_verified",
+        "match_status": "source_map_candidate_exact_episode_venue_unverified",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=41.92946%2C12.55982",
+        "episode": "",
+        "episode_evidence_url": "",
+        "coordinate_evidence_url": "https://postmapia.com/en/italy/lazio/casal-de-pazzi/inpost-point-itlrm06921p-bar-caffetteria"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.468635,
+          41.897272
+        ]
+      },
+      "properties": {
+        "id": "S08-064",
+        "season": 8,
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
+        "name": "Settimio al Pellegrino (historic restaurant, now Cesare al Pellegrino)",
+        "coordinate_status": "independent_historical_property_coordinate_verified",
+        "match_status": "secondary_episode_source_named_historical_venue",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=41.897272%2C12.468635",
+        "episode": "S08E09",
+        "episode_evidence_url": "https://www.atlasobscura.com/places/cesare-al-pellegrino",
+        "coordinate_evidence_url": "https://turismoroma.it/it/accoglienza/cesare-al-pellegrino"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.474258,
+          41.834155
         ]
       },
       "properties": {
         "id": "S08-065",
         "season": 8,
-        "name": "Palazzo dei Congressi",
+        "name": "Palazzo dei Congressi (EUR district; exact filming location unverified)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=41.834059%2C12.474545",
+        "coordinate_status": "independent_public_coordinate_verified",
+        "match_status": "source_map_candidate_episode_district_confirmed_exact_scene_unverified",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=41.834155%2C12.474258",
         "episode": "",
         "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_evidence_url": "https://www.turismoroma.it/en/places/palazzo-dei-congressi-roma-convention-group"
       }
     },
     {
