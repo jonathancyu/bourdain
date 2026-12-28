@@ -1568,21 +1568,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -3.591332,
-          37.182627
+          -3.59134,
+          37.18277
         ]
       },
       "properties": {
         "id": "S02-011",
         "season": 2,
-        "name": "Bar Aliatar Los Caracoles",
+        "name": "Bar Aliatar Los Caracoles (Plaza Aliatar 4)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=37.182627%2C-3.591332",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "Mapped historic bar, same address/phone; sources disagree on closure, verify current operation.",
+        "match_status": "Secondary identifies guide's unnamed outdoor snails lunch; not Calle San Sebastián namesake",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=37.18277%2C-3.59134",
+        "episode": "S02E02",
+        "episode_evidence_url": "https://www.continentscondiments.com/spain-all-of-the-restaurants-picked-by-anthony-bourdain-on-parts-unknown/",
+        "coordinate_evidence_url": "https://spain.worldplaces.me/es/tapas-bar-and-restaurants-in-granada/7456138-bar-los-caracoles.html"
       }
     },
     {
@@ -1590,21 +1590,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -3.548005,
-          38.151461
+          -3.51306,
+          38.21077
         ]
       },
       "properties": {
         "id": "S02-012",
         "season": 2,
-        "name": "Hacienda La Marquesa",
+        "name": "Hacienda La Marquesa (Vilches/Linares area)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=38.151461%2C-3.548005",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "Vilches town as broad regional reference; precise estate coordinate conflicts in directories. Public estate is on Vilches-Linares road km 6.8, not Granada namesake.",
+        "match_status": "Official episode channel names ranch; 2013 report and tourism guide identify historic property; exact scene/coordinate unverified",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=38.21077%2C-3.51306",
+        "episode": "S02E02",
+        "episode_evidence_url": "https://www.youtube.com/watch?v=pcVYdR9T7BY",
+        "coordinate_evidence_url": "https://mapcarta.com/17364908"
       }
     },
     {
@@ -1634,21 +1634,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -3.584185,
-          37.18184
+          -3.58499,
+          37.18187
         ]
       },
       "properties": {
         "id": "S02-014",
         "season": 2,
-        "name": "Museo de La Zambra - Cueva de Curro",
+        "name": "Museo de la Zambra / Cueva de Curro (Sacromonte area)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=37.18184%2C-3.584185",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "Neighborhood reference only; municipality identifies public museum but address numbers 83/89 conflict and exact coordinates not verified.",
+        "match_status": "Secondary filming catalog identifies museum; current public access unverified, no private home pin",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=37.18187%2C-3.58499",
+        "episode": "S02E02",
+        "episode_evidence_url": "https://moviemaps.org/locations/d1u",
+        "coordinate_evidence_url": "https://mapcarta.com/27684176"
       }
     },
     {
@@ -1656,21 +1656,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -3.596117,
-          37.172735
+          -3.59609,
+          37.17275
         ]
       },
       "properties": {
         "id": "S02-015",
         "season": 2,
-        "name": "Taberna La Tana",
+        "name": "Taberna La Tana (Placeta del Agua 3)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=37.172735%2C-3.596117",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "Public mapped business at guide address.",
+        "match_status": "Guide-listed venue",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=37.17275%2C-3.59609",
+        "episode": "S02E02",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/spain/eat-like-bourdain-spain/",
+        "coordinate_evidence_url": "https://mapcarta.com/es/N4068081062"
       }
     },
     {
@@ -1678,21 +1678,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -3.60048,
-          37.175958
+          -3.60052,
+          37.17594
         ]
       },
       "properties": {
         "id": "S02-016",
         "season": 2,
-        "name": "Restaurante Oliver",
+        "name": "Restaurante Oliver (Plaza Pescadería 12)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=37.175958%2C-3.60048",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "Mapped restaurant at guide address.",
+        "match_status": "Guide-listed venue",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=37.17594%2C-3.60052",
+        "episode": "S02E02",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/spain/eat-like-bourdain-spain/",
+        "coordinate_evidence_url": "https://mapcarta.com/es/N3564243366"
       }
     },
     {
@@ -1700,21 +1700,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -3.608444,
-          37.177861
+          -3.60842,
+          37.17783
         ]
       },
       "properties": {
         "id": "S02-017",
         "season": 2,
-        "name": "Bar Gallardo",
+        "name": "Bar Gallardo (Calle Pintor Rodríguez Acosta 6)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=37.177861%2C-3.608444",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "Mapped public restaurant consistent with guide address.",
+        "match_status": "Guide-listed venue",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=37.17783%2C-3.60842",
+        "episode": "S02E02",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/spain/eat-like-bourdain-spain/",
+        "coordinate_evidence_url": "https://mapcarta.com/N14196913168"
       }
     },
     {
@@ -1722,21 +1722,43 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -3.593515,
-          37.182687
+          -2.4628,
+          36.8414
+        ]
+      },
+      "properties": {
+        "id": "S02-018",
+        "season": 2,
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
+        "name": "Almería coast (moraga barbecue area)",
+        "coordinate_status": "City reference for coastal episode segment; specific beach unverified.",
+        "match_status": "Episode transcript names Almería coast; no specific beach claimed",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=36.8414%2C-2.4628",
+        "episode": "S02E02",
+        "episode_evidence_url": "https://sozai.app/transcript/anthony-bourdain-parts-unknown-spain/",
+        "coordinate_evidence_url": "https://mapcarta.com/Almer%C3%ADa"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.59354,
+          37.18267
         ]
       },
       "properties": {
         "id": "S02-019",
         "season": 2,
-        "name": "Casa Pasteles Albayzin",
+        "name": "Casa Pasteles Albayzín (Plaza Larga 1; cinematographer scene)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=37.182687%2C-3.593515",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "Mapped café in Plaza Larga.",
+        "match_status": "Secondary catalog identifies cinematographer breakfast; Bourdain presence not established; not a host food stop",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=37.18267%2C-3.59354",
+        "episode": "S02E02",
+        "episode_evidence_url": "https://www.continentscondiments.com/spain-all-of-the-restaurants-picked-by-anthony-bourdain-on-parts-unknown/",
+        "coordinate_evidence_url": "https://mapcarta.com/N2141462594"
       }
     },
     {
@@ -2617,6 +2639,28 @@
         "episode": "S02E03",
         "episode_evidence_url": "https://www.explorepartsunknown.com/new-mexico/eat-like-bourdain-new-mexico/",
         "coordinate_evidence_url": "https://www.google.com/maps/place/Zia%2BPueblo,%2BNM%2B87053/@35.5240673,-106.7836336,12z/data=!3m1!4b1!4m5!3m4!1s0x872286000f6c0235:0x2573be3398ec86d6!8m2!3d35.5069758!4d-106.720311"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.59046,
+          37.17703
+        ]
+      },
+      "properties": {
+        "id": "S02-X020",
+        "season": 2,
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
+        "name": "Alhambra (palace complex; filming context)",
+        "coordinate_status": "Public palace complex reference; exact filming spot unknown.",
+        "match_status": "Secondary filming catalog; not necessarily host visit",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=37.17703%2C-3.59046",
+        "episode": "S02E02",
+        "episode_evidence_url": "https://moviemaps.org/episodes/925",
+        "coordinate_evidence_url": "https://mapcarta.com/25251168"
       }
     },
     {
