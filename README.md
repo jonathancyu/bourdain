@@ -2,7 +2,7 @@
 
 A work-in-progress, importable index of public places appearing in or linked to the production of Anthony Bourdain: Parts Unknown (production-associated, historical and area references are explicitly marked). This is an independent fan project, not an official show resource.
 
-**Current snapshot (December 28, 2026): 674 public map points across all 12 seasons. First search pass and initial audit of all 93 official destination guides complete; 46 missing or misidentified source references have been identified. Corrections and historical location verification are in progress.** A map match is not independent proof that Bourdain visited the exact point. The collection includes public restaurants, markets, hotels, bars, cultural sites and geographic references, not just restaurants.
+**Current snapshot (December 28, 2026): 676 public map points across all 12 seasons. First search pass and initial audit of all 93 official destination guides complete; 46 missing or misidentified source references have been identified. Corrections and historical location verification are in progress.** A map match is not independent proof that Bourdain visited the exact point. The collection includes public restaurants, markets, hotels, bars, cultural sites and geographic references, not just restaurants.
 
 ## Download & import
 
@@ -290,11 +290,13 @@ The audit considers the episode-specific eating lists and other distinguishable 
 
 **Jerusalem (S02E01):** Western Wall coordinates corrected to the Old City. Majda [closed in 2024](https://www.ynetnews.com/culture/article/bki6qyuwc) and Mides [is reported closed](https://www.tiuli.com/restaurants/1112/%D7%9E%D7%99%D7%93%D7%A1); village-area references only. Alrowwad is documented at broad Bethlehem city level. Private meals and exact residential properties omitted, including the former home-based restaurant. Historical geography is not a statement on current access; see the [current Israel, West Bank and Gaza travel advisory](https://travel.state.gov/en/international-travel/travel-advisories/israel.html).
 
+**Québec (S01E04):** [Contemporaneous filming coverage](https://www.journaldemontreal.com/2013/02/19/le-chef-anthony-bourdain-en-ville) identifies Lake of Two Mountains for the ice-fishing scene, not the generic downtown St. Lawrence River fan pin. Exact fishing shack unknown. Bistro M sur Masson [closed in 2016](https://montreal.eater.com/2016/1/24/10823686/m-sur-masson-closes-rosemont-restaurant); historic 2876 Rue Masson is now [L’Œufrier](https://www.loeufrier.ca/pages/masson). Bell Centre independently supported by local coverage. Parc Vinet and Gare Centrale are contextual inferences; Joe Beef is a guide reference, not established as an on-camera dining stop. Private residence omitted.
+
 ## Coverage
 
 | Season | Points in this snapshot |
 |---:|---:|
-| 1 | 76 |
+| 1 | 78 |
 | 2 | 60 |
 | 3 | 61 |
 | 4 | 61 |
