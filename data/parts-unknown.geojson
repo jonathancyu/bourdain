@@ -7024,21 +7024,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          29.132098,
-          41.206032
+          29.132134,
+          41.206074
         ]
       },
       "properties": {
         "id": "S06-037",
         "season": 6,
-        "name": "Poyraz Sahil Balık Restaurant",
+        "name": "Poyraz Sahil Balık (Mendirek Yolu, Poyrazköy; current 18A, guide 102)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=41.206032%2C29.132098",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "external_public_property_coordinate_approximate_historical_number_unverified",
+        "match_status": "official_episode_named_venue_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=41.206074%2C29.132134",
+        "episode": "S06E07",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/istanbul/istanbul-episode-facts/",
+        "coordinate_evidence_url": "https://burayagidelim.com/en/place/istanbul/poyraz-sahil-balik-restaurant"
       }
     },
     {
@@ -7046,21 +7046,109 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          28.974157,
-          41.031059
+          29.044589,
+          41.044447
+        ]
+      },
+      "properties": {
+        "id": "S06-038",
+        "season": 6,
+        "name": "Karpi Karadeniz Pide & Köfte (Arabacılar Sokak 2, Beylerbeyi)",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
+        "coordinate_status": "external_public_property_coordinate_approximate_address_number_variation",
+        "match_status": "official_episode_named_venue_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=41.044447%2C29.044589",
+        "episode": "S06E07",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/istanbul/istanbul-episode-facts/",
+        "coordinate_evidence_url": "https://menuburada.com/karpi-beylerbeyi-istanbul/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.971168,
+          41.022755
+        ]
+      },
+      "properties": {
+        "id": "S06-039",
+        "season": 6,
+        "name": "Mutfak Dili Ev Yemekleri (historical Ziyalı Sokak 8; reported permanently closed)",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
+        "coordinate_status": "external_public_historical_property_coordinate_approximate",
+        "match_status": "official_episode_named_historical_venue_reported_permanently_closed",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=41.022755%2C28.971168",
+        "episode": "S06E07",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/istanbul/istanbul-episode-facts/",
+        "coordinate_evidence_url": "https://menuburada.com/mutfak-dili-ev-yemekleri-karakoy-istanbul/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.936548,
+          41.029137
+        ]
+      },
+      "properties": {
+        "id": "S06-040",
+        "season": 6,
+        "name": "Akar Lokantası (Fevzipaşa Caddesi 337/339, Edirnekapı)",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
+        "coordinate_status": "external_public_property_coordinate_approximate_address_number_variation",
+        "match_status": "official_episode_named_venue_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=41.029137%2C28.936548",
+        "episode": "S06E07",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/istanbul/istanbul-episode-facts/",
+        "coordinate_evidence_url": "https://menuburada.com/akar-lokantasi-edirnekapi-istanbul/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.14438,
+          40.85127
+        ]
+      },
+      "properties": {
+        "id": "S06-041",
+        "season": 6,
+        "name": "Sedef Adası (Princes’ Islands; island area, private land, exact meal site unverified)",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
+        "coordinate_status": "external_public_geographic_island_area_coordinate_corrected",
+        "match_status": "episode_named_island_area_exact_meal_location_unverified_private_access",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=40.85127%2C29.14438",
+        "episode": "S06E07",
+        "episode_evidence_url": "https://www.tvmaze.com/episodes/220061/anthony-bourdain-parts-unknown-6x07-istanbul",
+        "coordinate_evidence_url": "https://mapcarta.com/13825494"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.9742,
+          41.031
         ]
       },
       "properties": {
         "id": "S06-042",
         "season": 6,
-        "name": "Mikla",
+        "name": "Mikla (The Marmara Pera, Meşrutiyet Caddesi 15, 18th floor)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=41.031059%2C28.974157",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "external_public_property_coordinate_approximate",
+        "match_status": "official_episode_named_venue_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=41.031%2C28.9742",
+        "episode": "S06E07",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/istanbul/istanbul-episode-facts/",
+        "coordinate_evidence_url": "https://www.e-sehir.com/turkiye-haritasi/mikla-restaurant-nerede-nasil-gidilir.html"
       }
     },
     {
