@@ -8498,21 +8498,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -0.10143,
-          51.520453
+          -0.10147,
+          51.52056
         ]
       },
       "properties": {
         "id": "S08-024",
         "season": 8,
-        "name": "St John Restaurant",
+        "name": "St. JOHN Smithfield (26 St John Street, London)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=51.520453%2C-0.10143",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "external_public_property_coordinate",
+        "match_status": "official_episode_named_venue_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=51.52056%2C-0.10147",
+        "episode": "S08E04",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/london/london-episode-facts/",
+        "coordinate_evidence_url": "https://www.commons.london/ec1-places/st-john"
       }
     },
     {
@@ -8520,21 +8520,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -0.240891,
-          51.506419
+          -0.240944,
+          51.5063151
         ]
       },
       "properties": {
         "id": "S08-025",
         "season": 8,
-        "name": "Princess Victoria",
+        "name": "Princess Victoria (217 Uxbridge Road, Shepherd’s Bush)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=51.506419%2C-0.240891",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "external_public_property_coordinate",
+        "match_status": "official_episode_named_venue_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=51.5063151%2C-0.240944",
+        "episode": "S08E04",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/london/london-episode-facts/",
+        "coordinate_evidence_url": "https://opengovuk.com/place/ChIJUe8aeS4OdkgR5Nl9KSDSZuQ"
       }
     },
     {
@@ -8542,21 +8542,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -2.226556,
-          51.430552
+          -2.2258,
+          51.42851
         ]
       },
       "properties": {
         "id": "S08-026",
         "season": 8,
-        "name": "Rudloe Arms Hotel By Marco Pierre White",
+        "name": "The Rudloe Arms (Leafy Lane, Corsham; hotel property)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=51.430552%2C-2.226556",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "external_public_property_coordinate_corrected",
+        "match_status": "official_episode_named_venue_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=51.42851%2C-2.2258",
+        "episode": "S08E04",
+        "episode_evidence_url": "https://watch.plex.tv/en-GB/show/anthony-bourdain-parts-unknown/season/8/episode/4",
+        "coordinate_evidence_url": "https://www.gujjutours.com/en/hotels/corsham-8440/the-rudloe-near-bath--marco-pierre-white-237881"
       }
     },
     {
@@ -8564,21 +8564,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -0.077528,
-          51.546242
+          -0.077498,
+          51.546256
         ]
       },
       "properties": {
         "id": "S08-027",
         "season": 8,
-        "name": "Pepper & Spice Restaurant London",
+        "name": "Peppers & Spice Dalston (40 Ball’s Pond Road, London)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=51.546242%2C-0.077528",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "external_public_property_coordinate",
+        "match_status": "official_episode_named_venue_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=51.546256%2C-0.077498",
+        "episode": "S08E04",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/london/london-episode-facts/",
+        "coordinate_evidence_url": "https://towncentre.app/dalston-hackney/peppers-and-spice"
       }
     },
     {
@@ -8586,21 +8586,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          0.517264,
-          51.240546
+          0.51775,
+          51.24074
         ]
       },
       "properties": {
         "id": "S08-028",
         "season": 8,
-        "name": "Chequers Inn",
+        "name": "The Chequers Inn (Old Loose Hill, Loose, Kent)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=51.240546%2C0.517264",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "external_public_property_coordinate",
+        "match_status": "official_episode_named_venue_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=51.24074%2C0.51775",
+        "episode": "S08E04",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/london/london-episode-facts/",
+        "coordinate_evidence_url": "https://mapcarta.com/N310644463"
       }
     },
     {
@@ -8608,21 +8608,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -2.455066,
-          50.607771
+          -2.455104,
+          50.607728
         ]
       },
       "properties": {
         "id": "S08-029",
         "season": 8,
-        "name": "Marlboro",
+        "name": "Marlboro Restaurant (46 St Thomas Street, Weymouth)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=50.607771%2C-2.455066",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "external_public_property_coordinate",
+        "match_status": "official_episode_named_venue_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=50.607728%2C-2.455104",
+        "episode": "S08E04",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/london/london-episode-facts/",
+        "coordinate_evidence_url": "https://towncentre.app/weymouth/marlboro"
       }
     },
     {
@@ -8630,21 +8630,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -0.074292,
-          51.525767
+          -0.07417,
+          51.52562
         ]
       },
       "properties": {
         "id": "S08-030",
         "season": 8,
-        "name": "Rochelle Canteen",
+        "name": "Rochelle Canteen (Rochelle School, Arnold Circus, London)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=51.525767%2C-0.074292",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "external_public_property_coordinate",
+        "match_status": "official_episode_named_venue_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=51.52562%2C-0.07417",
+        "episode": "S08E04",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/london/london-episode-facts/",
+        "coordinate_evidence_url": "https://mapcarta.com/W397856265"
       }
     },
     {
@@ -8652,21 +8652,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -0.083536,
-          51.545934
+          -0.083453,
+          51.545964
         ]
       },
       "properties": {
         "id": "S08-031",
         "season": 8,
-        "name": "The Hunter S",
+        "name": "The Hunter S. (194 Southgate Road, London)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=51.545934%2C-0.083536",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "external_public_property_coordinate",
+        "match_status": "official_episode_named_venue_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=51.545964%2C-0.083453",
+        "episode": "S08E04",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/london/london-episode-facts/",
+        "coordinate_evidence_url": "https://foodhygienescan.co.uk/establishment/536817"
       }
     },
     {
