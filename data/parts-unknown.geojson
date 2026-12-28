@@ -6276,21 +6276,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          5.366935,
+          5.366909,
           43.291396
         ]
       },
       "properties": {
         "id": "S06-006",
         "season": 6,
-        "name": "Café de l'Abbaye",
+        "name": "Café de l’Abbaye (3 Rue d’Endoume, Marseille)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=43.291396%2C5.366935",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "external_public_property_coordinate",
+        "match_status": "official_episode_named_venue_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=43.291396%2C5.366909",
+        "episode": "S06E02",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/marseille/episode-intel-from-marseille/",
+        "coordinate_evidence_url": "https://www.marseille-tourisme.com/offres/cafe-de-labbaye-marseille-7eme-fr-2796615/"
       }
     },
     {
@@ -6298,21 +6298,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          5.352121,
-          43.280086
+          5.3523935,
+          43.280287
         ]
       },
       "properties": {
         "id": "S06-007",
         "season": 6,
-        "name": "Le Petit Nice Passedat",
+        "name": "Le Petit Nice Passedat (17 Rue des Braves, Marseille)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=43.280086%2C5.352121",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "external_public_property_coordinate",
+        "match_status": "official_episode_named_venue_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=43.280287%2C5.3523935",
+        "episode": "S06E02",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/marseille/episode-intel-from-marseille/",
+        "coordinate_evidence_url": "https://www.passedat.fr/en/contact-and-how-to-find-us-hotel-with-pool-marseille"
       }
     },
     {
@@ -6320,21 +6320,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          5.378599,
-          43.296317
+          5.378458,
+          43.29623
         ]
       },
       "properties": {
         "id": "S06-008",
         "season": 6,
-        "name": "Restaurant Fémina",
+        "name": "Le Fémina chez Kachetel (1 Rue du Musée, Marseille)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=43.296317%2C5.378599",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "external_public_property_coordinate",
+        "match_status": "official_episode_named_venue_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=43.29623%2C5.378458",
+        "episode": "S06E02",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/marseille/episode-intel-from-marseille/",
+        "coordinate_evidence_url": "https://www.marseille-tourisme.com/decouvrez-marseille/gastronomie/restaurants-marseille/le-femina-chez-kachetel-marseille-1er-fr-2782111/"
       }
     },
     {
@@ -6342,21 +6342,43 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          5.397444,
-          43.298581
+          5.373465,
+          43.290594
+        ]
+      },
+      "properties": {
+        "id": "S06-009",
+        "season": 6,
+        "name": "Chez Georgiana (historical property, now Ourea; 72 Rue de la Paix Marcel Paul)",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
+        "coordinate_status": "external_public_historical_property_coordinate",
+        "match_status": "official_episode_named_venue_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=43.290594%2C5.373465",
+        "episode": "S06E02",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/marseille/episode-intel-from-marseille/",
+        "coordinate_evidence_url": "https://www.marseille-tourisme.com/decouvrez-marseille/gastronomie/restaurants-marseille/ourea-marseille-6eme-fr-2781521/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.39747,
+          43.298513
         ]
       },
       "properties": {
         "id": "S06-010",
         "season": 6,
-        "name": "U Mio Paese",
+        "name": "U Mio Paese (2 Rue George, Marseille)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=43.298581%2C5.397444",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "external_public_property_coordinate",
+        "match_status": "official_episode_named_venue_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=43.298513%2C5.39747",
+        "episode": "S06E02",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/marseille/episode-intel-from-marseille/",
+        "coordinate_evidence_url": "https://acceslibre.beta.gouv.fr/app/13-marseille/a/boucherie/erp/u-mio-paese-epicerie-corse/"
       }
     },
     {
@@ -6364,21 +6386,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          5.38541,
-          43.293708
+          5.38519,
+          43.29361
         ]
       },
       "properties": {
         "id": "S06-011",
         "season": 6,
-        "name": "The Champ De Mars",
+        "name": "Le Champ de Mars (12 Rue André Poggioli, Marseille)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=43.293708%2C5.38541",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "external_public_property_coordinate",
+        "match_status": "official_episode_named_venue_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=43.29361%2C5.38519",
+        "episode": "S06E02",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/marseille/episode-intel-from-marseille/",
+        "coordinate_evidence_url": "https://mapcarta.com/N738499748"
       }
     },
     {
@@ -6386,21 +6408,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          5.386808,
-          43.294071
+          5.3868,
+          43.29399
         ]
       },
       "properties": {
         "id": "S06-012",
         "season": 6,
-        "name": "Le Bar de la Plaine",
+        "name": "Le Bar de la Plaine (57 Place Jean Jaurès, Marseille)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=43.294071%2C5.386808",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "external_public_property_coordinate",
+        "match_status": "official_episode_named_venue_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=43.29399%2C5.3868",
+        "episode": "S06E02",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/marseille/episode-intel-from-marseille/",
+        "coordinate_evidence_url": "https://mapcarta.com/fr/N738499754"
       }
     },
     {
@@ -7039,6 +7061,50 @@
         "episode": "S06E03",
         "episode_evidence_url": "https://www.explorepartsunknown.com/okinawa/episode-intel-from-okinawa/",
         "coordinate_evidence_url": "https://en.japantravel.com/okinawa/king-tacos-in-kin-town/70790"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.38484,
+          43.29383
+        ]
+      },
+      "properties": {
+        "id": "S06-X003",
+        "season": 6,
+        "name": "Bar WAAW (historical; now Chat Perché, 17 Rue Pastoret)",
+        "source_map": "https://www.explorepartsunknown.com/marseille/episode-intel-from-marseille/",
+        "coordinate_status": "external_public_historical_property_coordinate",
+        "match_status": "official_episode_named_venue_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=43.29383%2C5.38484",
+        "episode": "S06E02",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/marseille/episode-intel-from-marseille/",
+        "coordinate_evidence_url": "https://mapcarta.com/fr/N1549176587"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.39044,
+          43.29514
+        ]
+      },
+      "properties": {
+        "id": "S06-X004",
+        "season": 6,
+        "name": "Pizza JD (mobile truck; Chave–Eugène Pierre operating area, not exact filming spot)",
+        "source_map": "https://www.explorepartsunknown.com/marseille/episode-intel-from-marseille/",
+        "coordinate_status": "external_public_geographic_area_coordinate",
+        "match_status": "official_episode_named_geographic_area_not_exact_scene",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=43.29514%2C5.39044",
+        "episode": "S06E02",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/marseille/episode-intel-from-marseille/",
+        "coordinate_evidence_url": "https://mapcarta.com/fr/N9963928376"
       }
     },
     {
