@@ -50,6 +50,28 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          96.16185,
+          16.77142
+        ]
+      },
+      "properties": {
+        "id": "S01-002",
+        "season": 1,
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
+        "name": "Lokanat / Sofaer Building (historic public heritage building)",
+        "coordinate_status": "Historic building exterior/gallery reference; not a later namesake restaurant or private residential unit.",
+        "match_status": "historical-public-building",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=16.77142%2C96.16185",
+        "episode": "S01E01",
+        "episode_evidence_url": "https://sozai.app/transcript/anthony-bourdain-parts-unknown-myanmar/",
+        "coordinate_evidence_url": "https://mapcarta.com/W379864744"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           96.13861,
           16.80832
         ]
@@ -72,21 +94,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          96.173526,
-          16.840939
+          96.1417,
+          16.779
         ]
       },
       "properties": {
-        "id": "S01-005",
+        "id": "S01-004",
         "season": 1,
-        "name": "Yangon",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=16.840939%2C96.173526",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "name": "Taung Htate Pan Paint Restaurant (historic wharf bar; Lanmadaw area)",
+        "coordinate_status": "Approximate Lanmadaw township reference only: guide and Hledan Street evidence place it downtown; exact wharf storefront and current operation unverified. Not a northern Yangon branch.",
+        "match_status": "historical-area-reference",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=16.779%2C96.1417",
+        "episode": "S01E01",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/myanmar/eat-like-bourdain-myanmar/",
+        "coordinate_evidence_url": "https://mapcarta.com/34653892"
       }
     },
     {
@@ -94,21 +116,65 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          94.858546,
-          21.171727
+          96.161,
+          16.7967
+        ]
+      },
+      "properties": {
+        "id": "S01-005",
+        "season": 1,
+        "name": "Yangon (city area)",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
+        "coordinate_status": "City-level episode context, not a specific venue.",
+        "match_status": "area-reference",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=16.7967%2C96.161",
+        "episode": "S01E01",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/myanmar/bourdain-off-the-cuff-myanmar/",
+        "coordinate_evidence_url": "https://mapcarta.com/Yangon"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          96.159252,
+          16.819876
+        ]
+      },
+      "properties": {
+        "id": "S01-006",
+        "season": 1,
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
+        "name": "Morning Star Tea House (historic Saya San Road area)",
+        "coordinate_status": "Street-area reference only. Historical directory lists No. 65 Saya San Road, but exact storefront and current operation are unverified; not a later namesake branch.",
+        "match_status": "historical-area-reference",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=16.819876%2C96.159252",
+        "episode": "S01E01",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/myanmar/eat-like-bourdain-myanmar/",
+        "coordinate_evidence_url": "https://commons.wikimedia.org/wiki/File%3AYangon_IMG_20180407_093225_saya_san_road_bahan.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          94.85856,
+          21.17163
         ]
       },
       "properties": {
         "id": "S01-007",
         "season": 1,
-        "name": "Old Bagan",
+        "name": "Old Bagan (archaeological area)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=21.171727%2C94.858546",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "Broad temple complex reference; precise filming coordinates unverified.",
+        "match_status": "area-reference",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=21.17163%2C94.85856",
+        "episode": "S01E01",
+        "episode_evidence_url": "https://explorepartsunknown.com/myanmar/bourdains-field-notes-myanmar/",
+        "coordinate_evidence_url": "https://mapcarta.com/37364620"
       }
     },
     {
@@ -138,21 +204,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          94.862017,
+          94.86202,
           21.17141
         ]
       },
       "properties": {
         "id": "S01-009",
         "season": 1,
-        "name": "Bagan Palace Ruins",
+        "name": "Bagan Palace Ruins (unverified episode candidate)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=21.17141%2C94.862017",
-        "episode": "",
+        "coordinate_status": "Public archaeological site geographically identified by listed plus code; exact palace-ruins scene uncorroborated. Not reconstructed Golden Palace.",
+        "match_status": "candidate-only",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=21.17141%2C94.86202",
+        "episode": "S01E01",
         "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_evidence_url": "https://www.trip.com/travel-guide/attraction/bagan/bagan-palace-ruins-137274102/"
       }
     },
     {
@@ -160,21 +226,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          96.149505,
-          16.777221
+          96.14949,
+          16.77529
         ]
       },
       "properties": {
         "id": "S01-010",
         "season": 1,
-        "name": "19th Street Night Market",
+        "name": "19th Street Night Market (public street area)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=16.777221%2C96.149505",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "Public Chinatown market area, not individual vendor. Exact scene unspecified.",
+        "match_status": "area-reference",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=16.77529%2C96.14949",
+        "episode": "S01E01",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/myanmar/bourdain-off-the-cuff-myanmar/",
+        "coordinate_evidence_url": "https://myanmar.worldplaces.me/review/176908945-19.html"
       }
     },
     {
@@ -1495,6 +1561,28 @@
         "episode": "S01E07",
         "episode_evidence_url": "https://andina.pe/ingles/noticia-cnn-show-to-share-the-flavors-of-peru-459900.aspx",
         "coordinate_evidence_url": "https://peru.worldplaces.me/es/restaurants-in-barranco/52041590-canta-rana-oficial.html"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          96.16128,
+          16.7816
+        ]
+      },
+      "properties": {
+        "id": "S01-X011",
+        "season": 1,
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
+        "name": "Yangon Central Railway Station (rail journey context)",
+        "coordinate_status": "Secondary location catalog identifies the public station; episode documents departure by rail from Yangon. Exact platform and shot not independently verified.",
+        "match_status": "secondary-filming-context",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=16.7816%2C96.16128",
+        "episode": "S01E01",
+        "episode_evidence_url": "https://www.imdb.com/title/tt2849368/locations/",
+        "coordinate_evidence_url": "https://mapcarta.com/W102685394"
       }
     },
     {
