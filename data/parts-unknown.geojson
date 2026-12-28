@@ -6606,6 +6606,28 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -157.02101,
+          21.09071
+        ]
+      },
+      "properties": {
+        "id": "S05-X010",
+        "season": 5,
+        "source_map": "https://www.travelweekly.com/Hawaii-Travel/Insights/Tastes-of-tradition-at-Hotel-Molokai",
+        "name": "Kanemitsu Bakery (79 Ala Mālama Avenue; episode feature reported)",
+        "coordinate_status": "independent_public_coordinate_verified",
+        "match_status": "secondary_episode_report_feature_exact_host_stop_unverified",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=21.09071%2C-157.02101",
+        "episode": "S05E07",
+        "episode_evidence_url": "https://www.travelweekly.com/Hawaii-Travel/Insights/Tastes-of-tradition-at-Hotel-Molokai",
+        "coordinate_evidence_url": "https://mapcarta.com/N4313673091"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -82.488828,
           23.089153
         ]
@@ -9818,21 +9840,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -44.219612,
-          -20.124211
+          -44.21867,
+          -20.12433
         ]
       },
       "properties": {
         "id": "S08-054",
         "season": 8,
-        "name": "Inhotim Museum",
+        "name": "Instituto Inhotim (museum complex; exact gallery unverified)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=-20.124211%2C-44.219612",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "independent_public_coordinate_verified",
+        "match_status": "episode_description_named_public_venue",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=-20.12433%2C-44.21867",
+        "episode": "S08E08",
+        "episode_evidence_url": "https://www.youtube.com/watch?v=4kfH54MJxY8",
+        "coordinate_evidence_url": "https://mapcarta.com/N964260249"
       }
     },
     {
@@ -10141,6 +10163,28 @@
         "episode": "S08E06",
         "episode_evidence_url": "https://www.hbomax.com/show/ddf35f20-7bc1-4b79-9133-4d1e3ff8ff55/s8/e6-japan-with-masa/bb8abed4-d597-424b-8871-30d2ca0328b1",
         "coordinate_evidence_url": "https://www.kanazawa-kankoukyoukai.or.jp/spot/detail_50292.html"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -43.943241,
+          -19.9307
+        ]
+      },
+      "properties": {
+        "id": "S08-X006",
+        "season": 8,
+        "source_map": "https://guitorres.com.br/anthony-bourdain-grava-programa-em-belo-horizonte/",
+        "name": "Alvarenga Meet & Beer (historical property; production filming reported, aired scene unverified)",
+        "coordinate_status": "historical_property_coordinate_approximate",
+        "match_status": "contemporary_production_reporting_named_venue_aired_scene_unverified",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=-19.9307%2C-43.943241",
+        "episode": "S08E08",
+        "episode_evidence_url": "https://guitorres.com.br/anthony-bourdain-grava-programa-em-belo-horizonte/",
+        "coordinate_evidence_url": "https://brfirmas.org/Alvarenga%2BMeet%2BBeer-2344800"
       }
     },
     {
