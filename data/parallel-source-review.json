@@ -1,0 +1,1270 @@
+{
+  "snapshot": "2026-12-28",
+  "method": "Parallel review of remaining unresolved public source IDs across seasons 1–12; private names, residential coordinates, and unpublished or unidentified meals omitted. Dispositions do not certify aired scenes.",
+  "summary": {
+    "total": 687,
+    "dual": 642,
+    "added": 12,
+    "updated": 37,
+    "removed": 1,
+    "counts": {
+      "1": 78,
+      "2": 61,
+      "3": 61,
+      "4": 61,
+      "5": 63,
+      "6": 53,
+      "7": 53,
+      "8": 62,
+      "9": 50,
+      "10": 58,
+      "11": 52,
+      "12": 35
+    },
+    "audit": 183,
+    "unique": 687
+  },
+  "records": [
+    {
+      "id": "S01-009",
+      "disposition": "retained_existing_candidate_or_partial_evidence",
+      "reason": "No substantiated complete improvement in this pass; retain candidate/area only, not verified exact episode pin. Retained existing source lead, not a verified exact filming point."
+    },
+    {
+      "id": "S01-017",
+      "disposition": "updated_export",
+      "name": "Sizzler (400 S Vermont Ave)",
+      "match_status": "official episode branch and venue mapped",
+      "coordinate_status": "mapped Overture venue; operator confirms address",
+      "episode": "S01E02",
+      "episode_evidence_url": "https://www.explorepartsunknown.com/koreatown-la/episode-facts/",
+      "coordinate_evidence_url": "https://www.blufmi.com/restaurant.php?id=818304D63418F8B6"
+    },
+    {
+      "id": "S01-019",
+      "disposition": "updated_export",
+      "name": "Jollibee (3821 Beverly Blvd)",
+      "match_status": "official episode branch and venue mapped",
+      "coordinate_status": "mapped Overture venue; operator confirms address",
+      "episode": "S01E02",
+      "episode_evidence_url": "https://www.explorepartsunknown.com/koreatown-la/episode-facts/",
+      "coordinate_evidence_url": "https://www.blufmi.com/restaurant.php?id=5428F98B3B2520F7"
+    },
+    {
+      "id": "S01-020",
+      "disposition": "excluded private or nonpublic location",
+      "reason": "Private or unidentified location; no exact public point included."
+    },
+    {
+      "id": "S01-034",
+      "disposition": "excluded private or nonpublic location",
+      "reason": "Private or unidentified location; no exact public point included."
+    },
+    {
+      "id": "S01-048",
+      "disposition": "updated_export",
+      "name": "Boutique Majid",
+      "match_status": "episode dialogue identifies named shop",
+      "coordinate_status": "mapped public shop at operator's address; exact storefront point approximate",
+      "episode": "S01E05",
+      "episode_evidence_url": "https://sozai.app/transcript/anthony-bourdain-parts-unknown-morocco-tangier/",
+      "coordinate_evidence_url": "https://mapcarta.com/fr/N13045451601"
+    },
+    {
+      "id": "S01-050",
+      "disposition": "updated_export",
+      "name": "Tangier (city area)",
+      "match_status": "episode destination, area only",
+      "coordinate_status": "city centroid, no specific filmed place",
+      "episode": "S01E05",
+      "episode_evidence_url": "https://www.hbomax.com/show/ddf35f20-7bc1-4b79-9133-4d1e3ff8ff55/s1/e5-tangier-morocco/4823b7ac-b219-4389-82c0-93912b6d8b05",
+      "coordinate_evidence_url": "https://mapcarta.com/Tangier"
+    },
+    {
+      "id": "S01-051",
+      "disposition": "held",
+      "reason": "No independently established public episode-location coordinate; do not add exact pin."
+    },
+    {
+      "id": "S01-058",
+      "disposition": "retained_existing_candidate_or_partial_evidence",
+      "reason": "No substantiated complete improvement in this pass; retain candidate/area only, not verified exact episode pin. Retained existing source lead, not a verified exact filming point."
+    },
+    {
+      "id": "S01-069",
+      "disposition": "retained_existing_candidate_or_partial_evidence",
+      "reason": "No substantiated complete improvement in this pass; retain candidate/area only, not verified exact episode pin. Retained existing source lead, not a verified exact filming point."
+    },
+    {
+      "id": "S01-071",
+      "disposition": "excluded private or nonpublic location",
+      "reason": "Private or unidentified location; no exact public point included."
+    },
+    {
+      "id": "S01-073",
+      "disposition": "excluded private or nonpublic location",
+      "reason": "Private or unidentified location; no exact public point included."
+    },
+    {
+      "id": "S02-003",
+      "disposition": "held",
+      "reason": "No independently established public episode-location coordinate; do not add exact pin."
+    },
+    {
+      "id": "S02-004",
+      "disposition": "excluded private or nonpublic location",
+      "reason": "Private or unidentified location; no exact public point included."
+    },
+    {
+      "id": "S02-020",
+      "disposition": "excluded private or nonpublic location",
+      "reason": "Private or unidentified location; no exact public point included."
+    },
+    {
+      "id": "S02-022",
+      "disposition": "updated_export",
+      "name": "Ghost Ranch (public ranch area)",
+      "match_status": "first-person production participant confirms",
+      "coordinate_status": "large ranch tourist property area, not filming spot",
+      "episode": "S02E03",
+      "episode_evidence_url": "https://www.newmexicomagazine.org/blog/post/with-anthony-bourdain-in-new-mexico/amp/",
+      "coordinate_evidence_url": "https://mapcarta.com/23283942"
+    },
+    {
+      "id": "S02-023",
+      "disposition": "updated_export",
+      "name": "Santa Fe Plaza (public square)",
+      "match_status": "first-person production participant confirms",
+      "coordinate_status": "square area, not specific scene point",
+      "episode": "S02E03",
+      "episode_evidence_url": "https://www.newmexicomagazine.org/blog/post/with-anthony-bourdain-in-new-mexico/amp/",
+      "coordinate_evidence_url": "https://mapcarta.com/26243532"
+    },
+    {
+      "id": "S02-026",
+      "disposition": "retained_existing_candidate_or_partial_evidence",
+      "reason": "No substantiated complete improvement in this pass; retain candidate/area only, not verified exact episode pin. Retained existing source lead, not a verified exact filming point."
+    },
+    {
+      "id": "S02-027",
+      "disposition": "held private or nonpublic location",
+      "reason": "Private or unidentified location; no exact public point included."
+    },
+    {
+      "id": "S02-039",
+      "disposition": "excluded private or nonpublic location",
+      "reason": "Private or unidentified location; no exact public point included."
+    },
+    {
+      "id": "S02-046",
+      "disposition": "excluded private or nonpublic location",
+      "reason": "Private or unidentified location; no exact public point included."
+    },
+    {
+      "id": "S02-050",
+      "disposition": "retained_existing_candidate_or_partial_evidence",
+      "reason": "No substantiated complete improvement in this pass; retain candidate/area only, not verified exact episode pin. Retained existing source lead, not a verified exact filming point."
+    },
+    {
+      "id": "S02-058",
+      "disposition": "updated_export",
+      "name": "Heidelberg Project (public outdoor art area)",
+      "match_status": "contemporary report confirms episode feature",
+      "coordinate_status": "mapped public art district, not specific house or installation",
+      "episode": "S02E08",
+      "episode_evidence_url": "https://michiganchronicle.com/suspected-arson-hits-detroits-heidelberg-project-again/",
+      "coordinate_evidence_url": "https://mapcarta.com/N4919962937"
+    },
+    {
+      "id": "S02-059",
+      "disposition": "held",
+      "reason": "No independently established public episode-location coordinate; do not add exact pin."
+    },
+    {
+      "id": "S02-060",
+      "disposition": "held private or nonpublic location",
+      "reason": "Private or unidentified location; no exact public point included."
+    },
+    {
+      "id": "S02-062",
+      "disposition": "restored_export",
+      "name": "Library Street Collective (Guns + Butter 2013 pop-up area)",
+      "match_status": "contemporaneous report confirms July 2013 filming at gallery's popup dinner; corrected fan map's 1301 Broadway lead",
+      "coordinate_status": "historical gallery building area at 1260 Library Street; dinner was described as back-alley garage, exact room unverified",
+      "episode": "S02E08",
+      "episode_evidence_url": "https://www.deadlinedetroit.com/articles/7287/craig_guns_butter_lieckfelt_takes_skills_from_detroit_to_hollywood_boulevard",
+      "coordinate_evidence_url": "https://properties.zoomprospector.com/detroitregion/property/1260-Library-St-Detroit-Michigan/A051670E-4E0A-490E-BD08-DE208C1548C3"
+    },
+    {
+      "id": "S03-000",
+      "disposition": "retained_existing_candidate_or_partial_evidence",
+      "reason": "No substantiated complete improvement in this pass; retain candidate/area only, not verified exact episode pin. Retained existing source lead, not a verified exact filming point."
+    },
+    {
+      "id": "S03-004",
+      "disposition": "held",
+      "reason": "No independently established public episode-location coordinate; do not add exact pin."
+    },
+    {
+      "id": "S03-022",
+      "disposition": "retained_existing_candidate_or_partial_evidence",
+      "reason": "No substantiated complete improvement in this pass; retain candidate/area only, not verified exact episode pin. Retained existing source lead, not a verified exact filming point."
+    },
+    {
+      "id": "S03-032",
+      "disposition": "excluded private or nonpublic location",
+      "reason": "Private or unidentified location; no exact public point included."
+    },
+    {
+      "id": "S03-040",
+      "disposition": "retained_existing_candidate_or_partial_evidence",
+      "reason": "No substantiated complete improvement in this pass; retain candidate/area only, not verified exact episode pin. Retained existing source lead, not a verified exact filming point."
+    },
+    {
+      "id": "S03-041",
+      "disposition": "held",
+      "reason": "No independently established public episode-location coordinate; do not add exact pin."
+    },
+    {
+      "id": "S03-045",
+      "disposition": "updated_export",
+      "name": "Rowan Oak (public museum)",
+      "match_status": "contemporary preview confirms episode visit",
+      "coordinate_status": "mapped public museum historic building",
+      "episode": "S03E06",
+      "episode_evidence_url": "https://deepsouthmag.com/2014/05/16/anthony-bourdain-heads-to-the-mississippi-delta-for-parts-unknown/",
+      "coordinate_evidence_url": "https://mapcarta.com/W318287795"
+    },
+    {
+      "id": "S03-047",
+      "disposition": "held",
+      "reason": "Former Lamar Lounge confirmed episode by contemporary report, closure in 2016, municipal plat identifies former restaurant parcel and current restaurant at 1309 N Lamar; exact independent coordinate not obtained. https://oxfordms.net/documents/boards/boa/minutebooks/Book133.pdf#page=187 and https://www.lamartacoshop.com/location"
+    },
+    {
+      "id": "S03-051",
+      "disposition": "held",
+      "reason": "Production guide names Soom Sien Bar, not independently reconciled to fan map Zoom Bar. https://www.explorepartsunknown.com/thailand/chiang-mai/"
+    },
+    {
+      "id": "S03-058",
+      "disposition": "held",
+      "reason": "Tattoo scene confirmed by participant but exact public studio unknown. https://coconuts.co/bangkok/features/thai-goodbye-remembering-anthony-bourdain/"
+    },
+    {
+      "id": "S03-059",
+      "disposition": "held",
+      "reason": "No independently established public episode-location coordinate; do not add exact pin."
+    },
+    {
+      "id": "S03-060",
+      "disposition": "held",
+      "reason": "No independently established public episode-location coordinate; do not add exact pin."
+    },
+    {
+      "id": "S03-061",
+      "disposition": "updated_export",
+      "name": "Feira de São Joaquim (market area; replaces misidentified Mercado da Sete Portas)",
+      "match_status": "contemporaneous production reporting names São Joaquim, distinct from Sete Portas; also named by broadcaster ViX",
+      "coordinate_status": "mapped market area; fish stall exact location unverified",
+      "episode": "S03E08",
+      "episode_evidence_url": "https://www.correio24horas.com.br/colunistas/coluna-vip/coluna-vip-chef-e-apresentador-americano-anthony-bourdain-grava-programa-na-bahia-0114",
+      "coordinate_evidence_url": "https://vivango.app/attractions/919/feira-de-s-o-joaquim"
+    },
+    {
+      "id": "S03-062",
+      "disposition": "updated_export",
+      "name": "Acarajé da Dinha (Largo de Santana)",
+      "match_status": "official episode named food vendor",
+      "coordinate_status": "mapped vendor in public square; exact cart position can vary",
+      "episode": "S03E08",
+      "episode_evidence_url": "https://explorepartsunknown.com/brazil/eat-like-bourdain-brazil/",
+      "coordinate_evidence_url": "https://vivango.app/attractions/1596/acaraj-da-dinha"
+    },
+    {
+      "id": "S03-063",
+      "disposition": "retained_existing_candidate_or_partial_evidence",
+      "reason": "No substantiated complete improvement in this pass; retain candidate/area only, not verified exact episode pin. Retained existing source lead, not a verified exact filming point."
+    },
+    {
+      "id": "S04-000",
+      "disposition": "retained_existing_candidate_or_partial_evidence",
+      "reason": "Closed historic original at 650 Yuyuan Road; new 652 Jianguo West Road is not filmed branch. Retained existing source lead, not a verified exact filming point.",
+      "sources": [
+        "https://www.smartshanghai.com/venue/12160/fu_chun",
+        "https://www.rachelgouk.com/listings/fuchun-xiao-long-bao/"
+      ]
+    },
+    {
+      "id": "S04-001",
+      "disposition": "retained_existing_candidate_or_partial_evidence",
+      "reason": "Michelin confirms Chun at 124 Jinxian Road. Retained existing source lead, not a verified exact filming point.",
+      "sources": [
+        "https://guide.michelin.com/en/shanghai-municipality/shanghai/restaurant/chun"
+      ]
+    },
+    {
+      "id": "S04-003",
+      "disposition": "hold_historical_coordinate_datum_unverified",
+      "reason": "Historical 2016 closure at Zhaozhou Road. Local tour operator confirms venue and historical address, not WGS coordinate.",
+      "sources": [
+        "https://untourfoodtours.com/how-to-eat-like-anthony-bourdain-in-shanghai/",
+        "https://www.explorepartsunknown.com/shanghai/eat-like-bourdain-shanghai/"
+      ]
+    },
+    {
+      "id": "S04-004",
+      "disposition": "retained_existing_candidate_or_partial_evidence",
+      "reason": "56 Maoming Road remains episode-listed, no independent WGS coordinate. Retained existing source lead, not a verified exact filming point."
+    },
+    {
+      "id": "S04-005",
+      "disposition": "retained_existing_candidate_or_partial_evidence",
+      "reason": "398 Zizhong branch episode-listed, Fodors confirms locality but no separate WGS coordinate. Retained existing source lead, not a verified exact filming point.",
+      "sources": [
+        "https://www.fodors.com/world/asia/china/shanghai/neighborhoods/xintiandi-and-city-center/things-to-do/nightlife"
+      ]
+    },
+    {
+      "id": "S04-006",
+      "disposition": "retained_existing_candidate_or_partial_evidence",
+      "reason": "Episode transcript confirms Moodies Records. Original 3976 White Plains Road now Subway; don't redirect to moved Moodies. Retained existing source lead, not a verified exact filming point.",
+      "sources": [
+        "https://sozai.app/transcript/anthony-bourdain-parts-unknown-bronx-s04-e02/",
+        "https://www.bbb.org/us/ny/bronx/profile/music-store/moodies-records-0121-48929/addressId/44856",
+        "https://restaurants.subway.com//united-states/ny/bronx/3976-white-plains-road"
+      ]
+    },
+    {
+      "id": "S04-008",
+      "disposition": "updated_export",
+      "name": "Pelham Bay Park (park area)",
+      "match_status": "episode_named_public_park_area_matched",
+      "coordinate_status": "external_open_geographic_area_center_not_scene_point",
+      "episode": "S04E02",
+      "episode_evidence_url": "https://sozai.app/transcript/anthony-bourdain-parts-unknown-bronx-s04-e02/",
+      "coordinate_evidence_url": "https://mapcarta.com/22607390"
+    },
+    {
+      "id": "S04-009",
+      "disposition": "updated_export",
+      "name": "Sundial Herbs & Herbal Products (3609 Boston Road)",
+      "match_status": "contemporary_independent_episode_named_venue_address_operator_confirmed",
+      "coordinate_status": "external_public_retail_address_coordinate_approximate | Additional public sources: https://sundialherbs.com/pages/contact ; https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/sundial-herbal-products-recalling-products-attached-because-these-products-were-misbranded-products",
+      "episode": "S04E02",
+      "episode_evidence_url": "https://www.villagevoice.com/for-nearly-25-years-vegans-delight-has-been-an-oasis-at-the-end-of-the-5-train/",
+      "coordinate_evidence_url": "https://gist.github.com/zhik/3b24a950833fe0b4f336e85ce8cff2eb"
+    },
+    {
+      "id": "S04-015",
+      "disposition": "retained_existing_candidate_or_partial_evidence",
+      "reason": "Public school location not established as actual filming venue. No children or visitor targeting. Retained existing source lead, not a verified exact filming point."
+    },
+    {
+      "id": "S04-019",
+      "disposition": "hold_church_exact_scene_unverified",
+      "reason": "hold church exact scene unverified"
+    },
+    {
+      "id": "S04-022",
+      "disposition": "excluded private or nonpublic location",
+      "reason": "Private or unidentified location; no exact public point included."
+    },
+    {
+      "id": "S04-023",
+      "disposition": "retained_existing_candidate_or_partial_evidence",
+      "reason": "hold venue episode unverified Retained existing source lead, not a verified exact filming point."
+    },
+    {
+      "id": "S04-025",
+      "disposition": "updated_export",
+      "name": "Jambiani (fishing village beach area)",
+      "match_status": "official_episode_named_village_beach_area_matched",
+      "coordinate_status": "external_open_geographic_area_center_not_scene_point",
+      "episode": "S04E05",
+      "episode_evidence_url": "https://www.explorepartsunknown.com/tanzania/bourdain-off-the-cuff-tanzania/",
+      "coordinate_evidence_url": "https://mapcarta.com/Jambiani"
+    },
+    {
+      "id": "S04-028",
+      "disposition": "updated_export",
+      "name": "Arusha (arrival city area)",
+      "match_status": "official_episode_named_transit_city_area_not_exact_filming_site",
+      "coordinate_status": "external_open_geographic_area_center_not_scene_point",
+      "episode": "S04E05",
+      "episode_evidence_url": "https://www.explorepartsunknown.com/tanzania/bourdain-off-the-cuff-tanzania/",
+      "coordinate_evidence_url": "https://mapcarta.com/Arusha"
+    },
+    {
+      "id": "S04-031",
+      "disposition": "retained_existing_candidate_or_partial_evidence",
+      "reason": "Ngorongoro Crater is named; Lake Magadi not explicitly named. Retained existing source lead, not a verified exact filming point."
+    },
+    {
+      "id": "S04-032",
+      "disposition": "hold_specific_camp_unverified",
+      "reason": "Do not imply exact safari camp without evidence; broader Serengeti region named."
+    },
+    {
+      "id": "S04-036",
+      "disposition": "retained_existing_candidate_or_partial_evidence",
+      "reason": "Transcript no church mention. Retained existing source lead, not a verified exact filming point."
+    },
+    {
+      "id": "S04-038",
+      "disposition": "retained_existing_candidate_or_partial_evidence",
+      "reason": "Transcript refers to Isfahan's mosques generally; not Shah/Imam Mosque by name. Retained existing source lead, not a verified exact filming point.",
+      "sources": [
+        "https://sozai.app/transcript/anthony-bourdain-parts-unknown-iran/"
+      ]
+    },
+    {
+      "id": "S04-039",
+      "disposition": "excluded private or nonpublic location",
+      "reason": "Private or unidentified location; no exact public point included."
+    },
+    {
+      "id": "S04-041",
+      "disposition": "updated_export",
+      "name": "Spiritus Pizza (190 Commercial Street)",
+      "match_status": "official_episode_named_owner_venue_transcript_confirmation",
+      "coordinate_status": "external_public_business_coordinate_approximate | Additional public sources: https://spirituspizza.com/contact/ ; https://sozai.app/transcript/anthony-bourdain-parts-unknown-massachusetts-s04-e07/",
+      "episode": "S04E07",
+      "episode_evidence_url": "https://www.explorepartsunknown.com/massachusetts/eat-like-bourdain-massachusetts/",
+      "coordinate_evidence_url": "https://pintown.com/dir/provincetown-ma/pizza/"
+    },
+    {
+      "id": "S04-044",
+      "disposition": "retained_existing_candidate_or_partial_evidence",
+      "reason": "Recent search results relate to 2025–26 Tony biopic, not 2014 Parts Unknown. Retained existing source lead, not a verified exact filming point."
+    },
+    {
+      "id": "S04-046",
+      "disposition": "updated_export",
+      "name": "Greenfield (city area)",
+      "match_status": "official_episode_named_city_area_matched",
+      "coordinate_status": "external_open_geographic_area_center_not_scene_point",
+      "episode": "S04E07",
+      "episode_evidence_url": "https://www.explorepartsunknown.com/massachusetts/bourdain-off-the-cuff-massachusetts/",
+      "coordinate_evidence_url": "https://mapcarta.com/Greenfield_%28Massachusetts%29"
+    },
+    {
+      "id": "S04-047",
+      "disposition": "retained_existing_candidate_or_partial_evidence",
+      "reason": "Episode transcript describes bowling in Shelburne Falls; operator confirms address behind 43 Bridge Street. Need mapped building point. Retained existing source lead, not a verified exact filming point.",
+      "sources": [
+        "https://sozai.app/transcript/anthony-bourdain-parts-unknown-massachusetts-s04-e07/",
+        "https://shelburnefallsbowling.com/contact-us/"
+      ]
+    },
+    {
+      "id": "S04-049",
+      "disposition": "retained_existing_candidate_or_partial_evidence",
+      "reason": "Eater confirms on-screen session; contemporaneous 2008 press and current operator same 68 Federal St. Need independent exact geo. Public recovery program, not tourist recommendation. Retained existing source lead, not a verified exact filming point.",
+      "sources": [
+        "https://www.eater.com/2014/11/10/7174519/parts-unknown-massachusetts-just-the-one-liners",
+        "https://recoverproject.org/contact/",
+        "https://montaguereporter.org/wp-content/uploads/2018/10/January-10-2008.pdf#page=3"
+      ]
+    },
+    {
+      "id": "S05-000",
+      "disposition": "excluded private or nonpublic location",
+      "reason": "Private or unidentified location; no exact public point included."
+    },
+    {
+      "id": "S05-004",
+      "disposition": "hold_branch_unverified",
+      "reason": "Existing S05-X003 Game in Me PC Bang is crew listed; no basis to identify PeaK as the same episode venue."
+    },
+    {
+      "id": "S05-013",
+      "disposition": "retained_existing_candidate_or_partial_evidence",
+      "reason": "hold river segment unverified Retained existing source lead, not a verified exact filming point."
+    },
+    {
+      "id": "S05-014",
+      "disposition": "restored_export",
+      "name": "Oolite Restaurant & Bar (closed; historic production-associated candidate)",
+      "match_status": "contemporary_independent_production_host_venue_candidate_not_verified_aired_scene",
+      "coordinate_status": "external_open_geographic_historic_building_area_centroid | Local 2014 report says chef Kris Wessel of Oolite hosted Bourdain for Miami; not necessarily on camera or at the restaurant. Candidate only; do not promote to confirmed without scene. | Additional public sources: https://docmgmt.miamibeachfl.gov/WebLink/edoc/135865/LTC%20221-2014%20Oolite%20Restaurant%20and%20Bar%20Opening.pdf?dbid=0&repo=CityClerk#page=1 ; https://docmgmt.miamibeachfl.gov/WebLink/edoc/208644/06-17-2016%20FCWPC%20AgendaB.pdf?dbid=0&repo=CityClerk#page=52",
+      "episode": "S05E02",
+      "episode_evidence_url": "https://www.miabites.com/home/2014/12/11/miami-food-blog-paradise-farms-dinner",
+      "coordinate_evidence_url": "https://mapcarta.com/W277037896"
+    },
+    {
+      "id": "S05-017",
+      "disposition": "retained_existing_candidate_or_partial_evidence",
+      "reason": "Mark Davies confirmed as episode trainer; exact filmed facility is unresolved. No tactical details. Retained existing source lead, not a verified exact filming point."
+    },
+    {
+      "id": "S05-030",
+      "disposition": "retained_existing_candidate_or_partial_evidence",
+      "reason": "hold specific rail station scene unverified Retained existing source lead, not a verified exact filming point."
+    },
+    {
+      "id": "S05-037",
+      "disposition": "retained_existing_candidate_or_partial_evidence",
+      "reason": "hold casino scene unverified Retained existing source lead, not a verified exact filming point."
+    },
+    {
+      "id": "S05-046",
+      "disposition": "retained_existing_candidate_or_partial_evidence",
+      "reason": "hold specific harbor scene unverified Retained existing source lead, not a verified exact filming point."
+    },
+    {
+      "id": "S06-000",
+      "disposition": "updated_export",
+      "name": "Santy Pescador (Calle 240A, Jaimanitas, Havana)",
+      "match_status": "official_episode_named_venue_and_locality_matched",
+      "coordinate_status": "exact_public_property",
+      "episode": "S06E01",
+      "episode_evidence_url": "https://www.explorepartsunknown.com/cuba/bourdain-restaurants-food-cuba/",
+      "coordinate_evidence_url": "https://novovibe.com/en/cuba/havana/lunch-and-dinner/santy-pescador"
+    },
+    {
+      "id": "S06-001",
+      "disposition": "updated_export",
+      "name": "Fábrica de Arte Cubano (Calle 26 esquina 11, Vedado, Havana)",
+      "match_status": "official_episode_named_venue_and_locality_matched",
+      "coordinate_status": "exact_public_property",
+      "episode": "S06E01",
+      "episode_evidence_url": "https://www.explorepartsunknown.com/cuba/bourdain-restaurants-food-cuba/",
+      "coordinate_evidence_url": "https://mapcarta.com/W1480807220"
+    },
+    {
+      "id": "S06-002",
+      "disposition": "restored_export",
+      "name": "Tien Tan (historical Chinatown restaurant, Cuchillo Street, Havana)",
+      "match_status": "official_episode_named_venue_and_historical_locality_matched",
+      "coordinate_status": "historical_public_property",
+      "episode": "S06E01",
+      "episode_evidence_url": "https://www.explorepartsunknown.com/cuba/bourdain-restaurants-food-cuba/",
+      "coordinate_evidence_url": "https://mapcarta.com/es/N902651858"
+    },
+    {
+      "id": "S06-003",
+      "disposition": "held private or nonpublic location",
+      "reason": "Private or unidentified location; no exact public point included."
+    },
+    {
+      "id": "S06-004",
+      "disposition": "updated_export",
+      "name": "Cafetería a la BBQ (Calle 22, Vedado, Havana)",
+      "match_status": "official_episode_named_venue_and_locality_matched",
+      "coordinate_status": "independent_plus_code_center",
+      "episode": "S06E01",
+      "episode_evidence_url": "https://www.explorepartsunknown.com/cuba/bourdain-restaurants-food-cuba/",
+      "coordinate_evidence_url": "https://restaurantguru.com/Cafeteria-a-la-BBQ-Havana"
+    },
+    {
+      "id": "S06-005",
+      "disposition": "restored_export",
+      "name": "Caribeño Restaurante (historical Siboney Beach area, Santiago de Cuba)",
+      "match_status": "official_episode_named_venue_and_area_matched",
+      "coordinate_status": "public_area_only",
+      "episode": "S06E01",
+      "episode_evidence_url": "https://www.explorepartsunknown.com/cuba/bourdain-restaurants-food-cuba/",
+      "coordinate_evidence_url": "https://mapcarta.com/19418162"
+    },
+    {
+      "id": "S06-017",
+      "disposition": "hold",
+      "reason": "Production photographer confirms sandwiches bought at Lawson, not a confirmed exact branch or direct host stop.",
+      "sources": [
+        "https://travel67.com/2024/09/18/parts-unknown-okinawa/"
+      ]
+    },
+    {
+      "id": "S06-028",
+      "disposition": "updated_export",
+      "name": "Kategna Restaurant (Addis Ababa city area; filmed branch unresolved)",
+      "match_status": "official_episode_named_chain_branch_unresolved",
+      "coordinate_status": "public_city_area_only",
+      "episode": "S06E05",
+      "episode_evidence_url": "https://www.explorepartsunknown.com/ethiopia/eat-like-bourdain-ethiopia/",
+      "coordinate_evidence_url": "https://mapcarta.com/Addis_Ababa"
+    },
+    {
+      "id": "S06-029",
+      "disposition": "hold",
+      "reason": "Named store unverified. Official guide confirms a grocery scene only.",
+      "sources": [
+        "https://www.explorepartsunknown.com/ethiopia/eat-like-bourdain-ethiopia/"
+      ]
+    },
+    {
+      "id": "S06-030",
+      "disposition": "hold",
+      "reason": "Official guide confirms unnamed Addis Ababa tej bet, exact venue unresolved.",
+      "sources": [
+        "https://www.explorepartsunknown.com/ethiopia/eat-like-bourdain-ethiopia/"
+      ]
+    },
+    {
+      "id": "S06-031",
+      "disposition": "held private or nonpublic location",
+      "reason": "Private or unidentified location; no exact public point included."
+    },
+    {
+      "id": "S06-045",
+      "disposition": "updated_export",
+      "name": "Joseph P. Riley Jr. Park (Charleston RiverDogs, 360 Fishburne Street)",
+      "match_status": "contemporary_episode_filming_confirmed",
+      "coordinate_status": "exact_public_property",
+      "episode": "S06E08",
+      "episode_evidence_url": "https://abcnews.com/Entertainment/bill-murray-danny-mcbride-anthony-bourdain-spend-night/story?id=30555516",
+      "coordinate_evidence_url": "https://www.scpictureproject.org/charleston-county/joseph-p-riley-jr-park.html"
+    },
+    {
+      "id": "S06-047",
+      "disposition": "restored_export",
+      "name": "Mosquito Beach Historic District (James Island; area only)",
+      "match_status": "firsthand_episode_participant_identified_area",
+      "coordinate_status": "public_area_only",
+      "episode": "S06E08",
+      "episode_evidence_url": "https://www.explorepartsunknown.com/charleston/qa-with-charleston-chef-sean-brock/",
+      "coordinate_evidence_url": "https://mapcarta.com/N11565905267"
+    },
+    {
+      "id": "S06-049",
+      "disposition": "hold",
+      "reason": "No reliable episode attribution for named business; do not export as verified public venue.",
+      "sources": [
+        "https://www.explorepartsunknown.com/charleston/bourdain-off-the-cuff-charleston/"
+      ]
+    },
+    {
+      "id": "S06-050",
+      "disposition": "hold",
+      "reason": "Specific site unresolved; omit precise point.",
+      "sources": [
+        "https://www.explorepartsunknown.com/charleston/charleston-what-to-eat/"
+      ]
+    },
+    {
+      "id": "S07-006",
+      "disposition": "held private or nonpublic location",
+      "reason": "Private or unidentified location; no exact public point included."
+    },
+    {
+      "id": "S07-007",
+      "disposition": "held private or nonpublic location",
+      "reason": "Private or unidentified location; no exact public point included."
+    },
+    {
+      "id": "S07-013",
+      "disposition": "held private or nonpublic location",
+      "reason": "Private or unidentified location; no exact public point included."
+    },
+    {
+      "id": "S07-016",
+      "disposition": "retained_existing_candidate_or_partial_evidence",
+      "reason": "Real venue, no direct episode confirmation; existing geography-only candidate. Retained existing source lead, not a verified exact filming point.",
+      "sources": [
+        "https://www.youtube.com/watch?v=OxYXsF67aMs",
+        "https://greekislandbuses.com/attractions/naxos/clubs/the-ocean-club-naxos"
+      ]
+    },
+    {
+      "id": "S07-017",
+      "disposition": "hold",
+      "reason": "Real venue listed at Plaka beach, no direct episode evidence.",
+      "sources": [
+        "https://www.youtube.com/watch?v=OxYXsF67aMs",
+        "https://www.topgreekislands.gr/en/business/souvlucky-drillis-ioannis"
+      ]
+    },
+    {
+      "id": "S07-020",
+      "disposition": "held private or nonpublic location",
+      "reason": "Private or unidentified location; no exact public point included."
+    },
+    {
+      "id": "S07-021",
+      "disposition": "retained_existing_candidate_or_partial_evidence",
+      "reason": "Official episode confirms boat and seafood scenes but not this marina; retain geography-only candidate. Retained existing source lead, not a verified exact filming point.",
+      "sources": [
+        "https://www.youtube.com/watch?v=OxYXsF67aMs",
+        "https://activecaptain.garmin.com/marinas/58553?name=Naxos_Marina_Greece"
+      ]
+    },
+    {
+      "id": "S07-022",
+      "disposition": "updated_export",
+      "name": "Medicine Tail Coulee (valley area, Crow Nation; exact scene and private ranch omitted)",
+      "match_status": "episode_transcript_named_area",
+      "coordinate_status": "public_geographic_area_only",
+      "episode": "S07E04",
+      "episode_evidence_url": "https://sozai.app/transcript/anthony-bourdain-parts-unknown-montana-s07e04/",
+      "coordinate_evidence_url": "https://mapcarta.com/23677014"
+    },
+    {
+      "id": "S07-026",
+      "disposition": "hold",
+      "reason": "Official guide identifies guest from conservation organization, not a public office visit. Exact field not confirmed.",
+      "sources": [
+        "https://www.explorepartsunknown.com/montana/montana-episode-facts/"
+      ]
+    },
+    {
+      "id": "S07-028",
+      "disposition": "held private or nonpublic location",
+      "reason": "Private or unidentified location; no exact public point included."
+    },
+    {
+      "id": "S07-030",
+      "disposition": "retained_existing_candidate_or_partial_evidence",
+      "reason": "Official show confirms casino scene in Batumi, specific venue unconfirmed. Registered business present but no specific name in transcript; retain candidate, not verified. Retained existing source lead, not a verified exact filming point.",
+      "sources": [
+        "https://www.youtube.com/watch?v=VG3S8M7ruq0",
+        "https://sozai.app/transcript/anthony-bourdain-parts-unknown-tbilisi-georgia/",
+        "https://www.bia.ge/en/Company/7465?ServiceId=2389&VisitCompanyType=3"
+      ]
+    },
+    {
+      "id": "S07-031",
+      "disposition": "hold",
+      "reason": "Named venue not confirmed, scene covers an unnamed club; no exact pin.",
+      "sources": [
+        "https://www.explorepartsunknown.com/tbilisi/bourdains-field-notes-tbilisi/"
+      ]
+    },
+    {
+      "id": "S07-036",
+      "disposition": "excluded duplicate/unsubstantiated separate venue",
+      "reason": "Related chef enterprise, not substantiated as a separate filmed location. The official historical Culinarium point S07-035 is retained.",
+      "sources": [
+        "https://www.explorepartsunknown.com/tbilisi/eat-like-bourdain-10/",
+        "https://www.cbw.ge/business/culinarium-khasheria-to-open-two-new-locations-in-tbilisi",
+        "https://efes.ge/news/gastronomic-venue-khasheria-returned-to-old-tbilisi"
+      ]
+    },
+    {
+      "id": "S07-037",
+      "disposition": "updated_export",
+      "name": "Khurvaleti village area (Georgia; filming point and residences omitted)",
+      "match_status": "episode_synopsis_named_village_not_exact_scene",
+      "coordinate_status": "public_geographic_area_only",
+      "episode": "S07E05",
+      "episode_evidence_url": "https://watch.plex.tv/en-GB/show/anthony-bourdain-parts-unknown/season/7/episode/5",
+      "coordinate_evidence_url": "https://mapcarta.com/N12365791439"
+    },
+    {
+      "id": "S07-039",
+      "disposition": "held private or nonpublic location",
+      "reason": "Private or unidentified location; no exact public point included."
+    },
+    {
+      "id": "S07-041",
+      "disposition": "held private or nonpublic location",
+      "reason": "Private or unidentified location; no exact public point included."
+    },
+    {
+      "id": "S07-044",
+      "disposition": "retained_existing_candidate_or_partial_evidence",
+      "reason": "Real bakery, but firsthand Pierre Thiam identifies street-vendor sandwich not named bakery. City area already included as S07-X002. Retained existing source lead, not a verified exact filming point.",
+      "sources": [
+        "https://explorepartsunknown.com/bourdains-impact/he-saw-beauty-in-the-poorest-corners-of-dakar/",
+        "https://www.iambeezy.app/beezpages/boulangerie-smbis-lm16"
+      ]
+    },
+    {
+      "id": "S07-045",
+      "disposition": "hold",
+      "reason": "No independently verified address; Saint-Louis city area already included.",
+      "sources": [
+        "https://www.explorepartsunknown.com/senegal/senegal-episode-facts/"
+      ]
+    },
+    {
+      "id": "S07-048",
+      "disposition": "updated_export",
+      "name": "Lac Rose / Lake Retba (Senegal; lake area)",
+      "match_status": "official_episode_channel_confirmed_area",
+      "coordinate_status": "public_geographic_area_only",
+      "episode": "S07E06",
+      "episode_evidence_url": "https://www.youtube.com/watch?v=4FReCS3xmf4",
+      "coordinate_evidence_url": "https://mapcarta.com/16838816"
+    },
+    {
+      "id": "S07-049",
+      "disposition": "held private or nonpublic location",
+      "reason": "Private or unidentified location; no exact public point included."
+    },
+    {
+      "id": "S07-063",
+      "disposition": "held private or nonpublic location",
+      "reason": "Private or unidentified location; no exact public point included."
+    },
+    {
+      "id": "S08-006",
+      "disposition": "excluded private or nonpublic location",
+      "reason": "Private or unidentified location; no exact public point included."
+    },
+    {
+      "id": "S08-010",
+      "disposition": "restored_export",
+      "name": "Music City Cryo (former location)",
+      "match_status": "independent_episode_and_public_property_evidence",
+      "coordinate_status": "exact historical commercial address | Closed. 3202 Belmont Blvd. Closure evidence https://nashvilleguru.com/businesses/music-city-cryo",
+      "episode": "S08E02",
+      "episode_evidence_url": "https://www.prnewswire.com/news-releases/impact-cryotherapys-cryosaunas-making-their-mark-on-cnn-sports-illustrated-and-more-300350559.html",
+      "coordinate_evidence_url": "https://www.realie.ai/data/TN/DAVIDSON/NASHVILLE/3202-BELMONT-BLVD/47037-117-08-0-223-00"
+    },
+    {
+      "id": "S08-012",
+      "disposition": "updated_export",
+      "name": "Third Man Records (Blue Room)",
+      "match_status": "independent_episode_and_public_property_evidence",
+      "coordinate_status": "exact public commercial site | Blue Room filming venue at the record-label complex; studio 623 and retail 627 7th Avenue South.",
+      "episode": "S08E02",
+      "episode_evidence_url": "https://www.wbwn.com/2016/09/30/margo-price-and-nashville-profiled-on-sundays-episode-of-anthony-bourdain-parts-unknown/",
+      "coordinate_evidence_url": "https://www.whereorg.com/third-man-records-33550465"
+    },
+    {
+      "id": "S08-013",
+      "disposition": "excluded private or nonpublic location",
+      "reason": "Private or unidentified location; no exact public point included."
+    },
+    {
+      "id": "S08-016",
+      "disposition": "excluded private or nonpublic location",
+      "reason": "Private or unidentified location; no exact public point included."
+    },
+    {
+      "id": "S08-018",
+      "disposition": "retained_existing_candidate_or_partial_evidence",
+      "reason": "hold existing caveat; official 1 Jiangjun branch independently verified, but no usable WGS84 point outside fan map and conflicting filming branch. https://wanderlog.com/place/details/1257088/xiaomingtang-dandantian-shuimian Retained existing source lead, not a verified exact filming point."
+    },
+    {
+      "id": "S08-019",
+      "disposition": "updated_export",
+      "name": "Tian Tian Fan Dian (Yulin East Street)",
+      "match_status": "independent_episode_and_public_property_evidence",
+      "coordinate_status": "independent public WGS84 plus code | Decoded J3G8+W37 Chengdu with prefix 8P26; original fan pin almost exact. Same phone +86 28 8557 4180 in https://chengdu-expat.com/places/tian-tian-fan-dian-chengdu/ confirms branch and episode.",
+      "episode": "S08E03",
+      "episode_evidence_url": "https://explorepartsunknown.com/sichuan/eat-like-bourdain-sichuan/",
+      "coordinate_evidence_url": "https://wanderlog.com/place/details/7188489/tiantian-restaurant"
+    },
+    {
+      "id": "S08-021",
+      "disposition": "restored_export",
+      "name": "Liang Lukou Hot Pot (12-19 Nijiaqiao Road; guide-linked branch)",
+      "match_status": "guide_linked_branch_secondary_candidate",
+      "coordinate_status": "independent POI address/phone, WGS84 converted corroborated by second directions link | Public listing same address and phone; POI coordinates 30.624662,104.05999 are consistent with GCJ-02 conversion to WGS84 30.6271065,104.0574957, about 8m from independent link https://www.google.com/maps/dir/?api=1&destination=30.6271667480469,104.057540893555. Local episode guide supports this branch, but the chain has another branch suggested by secondary celebrity site; source fan pin in Jiaxing is erroneous.",
+      "episode": "S08E03",
+      "episode_evidence_url": "https://chengdu-expat.com/places/liang-lukou-hot-pot/",
+      "coordinate_evidence_url": "https://www.poilist.cn/poi-list-%E7%BE%8E%E9%A3%9F-%E6%88%90%E9%83%BD/90/"
+    },
+    {
+      "id": "S08-022",
+      "disposition": "restored_export",
+      "name": "Yu Zhi Lan (24-1 Changfa Street)",
+      "match_status": "independent_episode_and_public_property_evidence",
+      "coordinate_status": "independent public mapped restaurant coordinate | Wanderlog OSM map tile center exact restaurant, https://tiles.stadiamaps.com/static/osm_bright.png?center=30.666888%2C104.058532&size=235x470%402x&zoom=13. Same historical/current address confirmed by https://www.the50.com/discovery/Establishments/China/Chengdu/Yu-Zhi-Lan.html and https://guide.michelin.com/en/chengdu-municipality/chengdu/restaurant/yu-zhi-lan-1196150; currently listed, not confirmed closed.",
+      "episode": "S08E03",
+      "episode_evidence_url": "https://explorepartsunknown.com/sichuan/eat-like-bourdain-sichuan/",
+      "coordinate_evidence_url": "https://wanderlog.com/fr/place/details/6412646/%E7%8E%89%E8%8A%9D%E5%85%B0"
+    },
+    {
+      "id": "S08-023",
+      "disposition": "held private or nonpublic location",
+      "reason": "Private or unidentified location; no exact public point included."
+    },
+    {
+      "id": "S08-032",
+      "disposition": "excluded private or nonpublic location",
+      "reason": "Private or unidentified location; no exact public point included."
+    },
+    {
+      "id": "S08-034",
+      "disposition": "excluded private or nonpublic location",
+      "reason": "Private or unidentified location; no exact public point included."
+    },
+    {
+      "id": "S08-037",
+      "disposition": "restored_export",
+      "name": "Acapulco Ballroom & Bridal Shop (historic venue)",
+      "match_status": "independent_episode_and_public_property_evidence",
+      "coordinate_status": "approximate historical property; independent listing of later tenant at same street address (directions link coordinate) | BBB confirms historic Acapulco address 1310 Harris Ave: https://www.bbb.org/us/tx/pasadena/profile/wedding-supplies/acapulco-ballroom-bridal-shop-0915-90011627. Later tenant reported at this same address: https://www.juanhuerta.com/pasadena-quinceaneras-gallery-photography-video/. Exact scene and business status not inferred from the generic directions URL.",
+      "episode": "S08E05",
+      "episode_evidence_url": "https://explorepartsunknown.com/houston/bourdain-off-the-cuff-houston/",
+      "coordinate_evidence_url": "https://find-open.com/pasadena-tx/irams-social-events-11447218"
+    },
+    {
+      "id": "S08-048",
+      "disposition": "hold; historical Sugimura family-business exact location uncorroborated; town-level S08-047 retained instead.",
+      "reason": "hold; historical Sugimura family-business exact location uncorroborated; town-level S08-047 retained instead."
+    },
+    {
+      "id": "S08-049",
+      "disposition": "retained_existing_candidate_or_partial_evidence",
+      "reason": "hold existing candidate; independent coordinates for Kita Onsen but exact episode ryokan name not established. Retained existing source lead, not a verified exact filming point."
+    },
+    {
+      "id": "S08-053",
+      "disposition": "excluded private or nonpublic location",
+      "reason": "Private or unidentified location; no exact public point included."
+    },
+    {
+      "id": "S08-055",
+      "disposition": "excluded private or nonpublic location",
+      "reason": "Private or unidentified location; no exact public point included."
+    },
+    {
+      "id": "S08-059",
+      "disposition": "retained_existing_candidate_or_partial_evidence",
+      "reason": "hold historical gym candidate; no independent episode branch confirmation. Retained existing source lead, not a verified exact filming point."
+    },
+    {
+      "id": "S08-061",
+      "disposition": "hold; fan source Simply Market exact grocery branch not established, not enough to map.",
+      "reason": "hold; fan source Simply Market exact grocery branch not established, not enough to map."
+    },
+    {
+      "id": "S08-063",
+      "disposition": "retained_existing_candidate_or_partial_evidence",
+      "reason": "hold existing public address candidate; fan-derived episode attribution, no independent exact scene evidence. Retained existing source lead, not a verified exact filming point."
+    },
+    {
+      "id": "S08-065",
+      "disposition": "updated_export",
+      "name": "Palazzo dei Congressi (EUR district)",
+      "match_status": "independent_episode_and_public_property_evidence",
+      "coordinate_status": "independent public venue coordinate | Director specifically identifies the Palazzo shoot setup at screening discussion.",
+      "episode": "S08E09",
+      "episode_evidence_url": "https://www.filmindependent.org/blog/anthony-bourdain-co-dish-cinematic-parts-unknown-rome-episode/",
+      "coordinate_evidence_url": "https://www.turismoroma.it/en/places/palazzo-dei-congressi-roma-convention-group"
+    },
+    {
+      "id": "S09-017",
+      "disposition": "excluded private or nonpublic location",
+      "reason": "Private or unidentified location; no exact public point included."
+    },
+    {
+      "id": "S09-018",
+      "disposition": "restored_export",
+      "name": "Boun Ork Phansa (Luang Prabang boat-race festival, Xieng Men area)",
+      "match_status": "episode_event_plus_independent_area_inferred",
+      "coordinate_status": "public village area representative; not exact camera point | Official channel identifies female Mekong boat racing during Boun Awk Phansa. Local travel guide separately identifies female finals on previous day at Ban Xieng Mene https://www.luangprabang-laos.com/Pirogue-racings-festival. Area only, no claim of named specific stall.",
+      "episode": "S09E03",
+      "episode_evidence_url": "https://www.youtube.com/watch?v=oOgGyKv6aFo",
+      "coordinate_evidence_url": "https://la.geoview.info/%E0%BA%8A%E0%BA%BD%E0%BA%87%E0%BB%81%E0%BA%A1%E0%BA%99%2C1530706396n"
+    },
+    {
+      "id": "S09-020",
+      "disposition": "excluded private or nonpublic location",
+      "reason": "Private or unidentified location; no exact public point included."
+    },
+    {
+      "id": "S09-021",
+      "disposition": "hold; UXO field appears in episode, fan pin Vientiane visitor center not established as filming place; do not substitute mine-clearing site.",
+      "reason": "hold; UXO field appears in episode, fan pin Vientiane visitor center not established as filming place; do not substitute mine-clearing site."
+    },
+    {
+      "id": "S09-022",
+      "disposition": "updated_export",
+      "name": "Roosevelt Avenue (Jackson Heights street-food corridor)",
+      "match_status": "independent_episode_and_geographic_area_evidence",
+      "coordinate_status": "public area reference, not precise cart or filming position | Representative public intersection/rail stop; Roosevelt Avenue vendors span multiple blocks.",
+      "episode": "S09E04",
+      "episode_evidence_url": "https://ny.eater.com/2017/5/18/15658114/bourdain-queens-wonderland-street-food",
+      "coordinate_evidence_url": "https://mapcarta.com/W280534932"
+    },
+    {
+      "id": "S09-031",
+      "disposition": "exclude: galley is contained within existing McMurdo Station record",
+      "reason": "exclude: galley is contained within existing McMurdo Station record"
+    },
+    {
+      "id": "S09-032",
+      "disposition": "updated_export",
+      "name": "Mount Lister (aerial sightline, not a landing)",
+      "match_status": "episode_subtitle_corroborated_aerial_reference",
+      "coordinate_status": "independent geographic mountain coordinate | Pilot identifies Mount Lister, 60-70 miles distant, during helicopter segment; not physically visited. CNN confirms helicopter expedition https://cnnpressroom.blogs.cnn.com/2017/04/11/an-alternative-tour-of-los-angeles-kicks-off-season-nine-of-cnn-original-series-anthony-bourdain-parts-unknown-sunday-april-30-at-9pm/amp/.",
+      "episode": "S09E05",
+      "episode_evidence_url": "https://www.subtitlecat.com/subs/1507/Anthony%20Bourdain%20Parts%20Unknown%20S09E05%20Antarctica%20%20%281080p%20x265%2010bit%20Joy%29.html",
+      "coordinate_evidence_url": "https://data.aad.gov.au/aadc/gaz/display_name.cfm?gaz_id=128107"
+    },
+    {
+      "id": "S09-037",
+      "disposition": "retained_existing_candidate_or_partial_evidence",
+      "reason": "hold existing public market area candidate; Oman city visit independently confirmed but exact souq scene unverified. Retained existing source lead, not a verified exact filming point."
+    },
+    {
+      "id": "S09-043",
+      "disposition": "retained_existing_candidate_or_partial_evidence",
+      "reason": "hold existing Ali's Doubles vendor candidate; doubles confirmed in episode but specific vendor unverified. Retained existing source lead, not a verified exact filming point."
+    },
+    {
+      "id": "S09-044",
+      "disposition": "excluded private or nonpublic location",
+      "reason": "Private or unidentified location; no exact public point included."
+    },
+    {
+      "id": "S09-045",
+      "disposition": "excluded private or nonpublic location",
+      "reason": "Private or unidentified location; no exact public point included."
+    },
+    {
+      "id": "S09-050",
+      "disposition": "excluded private or nonpublic location",
+      "reason": "Private or unidentified location; no exact public point included."
+    },
+    {
+      "id": "S10-006",
+      "disposition": "retained_existing_candidate_or_partial_evidence",
+      "reason": "Official episode guide confirms mountain meal, not this peak specifically; current geographical source can support only mountain landmark. Retained existing source lead, not a verified exact filming point."
+    },
+    {
+      "id": "S10-010",
+      "disposition": "hold",
+      "reason": "No independently established visit at this butcher; general market scene insufficient."
+    },
+    {
+      "id": "S10-011",
+      "disposition": "retained_existing_candidate_or_partial_evidence",
+      "reason": "Business geographical evidence only; episode visit unverified. Retained existing source lead, not a verified exact filming point."
+    },
+    {
+      "id": "S10-012",
+      "disposition": "exclude_wrong_location",
+      "reason": "Episode guide confirms Sonia Popoff was a PGHM medic but not that her interview took place at the fan marker in another Alpine valley. No exact public site confirmed."
+    },
+    {
+      "id": "S10-022",
+      "disposition": "updated_export",
+      "name": "Bloomfield Park (bocce scene; park area)",
+      "match_status": "confirmed_area",
+      "coordinate_status": "area",
+      "episode": "S10E04",
+      "episode_evidence_url": "https://www.therupturemag.com/rupture/commuting-man-i",
+      "coordinate_evidence_url": "https://mapcarta.com/W509015111"
+    },
+    {
+      "id": "S10-024",
+      "disposition": "updated_export",
+      "name": "Pittsburgh (city area)",
+      "match_status": "confirmed_area",
+      "coordinate_status": "area",
+      "episode": "S10E04",
+      "episode_evidence_url": "https://www.explorepartsunknown.com/pittsburgh/bourdain-off-the-cuff-pittsburgh/",
+      "coordinate_evidence_url": "https://www.latlong.net/place/pittsburgh-pa-usa-896.html"
+    },
+    {
+      "id": "S10-028",
+      "disposition": "hold_secondary",
+      "reason": "Chef Jamilka Borges appears at Jozsa Corner, not established as a Bourdain meal or visit at Spoon; secondary recap indicates shown/mentioned, but historic exact coordinate not reliably exposed. Address 134 South Highland Avenue; closed 2020 per Pittsburgh Post-Gazette."
+    },
+    {
+      "id": "S10-031",
+      "disposition": "updated_export",
+      "name": "New Alexandria (Lions Club demolition derby; event area only)",
+      "match_status": "confirmed_area",
+      "coordinate_status": "area | The organizer confirms the event but the filming arena is not resolved; contemporary Pittsburgh Magazine and Condé Nast Traveler confirm New Alexandria. Point is town center, not track.",
+      "episode": "S10E04",
+      "episode_evidence_url": "https://lionmagazine.org/wp-content/uploads/2020/05/Lion-Magazine-2018-02.pdf#page=8",
+      "coordinate_evidence_url": "https://pennsylvania.hometownlocator.com/pa/westmoreland/new-alexandria.cfm"
+    },
+    {
+      "id": "S10-034",
+      "disposition": "retained_existing_candidate_or_partial_evidence",
+      "reason": "Colombo to Jaffna train confirmed, but departure at Wellawatta not established. Retained existing source lead, not a verified exact filming point."
+    },
+    {
+      "id": "S10-036",
+      "disposition": "hold",
+      "reason": "Official episode confirms a Kali temple festival near Jaffna, but temple name and exact site unverified. Can add Jaffna area only if not already represented."
+    },
+    {
+      "id": "S10-037",
+      "disposition": "excluded private or nonpublic location",
+      "reason": "Private or unidentified location; no exact public point included."
+    },
+    {
+      "id": "S10-044",
+      "disposition": "excluded private or nonpublic location",
+      "reason": "Private or unidentified location; no exact public point included."
+    },
+    {
+      "id": "S10-045",
+      "disposition": "updated_export",
+      "name": "Vieques Island (island area; exact boat departure unconfirmed)",
+      "match_status": "confirmed_area",
+      "coordinate_status": "area | Do not claim port location.",
+      "episode": "S10E06",
+      "episode_evidence_url": "https://www.explorepartsunknown.com/puerto-rico/bourdain-off-the-cuff-puerto-rico/",
+      "coordinate_evidence_url": "https://mapcarta.com/21482828"
+    },
+    {
+      "id": "S10-046",
+      "disposition": "excluded private or nonpublic location",
+      "reason": "Private or unidentified location; no exact public point included."
+    },
+    {
+      "id": "S10-049",
+      "disposition": "hold",
+      "reason": "Exact episode connection at this commercial branch not found."
+    },
+    {
+      "id": "S10-050",
+      "disposition": "excluded private or nonpublic location",
+      "reason": "Private or unidentified location; no exact public point included."
+    },
+    {
+      "id": "S10-052",
+      "disposition": "held private or nonpublic location",
+      "reason": "Private or unidentified location; no exact public point included."
+    },
+    {
+      "id": "S10-053",
+      "disposition": "updated_export",
+      "name": "Vashon Island (clambake area; precise location unconfirmed)",
+      "match_status": "confirmed_area",
+      "coordinate_status": "area",
+      "episode": "S10E07",
+      "episode_evidence_url": "https://seattle.eater.com/maps/parts-unknown-anthony-bourdain-seattle-episode-guide",
+      "coordinate_evidence_url": "https://mapcarta.com/23974982"
+    },
+    {
+      "id": "S10-054",
+      "disposition": "updated_export",
+      "name": "Taylor Shellfish Oyster Bar (Pioneer Square)",
+      "match_status": "confirmed",
+      "coordinate_status": "address_geocoded | Seattle city electrical permit 6001057-EL geocodes 410 Occidental Ave S; restaurant confirms address https://www.taylorshellfishfarms.com/locations/pioneer-square.",
+      "episode": "S10E07",
+      "episode_evidence_url": "https://www.explorepartsunknown.com/seattle/eat-like-bourdain-7/",
+      "coordinate_evidence_url": "https://data.seattle.gov/w/c4tj-daue/2myu-6xk5?cur=6pi7UGLJzQy&from=r-B8E3P7QtW"
+    },
+    {
+      "id": "S10-060",
+      "disposition": "updated_export",
+      "name": "Matera (city area)",
+      "match_status": "confirmed_area",
+      "coordinate_status": "area",
+      "episode": "S10E08",
+      "episode_evidence_url": "https://explorepartsunknown.com/southern-italy/bourdains-field-notes-southern-italy/",
+      "coordinate_evidence_url": "https://mapcarta.com/Matera"
+    },
+    {
+      "id": "S11-000",
+      "disposition": "excluded private or nonpublic location",
+      "reason": "Private or unidentified location; no exact public point included."
+    },
+    {
+      "id": "S11-004",
+      "disposition": "restored_export",
+      "name": "King Knob Motorsports Park (historic potluck; venue appears closed)",
+      "match_status": "confirmed_historical",
+      "coordinate_status": "venue_entrance | 2016 event organizer GPS locates entrance; not exact potluck table. Closure reported by https://www.riderplanet-usa.com/atv/trails/info/west_virginia_14976/ride_0d18.htm.",
+      "episode": "S11E01",
+      "episode_evidence_url": "https://www.explorepartsunknown.com/west-virginia/west-virginia-what-to-eat/",
+      "coordinate_evidence_url": "https://wexcr.com/rd1-king-knob-apr-10th/"
+    },
+    {
+      "id": "S11-022",
+      "disposition": "updated_export",
+      "name": "GUM Market (Yerevan; mentioned in episode narration)",
+      "match_status": "secondary_reference",
+      "coordinate_status": "exact | Episode transcript identifies markets including GUM; evidence of narrated reference, not proof of Bourdain's physical visit or meal.",
+      "episode": "S11E04",
+      "episode_evidence_url": "https://www.subtitlecat.com/subs/1507/Anthony%20Bourdain%20Parts%20Unknown%20S11E04%20Armenia%20%20%281080p%20x265%2010bit%20Joy%29.html",
+      "coordinate_evidence_url": "https://mapcarta.com/W31651862"
+    },
+    {
+      "id": "S11-023",
+      "disposition": "excluded private or nonpublic location",
+      "reason": "Private or unidentified location; no exact public point included."
+    },
+    {
+      "id": "S11-024",
+      "disposition": "excluded private or nonpublic location",
+      "reason": "Private or unidentified location; no exact public point included."
+    },
+    {
+      "id": "S11-028",
+      "disposition": "excluded private or nonpublic location",
+      "reason": "Private or unidentified location; no exact public point included."
+    },
+    {
+      "id": "S11-030",
+      "disposition": "retained_existing_candidate_or_partial_evidence",
+      "reason": "Episode-era street confirmed; OpenRice lists 3 Yiu Tung Street, Tripadvisor and pre-episode article list shop 4; current separate branch 219 Ki Lung Street should not replace the historical stall. Exact historical stall coordinates not independently extracted. Retained existing source lead, not a verified exact filming point."
+    },
+    {
+      "id": "S11-040",
+      "disposition": "excluded private or nonpublic location",
+      "reason": "Private or unidentified location; no exact public point included."
+    },
+    {
+      "id": "S11-046",
+      "disposition": "excluded private or nonpublic location",
+      "reason": "Private or unidentified location; no exact public point included."
+    },
+    {
+      "id": "S11-047",
+      "disposition": "excluded private or nonpublic location",
+      "reason": "Private or unidentified location; no exact public point included."
+    },
+    {
+      "id": "S11-052",
+      "disposition": "retained_existing_candidate_or_partial_evidence",
+      "reason": "Bhutan episode shows phallic arts and souvenir shops but exact shop not sourced. Original fan pin is not near Sopsokha village; hold rather than guess. Retained existing source lead, not a verified exact filming point."
+    },
+    {
+      "id": "S12-000",
+      "disposition": "exclude_unknown",
+      "reason": "No named business or geocodable public address."
+    },
+    {
+      "id": "S12-003",
+      "disposition": "retained_existing_candidate_or_partial_evidence",
+      "reason": "Nairobi stage exists but episode boarding point unresolved. Retained existing source lead, not a verified exact filming point."
+    },
+    {
+      "id": "S12-009",
+      "disposition": "hold",
+      "reason": "Prior audit identified cheese producer, exact public farm and episode visit not verified."
+    },
+    {
+      "id": "S12-012",
+      "disposition": "retained_existing_candidate_or_partial_evidence",
+      "reason": "Geographical location established, but visit not confirmed. Retained existing source lead, not a verified exact filming point."
+    },
+    {
+      "id": "S12-015",
+      "disposition": "retained_existing_candidate_or_partial_evidence",
+      "reason": "Hotel exists but filming context unknown. Retained existing source lead, not a verified exact filming point."
+    },
+    {
+      "id": "S12-016",
+      "disposition": "hold",
+      "reason": "Some modern secondary articles claim both Indonesia visits, but strong evidence identifies No Reservations; 2018 production account does not substantiate restaurant/branch."
+    },
+    {
+      "id": "S12-018",
+      "disposition": "excluded private or nonpublic location",
+      "reason": "Private or unidentified location; no exact public point included."
+    },
+    {
+      "id": "S12-023",
+      "disposition": "excluded private or nonpublic location",
+      "reason": "Private or unidentified location; no exact public point included."
+    },
+    {
+      "id": "S12-024",
+      "disposition": "restored_export",
+      "name": "Laredo Taco Company at Stripes East (Marfa, not Laredo)",
+      "match_status": "confirmed",
+      "coordinate_status": "exact | Contemporary Houston Chronicle eyewitness recap places tacos at Marfa Stripes. Tourism authority identifies Laredo Taco Company at Stripes East https://www.marfatourism.org/eat.html. Official episode guide wrongly lists Laredo, TX despite naming Marfa interviewees. State facility records confirm 109 E San Antonio St.",
+      "episode": "S12E05",
+      "episode_evidence_url": "https://www.houstonchronicle.com/news/columnists/native-texan/article/Bourdain-found-beauty-and-bicultural-heritage-in-13340641.php",
+      "coordinate_evidence_url": "https://maps.roadtrippers.com/us/marfa-tx/food-drink/laredo-taco-company-marfa"
+    },
+    {
+      "id": "S12-033",
+      "disposition": "excluded private or nonpublic location",
+      "reason": "Private or unidentified location; no exact public point included."
+    }
+  ]
+}
