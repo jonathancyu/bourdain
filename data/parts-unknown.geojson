@@ -9444,21 +9444,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -73.983046,
+          -73.98277,
           40.76853
         ]
       },
       "properties": {
         "id": "S08-041",
         "season": 8,
-        "name": "Masa",
+        "name": "Masa (10 Columbus Circle, New York; introductory restaurant scene)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=40.76853%2C-73.983046",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "external_public_venue_coordinate_corrected",
+        "match_status": "episode_dialogue_named_venue_intro_not_separate_host_meal",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=40.76853%2C-73.98277",
+        "episode": "S08E06",
+        "episode_evidence_url": "https://www.subtitlecat.com/subs/1505/Anthony%20Bourdain%20Parts%20Unknown%20S08E06%20Japan%20With%20Masa%20%20%281080p%20x265%2010bit%20Joy%29.html",
+        "coordinate_evidence_url": "https://mapcarta.com/N3932353664"
       }
     },
     {
@@ -9466,21 +9466,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          136.656816,
-          36.571285
+          136.6561483,
+          36.5716505
         ]
       },
       "properties": {
         "id": "S08-042",
         "season": 8,
-        "name": "Ōmichō Market",
+        "name": "Ōmichō Market (50 Kamiomicho, Kanazawa; market area)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=36.571285%2C136.656816",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "external_public_market_area_coordinate_corrected",
+        "match_status": "official_guide_named_market_area_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=36.5716505%2C136.6561483",
+        "episode": "S08E06",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/masas-japan/eat-like-bourdain-masas-japan/",
+        "coordinate_evidence_url": "https://www.google.co.jp/maps/place/%E8%BF%91%E6%B1%9F%E7%94%BA%E5%B8%82%E5%A0%B4/%4036.5716505%2C136.6539543%2C17z/data%3D%213m1%214b1%214m5%213m4%211s0x5ff83370f7d313d3%3A0xbff4287c6ca534a5%218m2%213d36.5716505%214d136.6561483"
       }
     },
     {
@@ -9488,21 +9488,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          136.666986,
-          36.572505
+          136.6664457321167,
+          36.572630122137376
         ]
       },
       "properties": {
         "id": "S08-043",
         "season": 8,
-        "name": "Higashi Chaya District",
+        "name": "Higashi Chaya district (Kanazawa area; Yamanoo and Fujinoya separately identified)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=36.572505%2C136.666986",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "external_public_district_area_reference_not_exact_scene",
+        "match_status": "official_guide_named_venues_in_district_geographic_context",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=36.572630122137376%2C136.6664457321167",
+        "episode": "S08E06",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/masas-japan/eat-like-bourdain-masas-japan/",
+        "coordinate_evidence_url": "https://www.kanazawa-kankoukyoukai.or.jp/spot/detail_10212.html"
       }
     },
     {
@@ -9510,21 +9510,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          136.668775,
-          36.572488
+          136.66877388954163,
+          36.57248795220166
         ]
       },
       "properties": {
         "id": "S08-044",
         "season": 8,
-        "name": "Yamanoo",
+        "name": "Yamanoo (山乃尾, 1-31-25 Higashiyama, Kanazawa)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=36.572488%2C136.668775",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "external_public_venue_coordinate_corroborated",
+        "match_status": "official_guide_named_venue_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=36.57248795220166%2C136.66877388954163",
+        "episode": "S08E06",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/masas-japan/eat-like-bourdain-masas-japan/",
+        "coordinate_evidence_url": "https://visitkanazawa.jp/en/spot/detail_50105.html"
       }
     },
     {
@@ -9554,21 +9554,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          139.761137,
-          35.671328
+          139.761028,
+          35.671333
         ]
       },
       "properties": {
         "id": "S08-046",
         "season": 8,
-        "name": "Ginza Sushi Ko Honten",
+        "name": "Ginza Sushiko Honten (銀座寿司幸本店, 6-3-8 Ginza)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=35.671328%2C139.761137",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "external_public_venue_coordinate_corrected",
+        "match_status": "official_guide_named_venue_branch_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=35.671333%2C139.761028",
+        "episode": "S08E06",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/masas-japan/eat-like-bourdain-masas-japan/",
+        "coordinate_evidence_url": "https://www.ekiten.jp/shop_162497/access/"
       }
     },
     {
@@ -9576,21 +9576,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          140.046073,
-          36.961686
+          140.0467,
+          36.9622
         ]
       },
       "properties": {
         "id": "S08-047",
         "season": 8,
-        "name": "Nasushiobara",
+        "name": "Nasushiobara (town area; Sugimura exact restaurant site unresolved)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=36.961686%2C140.046073",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "external_public_city_area_reference_not_home_or_restaurant",
+        "match_status": "official_guide_named_town_geographic_only",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=36.9622%2C140.0467",
+        "episode": "S08E06",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/masas-japan/eat-like-bourdain-masas-japan/",
+        "coordinate_evidence_url": "https://mapcarta.com/Nasushiobara"
       }
     },
     {
@@ -9598,21 +9598,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          139.996429,
-          37.124027
+          139.9948311,
+          37.12436242
         ]
       },
       "properties": {
         "id": "S08-049",
         "season": 8,
-        "name": "Kita Onsen（株）北温泉旅館",
+        "name": "Kita Onsen Ryokan (北温泉旅館, 151 Yumoto; unverified episode-location candidate)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=37.124027%2C139.996429",
+        "coordinate_status": "external_public_venue_coordinate_corrected",
+        "match_status": "fan_map_candidate_public_venue_exact_episode_scene_unverified",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=37.12436242%2C139.9948311",
         "episode": "",
         "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_evidence_url": "https://en.mountaintrad.co.jp/tochigi/okns/kita/data.html"
       }
     },
     {
@@ -9921,6 +9921,28 @@
         "episode": "S08E01",
         "episode_evidence_url": "https://vntravellive.com/en/doan-phim-cnn-den-tham-du-thuyen-emeraude-d25525.html",
         "coordinate_evidence_url": "https://vuir.vu.edu.au/48668/1/The_impact_of_the_COVID-19_pandemic_on_the_seawater_quality_of_Ha_Long_Viet_Nam.pdf#page=5"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          136.6668063,
+          36.5724269
+        ]
+      },
+      "properties": {
+        "id": "S08-X005",
+        "season": 8,
+        "source_map": "https://www.explorepartsunknown.com/masas-japan/eat-like-bourdain-masas-japan/",
+        "name": "Fujinoya (藤乃弥, 1-14-6 Higashiyama; advance reservation teahouse)",
+        "coordinate_status": "external_public_venue_coordinate_corroborated",
+        "match_status": "official_episode_teahouse_scene_guide_owner_named_venue_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=36.5724269%2C136.6668063",
+        "episode": "S08E06",
+        "episode_evidence_url": "https://www.hbomax.com/show/ddf35f20-7bc1-4b79-9133-4d1e3ff8ff55/s8/e6-japan-with-masa/bb8abed4-d597-424b-8871-30d2ca0328b1",
+        "coordinate_evidence_url": "https://www.kanazawa-kankoukyoukai.or.jp/spot/detail_50292.html"
       }
     },
     {
