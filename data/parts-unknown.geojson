@@ -1040,21 +1040,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          13.181172,
-          32.894931
+          13.18172,
+          32.89568
         ]
       },
       "properties": {
         "id": "S01-052",
         "season": 1,
-        "name": "Martyrs' Square (area reference)",
+        "name": "Martyrs' Square (public square area)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
-        "coordinate_status": "fan_map_area_coordinate_not_independently_surveyed",
-        "match_status": "public_geographic_area_matched_not_exact_scene",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=32.894931%2C13.181172",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "Producer memoir identifies square; approximate public square reference.",
+        "match_status": "area-reference",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=32.89568%2C13.18172",
+        "episode": "S01E06",
+        "episode_evidence_url": "https://www.vanityfair.com/style/2021/09/anthony-bourdain-director-producer-exclusive-excerpt",
+        "coordinate_evidence_url": "https://mapcarta.com/ar/W1432517238"
       }
     },
     {
@@ -1062,21 +1062,43 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          13.191338,
-          32.887209
+          13.22649,
+          32.90542
+        ]
+      },
+      "properties": {
+        "id": "S01-053",
+        "season": 1,
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
+        "name": "Barakoda Seafood Restaurant (Al Shatt waterfront)",
+        "coordinate_status": "Independent restaurant directory and contemporaneous visitor descriptions support waterfront location; historic branch continuity not fully established.",
+        "match_status": "restaurant-location-matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=32.90542%2C13.22649",
+        "episode": "S01E06",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/libya/eat-like-bourdain-libya/",
+        "coordinate_evidence_url": "https://libya.worldplaces.me/food-stands-in-tripoli/39801868.html"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.1891,
+          32.8822
         ]
       },
       "properties": {
         "id": "S01-054",
         "season": 1,
-        "name": "Tripoli",
+        "name": "Tripoli (city area)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=32.887209%2C13.191338",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "City-level context, not a specific vendor.",
+        "match_status": "area-reference",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=32.8822%2C13.1891",
+        "episode": "S01E06",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/libya/eat-like-bourdain-libya/",
+        "coordinate_evidence_url": "https://mapcarta.com/Tripoli"
       }
     },
     {
@@ -1084,21 +1106,43 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          13.172593,
-          32.871212
+          13.1891,
+          32.8822
+        ]
+      },
+      "properties": {
+        "id": "S01-055",
+        "season": 1,
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
+        "name": "Uncle Kentaki (historical restaurant, Tripoli city area)",
+        "coordinate_status": "Named restaurant is episode-confirmed; historical branch cannot be established. City reference only, not a verified storefront or current namesake.",
+        "match_status": "historical-area-reference",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=32.8822%2C13.1891",
+        "episode": "S01E06",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/libya/eat-like-bourdain-libya/",
+        "coordinate_evidence_url": "https://mapcarta.com/Tripoli"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.16822,
+          32.87814
         ]
       },
       "properties": {
         "id": "S01-056",
         "season": 1,
-        "name": "Bab al-Azizia",
+        "name": "Bab al-Azizia (historical locality; access unverified)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=32.871212%2C13.172593",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "Historical locale reference only; not a verified publicly accessible attraction or exact filming point.",
+        "match_status": "historical-area-reference",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=32.87814%2C13.16822",
+        "episode": "S01E06",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/libya/bourdains-field-notes-libya/",
+        "coordinate_evidence_url": "https://mapcarta.com/16775304"
       }
     },
     {
@@ -1106,21 +1150,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          13.204318,
-          32.887206
+          13.20255,
+          32.88883
         ]
       },
       "properties": {
         "id": "S01-057",
         "season": 1,
-        "name": "Fashloum",
+        "name": "Fashloum (neighborhood area)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=32.887206%2C13.204318",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "Secondary filming catalog names Fashloom Street; neighborhood reference only, exact vendor unidentified.",
+        "match_status": "secondary-filming-context",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=32.88883%2C13.20255",
+        "episode": "S01E06",
+        "episode_evidence_url": "https://www.imdb.com/it/title/tt2849400/locations/",
+        "coordinate_evidence_url": "https://mapcarta.com/N7241078219"
       }
     },
     {
@@ -1128,21 +1172,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          13.199821,
-          32.895943
+          13.19973,
+          32.89621
         ]
       },
       "properties": {
         "id": "S01-058",
         "season": 1,
-        "name": "Radisson Blu Al Mahary Hotel",
+        "name": "Radisson Blu Al Mahary (fan-catalog candidate)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=32.895943%2C13.199821",
-        "episode": "",
+        "coordinate_status": "Waterfront hotel building on Al Fatah Street confirmed by operator; no independent proof of episode filming or host stay. Distinct from incorrect inland GeoNames hotel centroid.",
+        "match_status": "candidate-only",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=32.89621%2C13.19973",
+        "episode": "S01E06",
         "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_evidence_url": "https://mapcarta.com/W1466840274"
       }
     },
     {
@@ -1150,21 +1194,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          15.099256,
-          32.325588
+          15.0906,
+          32.3746
         ]
       },
       "properties": {
         "id": "S01-059",
         "season": 1,
-        "name": "Misrata",
+        "name": "Misrata (city area)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=32.325588%2C15.099256",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "City-level reference for episode visit; exact beach barbecue location unknown.",
+        "match_status": "area-reference",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=32.3746%2C15.0906",
+        "episode": "S01E06",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/libya/eat-like-bourdain-libya/",
+        "coordinate_evidence_url": "https://mapcarta.com/Misrata"
       }
     },
     {
@@ -1172,21 +1216,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          14.294835,
-          32.634302
+          14.2969,
+          32.6365
         ]
       },
       "properties": {
         "id": "S01-060",
         "season": 1,
-        "name": "Leptis Magna",
+        "name": "Leptis Magna (archaeological area)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=32.634302%2C14.294835",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "Secondary filming catalog identifies public archaeological area; precise scene location unclear.",
+        "match_status": "secondary-filming-context",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=32.6365%2C14.2969",
+        "episode": "S01E06",
+        "episode_evidence_url": "https://www.imdb.com/title/tt2849400/locations/",
+        "coordinate_evidence_url": "https://mapcarta.com/Leptis_Magna"
       }
     },
     {
@@ -1583,6 +1627,50 @@
         "episode": "S01E01",
         "episode_evidence_url": "https://www.imdb.com/title/tt2849368/locations/",
         "coordinate_evidence_url": "https://mapcarta.com/W102685394"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.08069,
+          32.36671
+        ]
+      },
+      "properties": {
+        "id": "S01-X012",
+        "season": 1,
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
+        "name": "Misrata War Museum / Martyrs' Museum (historic museum area)",
+        "coordinate_status": "Public museum area on Tripoli Street; contemporary local reporting identifies museum alias. Current access and exact historical exhibit entrance unverified.",
+        "match_status": "historical-area-reference",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=32.36671%2C15.08069",
+        "episode": "S01E06",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/libya/bourdain-off-the-cuff-libya/",
+        "coordinate_evidence_url": "https://mapcarta.com/es/N4344540390"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.1891,
+          32.8822
+        ]
+      },
+      "properties": {
+        "id": "S01-X013",
+        "season": 1,
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
+        "name": "Yahzakem Coffee (historical café, Tripoli city area)",
+        "coordinate_status": "Secondary filming location names café; no reliable storefront coordinates, city-only reference; not a verified current café.",
+        "match_status": "secondary-area-reference",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=32.8822%2C13.1891",
+        "episode": "S01E06",
+        "episode_evidence_url": "https://www.imdb.com/title/tt2849400/",
+        "coordinate_evidence_url": "https://mapcarta.com/Tripoli"
       }
     },
     {
