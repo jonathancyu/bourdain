@@ -2,7 +2,7 @@
 
 A work-in-progress, importable index of public places appearing in Anthony Bourdain: Parts Unknown. This is an independent fan project, not an official show resource.
 
-**Current snapshot (December 28, 2026): 649 public map points across all 12 seasons. First search pass and initial audit of all 93 official destination guides complete; 46 missing or misidentified source references have been identified. Corrections and historical location verification are in progress.** A map match is not independent proof that Bourdain visited the exact point. The collection includes public restaurants, markets, hotels, bars, cultural sites and geographic references, not just restaurants.
+**Current snapshot (December 28, 2026): 650 public map points across all 12 seasons. First search pass and initial audit of all 93 official destination guides complete; 46 missing or misidentified source references have been identified. Corrections and historical location verification are in progress.** A map match is not independent proof that Bourdain visited the exact point. The collection includes public restaurants, markets, hotels, bars, cultural sites and geographic references, not just restaurants.
 
 ## Download & import
 
@@ -266,6 +266,8 @@ The audit considers the episode-specific eating lists and other distinguishable 
 
 - Scotland (S05E03, [Apple TV](https://tv.apple.com/us/episode/scotland/umc.cmc.3ax1fdjjwdi3symmeao33iocf?showId=umc.cmc.xrp2ed2i1jymk90cwwglpfdf)): all three public restaurants and one named estate area in the [production guide](https://www.explorepartsunknown.com/scotland/eat-like-bourdain-scotland/) reconciled. **Mother India**, [operator](https://www.motherindia.co.uk/mother-india) and [mapped venue](https://cityspy.network/place/mother-india-restaurant-glasgow) at 28 Westminster Terrace; **Rogano** restored at 11 Exchange Place, [historic listed-property map](https://britishlistedbuildings.co.uk/200375468-roganos-11-exchange-place-glasgow-glasgow/maps), [UK Supreme Court judgment](https://supremecourt.uk/cases/judgments/uksc-2025-0081) confirms closure since 2020, [December 2026 reporting](https://www.scottishnews.com/articles/fresh-hope-for-reopening-of-glasgows-famous-rogano-restaurant) describes prospects of reopening but does not confirm reopening. **The University Café** [mapped](https://mapcarta.com/N601707709) at 83–87 Byres Road. **Letterewe** [estate/hamlet area](https://mapcarta.com/17634856) on Loch Maree, not an identified private meal location; [operator offers accommodation](https://letterewe-estate.com/). **Old College Bar** newly added: [episode audio description](https://podcasts.apple.com/us/podcast/scotland/id1594196193?i=1000553919875) explicitly names the pub, [CAMRA](https://camra.org.uk/pubs/old-college-bar-glasgow-169072) lists 219 High Street and supplies map coordinates, demolished October 2021, historical site only. Tactical Edge remains a fan-catalog candidate: [instructor's organization](https://tacticaledge.uk/) confirms his appearance but not the specific filmed premises; no exact scene claim or separate new pin. No private home pins added.
 
+- Madagascar (S05E04, [Apple TV](https://tv.apple.com/us/episode/madagascar/umc.cmc.1z1lvu4qqcc331260jhtc8ju3?showId=umc.cmc.xrp2ed2i1jymk90cwwglpfdf)): [episode intel](https://explorepartsunknown.com/madagascar/madagascar-episode-facts/) names three food venues. **Le Muguet** [mapped bar](https://mapcarta.com/fr/N620900967) in Ambondrona, not specific meal details or confirmed present operating hours. **Look’s Chez Ramasy**, [local journalism](https://www.studiosifaka.org/articles/lifestyle/item/1441-focus-sur-quelques-hotely-gasy-a-antananarivo.html) corroborates restaurant and [directory plus code](https://mindtrip.ai/restaurant/antananarivo/looks-andravoahangy/re-OVvJcwPZ) gives a point about 34 meters from the fan pin; precise historical storefront/current operation unverified. **Chez Mariette** restored only as [Faravohitra neighborhood](https://mapcarta.com/14475942): originally a public-facing table d'hôtes in the chef's home, named by [tourism office](https://madagascar-tourisme.com/fr/obt_asc/la-table-dhote-chez-mariette/); [death of the chef reported November 2023](https://2424.mg/necrologie-cheffe-mariette-andrianjaka-depose-definitivement-son-tablier/), ongoing commercial use not confirmed. Hold precise residential property and unrelated namesake. [Official episode channel description](https://www.youtube.com/watch?v=WC7nvSaXQzo) identifies **Ranomafana National Park** [area](https://mapcarta.com/Ranomafana_National_Park) and **Manakara** [town](https://mapcarta.com/14468888), not precise trail or seaside meal point. **Gare Sahambavy** [railway building](https://mapcarta.com/W428921476) geographically verified; the [route guide](https://lachotel.com/en/train-fce/) confirms the station is on the journey, not where Bourdain boarded or had a meal. Retained as route-context source candidate, no independent episode evidence for the exact station. Unnamed village/private meal sites held.
+
 ## Coverage
 
 | Season | Points in this snapshot |
@@ -274,7 +276,7 @@ The audit considers the episode-specific eating lists and other distinguishable 
 | 2 | 55 |
 | 3 | 61 |
 | 4 | 61 |
-| 5 | 60 |
+| 5 | 61 |
 | 6 | 50 |
 | 7 | 54 |
 | 8 | 54 |
