@@ -2,7 +2,7 @@
 
 A work-in-progress, importable index of public places appearing in or linked to the production of Anthony Bourdain: Parts Unknown (production-associated, historical and area references are explicitly marked). This is an independent fan project, not an official show resource.
 
-**Current snapshot (December 28, 2026): 676 public map points across all 12 seasons. First search pass and initial audit of all 93 official destination guides complete; 46 missing or misidentified source references have been identified. Corrections and historical location verification are in progress.** A map match is not independent proof that Bourdain visited the exact point. The collection includes public restaurants, markets, hotels, bars, cultural sites and geographic references, not just restaurants.
+**Current snapshot (December 28, 2026): 687 public map points across all 12 seasons, 642 entries with both episode and geographic evidence URLs. All 93 official destination guides received an initial reconciliation and the previously unresolved source entries have received a parallel second review; this is not a comprehensive scene-by-scene census.** A map match is not independent proof that Bourdain visited the exact point. The collection includes public restaurants, markets, hotels, bars, cultural sites and geographic references, not just restaurants.
 
 ## Download & import
 
@@ -292,21 +292,27 @@ The audit considers the episode-specific eating lists and other distinguishable 
 
 **Québec (S01E04):** [Contemporaneous filming coverage](https://www.journaldemontreal.com/2013/02/19/le-chef-anthony-bourdain-en-ville) identifies Lake of Two Mountains for the ice-fishing scene, not the generic downtown St. Lawrence River fan pin. Exact fishing shack unknown. Bistro M sur Masson [closed in 2016](https://montreal.eater.com/2016/1/24/10823686/m-sur-masson-closes-rosemont-restaurant); historic 2876 Rue Masson is now [L’Œufrier](https://www.loeufrier.ca/pages/masson). Bell Centre independently supported by local coverage. Parc Vinet and Gare Centrale are contextual inferences; Joe Beef is a guide reference, not established as an on-camera dining stop. Private residence omitted.
 
+## Parallel source review (December 28, 2026)
+
+[Download the complete disposition log](data/parallel-source-review.json). Five separate season-range reviews restored 12 public source records, upgraded evidence or corrected identity on 37 existing records, and removed one unsupported duplicate alias (Khasheria, distinct from the documented historical Culinarium). The 642 dual-link records include historical properties, broad areas, secondary or production-only references, and aerial sights; two evidence links do not necessarily prove an on-camera or exact physical visit. Candidate entries are labeled and should not be confused with a directly verified stop. The previous 458-guide-reference comparison above is a dated baseline and not a current completeness percentage.
+
+The review retains explicit uncertainty for source map datum (especially mainland China), ambiguous branches, nonpublic properties, unnamed meals and uncertain filming sites. Examples of corrected or restored records include Detroit's 2013 Library Street Collective pop-up, Salvador's Feira de São Joaquim, Jambiani fishing village and Arusha transit context, Havana's original Tien Tan and Siboney area, Charleston's Mosquito Beach, Rome's Palazzo dei Congressi, Pittsburgh's Bloomfield Park bocce site, and the Marfa Stripes Laredo Taco Company. Miami's Oolite is a closed, historical production-associated candidate, not a verified aired venue. The coordinates are expressed as WGS84 decimal-degree values; legacy fan-source datum and accuracy remain explicitly unverified where applicable. No private residential properties or exact unidentified meals were added.
+
 ## Coverage
 
 | Season | Points in this snapshot |
 |---:|---:|
 | 1 | 78 |
-| 2 | 60 |
+| 2 | 61 |
 | 3 | 61 |
 | 4 | 61 |
-| 5 | 62 |
-| 6 | 50 |
-| 7 | 54 |
-| 8 | 58 |
-| 9 | 49 |
+| 5 | 63 |
+| 6 | 53 |
+| 7 | 53 |
+| 8 | 62 |
+| 9 | 50 |
 | 10 | 58 |
-| 11 | 51 |
-| 12 | 34 |
+| 11 | 52 |
+| 12 | 35 |
 
 Contributions and corrections welcome: include the season/episode, place name, location, and a source supporting the correction. A zero count does not mean a season has no places; it means it hasn't been processed in this snapshot.
