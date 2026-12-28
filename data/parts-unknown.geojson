@@ -1040,21 +1040,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -76.773382,
-          -12.482609
+          -76.79778,
+          -12.48163
         ]
       },
       "properties": {
         "id": "S01-061",
         "season": 1,
-        "name": "Pucusana",
+        "name": "Pucusana (town area)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=-12.482609%2C-76.773382",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "Public town center, not the private meal property.",
+        "match_status": "Guide names Pucusana; exact private venue excluded",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=-12.48163%2C-76.79778",
+        "episode": "S01E07",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/peru/eat-like-bourdain-peru/",
+        "coordinate_evidence_url": "https://mapcarta.com/20208786"
       }
     },
     {
@@ -1106,21 +1106,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -77.070841,
-          -12.072503
+          -77.07091,
+          -12.07278
         ]
       },
       "properties": {
         "id": "S01-064",
         "season": 1,
-        "name": "Larco Museum",
+        "name": "Museo Larco (Avenida Simón Bolívar 1515)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=-12.072503%2C-77.070841",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "Mapped public museum building.",
+        "match_status": "Official episode quotes identify museum",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=-12.07278%2C-77.07091",
+        "episode": "S01E07",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/peru/bourdain-off-the-cuff-peru/",
+        "coordinate_evidence_url": "https://mapcarta.com/es/W387071625"
       }
     },
     {
@@ -1128,21 +1128,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -77.032206,
-          -12.086993
+          -77.03222,
+          -12.087
         ]
       },
       "properties": {
         "id": "S01-065",
         "season": 1,
-        "name": "Anticuchos Doña Pochita",
+        "name": "Anticuchería Doña Pochita (Ignacio Merino 2316/2328)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=-12.086993%2C-77.032206",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "Mapped shop at 2328; guide and current operator list 2316; same block/business. Exact original street-cart spot unverified.",
+        "match_status": "Guide-listed business; current mapped location, not exact original cart",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=-12.087%2C-77.03222",
+        "episode": "S01E07",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/peru/eat-like-bourdain-peru/",
+        "coordinate_evidence_url": "https://pe.geoview.info/anticuchos_la_pochita,7853778686n"
       }
     },
     {
@@ -1150,21 +1150,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -79.854991,
-          -6.77008
+          -79.8387,
+          -6.7716
         ]
       },
       "properties": {
         "id": "S01-066",
         "season": 1,
-        "name": "Chiclayo",
+        "name": "Chiclayo (city area)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=-6.77008%2C-79.854991",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "Public city center; general geographic context.",
+        "match_status": "Official episode channel confirms city; market separately mapped",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=-6.7716%2C-79.8387",
+        "episode": "S01E07",
+        "episode_evidence_url": "https://www.youtube.com/watch?v=alAoueKxtMM",
+        "coordinate_evidence_url": "https://mapcarta.com/Chiclayo"
       }
     },
     {
@@ -1172,21 +1172,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -79.838947,
-          -6.766302
+          -79.83907,
+          -6.76596
         ]
       },
       "properties": {
         "id": "S01-067",
         "season": 1,
-        "name": "Mercado Modelo De Chiclayo",
+        "name": "Mercado Modelo de Chiclayo",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=-6.766302%2C-79.838947",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "Mapped public market building; exact vendor unknown.",
+        "match_status": "Official episode channel names market",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=-6.76596%2C-79.83907",
+        "episode": "S01E07",
+        "episode_evidence_url": "https://www.youtube.com/watch?v=alAoueKxtMM",
+        "coordinate_evidence_url": "https://mapcarta.com/es/W201959200"
       }
     },
     {
@@ -1194,21 +1194,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -77.039379,
-          -8.677185
+          -78.8076,
+          -5.7086
         ]
       },
       "properties": {
         "id": "S01-068",
         "season": 1,
-        "name": "Marañón Province",
+        "name": "Jaén / Alto Marañón cacao region (area reference)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=-8.677185%2C-77.039379",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "Town center as broad regional reference only; not specific farm or private home. Prior Huánuco province was not supported.",
+        "match_status": "2013 producer interview identifies Jaén / Alto Marañón area; precise filming intentionally withheld",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=-5.7086%2C-78.8076",
+        "episode": "S01E07",
+        "episode_evidence_url": "https://elcomercio.pe/gastronomia/chefs/anthony-bourdain-conoce-mas-sobre-nuevo-programa-que-graba-peru-noticia-1553504/",
+        "coordinate_evidence_url": "https://mapcarta.com/Ja%C3%A9n_(city,_Peru)"
       }
     },
     {
@@ -1216,21 +1216,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -77.148669,
-          -8.60565
+          -77.14877,
+          -8.60561
         ]
       },
       "properties": {
         "id": "S01-069",
         "season": 1,
-        "name": "Mercado Municipal Huacrachuco",
+        "name": "Mercado Municipal Huacrachuco (unverified fan-map candidate)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=-8.60565%2C-77.148669",
-        "episode": "",
+        "coordinate_status": "Mapped public market in Huánuco, not verified as episode location; geographically distinct from Jaén cacao region.",
+        "match_status": "Unverified fan candidate, do not treat as actual filming location or save as confirmed",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=-8.60561%2C-77.14877",
+        "episode": "S01E07",
         "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_evidence_url": "https://mapcarta.com/es/W1551896775"
       }
     },
     {
@@ -1385,6 +1385,28 @@
         "episode": "S01E04",
         "episode_evidence_url": "https://www.explorepartsunknown.com/quebec/episode-intel-from-quebec/",
         "coordinate_evidence_url": "https://en.wikipedia.org/wiki/Joe_Beef_(restaurant)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.02253,
+          -12.1467
+        ]
+      },
+      "properties": {
+        "id": "S01-X010",
+        "season": 1,
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
+        "name": "Canta Rana (Génova 101, Barranco; visit reported)",
+        "coordinate_status": "Directory coordinates match address and operator phone; original Barranco restaurant, not later branches.",
+        "match_status": "2013 national news agency reported visit; not listed in official meal guide, exact aired scene unverified",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=-12.1467%2C-77.02253",
+        "episode": "S01E07",
+        "episode_evidence_url": "https://andina.pe/ingles/noticia-cnn-show-to-share-the-flavors-of-peru-459900.aspx",
+        "coordinate_evidence_url": "https://peru.worldplaces.me/es/restaurants-in-barranco/52041590-canta-rana-oficial.html"
       }
     },
     {
