@@ -2,7 +2,7 @@
 
 A work-in-progress, importable index of public places appearing in or linked to the production of Anthony Bourdain: Parts Unknown (production-associated, historical and area references are explicitly marked). This is an independent fan project, not an official show resource.
 
-**Current snapshot (December 28, 2026): 664 public map points across all 12 seasons. First search pass and initial audit of all 93 official destination guides complete; 46 missing or misidentified source references have been identified. Corrections and historical location verification are in progress.** A map match is not independent proof that Bourdain visited the exact point. The collection includes public restaurants, markets, hotels, bars, cultural sites and geographic references, not just restaurants.
+**Current snapshot (December 28, 2026): 668 public map points across all 12 seasons. First search pass and initial audit of all 93 official destination guides complete; 46 missing or misidentified source references have been identified. Corrections and historical location verification are in progress.** A map match is not independent proof that Bourdain visited the exact point. The collection includes public restaurants, markets, hotels, bars, cultural sites and geographic references, not just restaurants.
 
 ## Download & import
 
@@ -284,11 +284,13 @@ The audit considers the episode-specific eating lists and other distinguishable 
 
 **Koreatown, Los Angeles audit (S01E02):** The episode's original Chego! visit was in Palms at 3300 Overland, as the episode transcript confirms; the guide's Chinatown address was a later location that opened after the episode aired ([May 2013 opening coverage](https://www.latimes.com/food/dailydish/la-dd-opening-night-roy-choi-chego-chinatown-20130505-story.html)). A-Frame and Beverly Soon Tofu are documented historical properties, not operating restaurants. Kogi's truck is an area-only Sawtelle reference, not a permanent location. Koreatown Plaza, Myung In's original Olympic Boulevard branch and Monte Carlo Bar have episode and geographic evidence. The private family home is excluded.
 
+**Myanmar (S01E01):** Historic Lokanat/Sofaer Building is distinct from the later namesake restaurant. The wharf bar and Morning Star Tea House are approximate downtown township/street references, not verified current storefronts. Bagan Palace Ruins is a geographic candidate without corroborated episode evidence. Yangon station is secondary filming context. This is historical documentation, not a travel recommendation; see the [current U.S. travel advisory for Burma (Myanmar)](https://travel.state.gov/en/international-travel/travel-advisories/burma.html).
+
 ## Coverage
 
 | Season | Points in this snapshot |
 |---:|---:|
-| 1 | 68 |
+| 1 | 72 |
 | 2 | 58 |
 | 3 | 61 |
 | 4 | 61 |
