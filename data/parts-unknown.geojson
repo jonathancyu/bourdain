@@ -6518,21 +6518,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          127.825652,
-          26.435763
+          127.82563,
+          26.43628
         ]
       },
       "properties": {
         "id": "S06-013",
         "season": 6,
-        "name": "Ishikawa Dome",
+        "name": "Ishikawa Multipurpose Dome (Uruma)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=26.435763%2C127.825652",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "external_public_building_coordinate_corrected",
+        "match_status": "official_episode_named_venue_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=26.43628%2C127.82563",
+        "episode": "S06E03",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/okinawa/episode-intel-from-okinawa/",
+        "coordinate_evidence_url": "https://mapcarta.com/W189836461"
       }
     },
     {
@@ -6540,21 +6540,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          127.696487,
-          26.217334
+          127.6964913993,
+          26.2173296467
         ]
       },
       "properties": {
         "id": "S06-014",
         "season": 6,
-        "name": "Urizun",
+        "name": "Urizun (388-5 Asato, Naha)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=26.217334%2C127.696487",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "external_public_property_coordinate_approximate",
+        "match_status": "official_episode_named_venue_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=26.2173296467%2C127.6964913993",
+        "episode": "S06E03",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/okinawa/episode-intel-from-okinawa/",
+        "coordinate_evidence_url": "https://www.naha-navi.or.jp/spot/1915/"
       }
     },
     {
@@ -6562,21 +6562,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          131.350669,
-          33.280618
+          127.6857,
+          26.2125
         ]
       },
       "properties": {
         "id": "S06-015",
         "season": 6,
-        "name": "Gettouan",
+        "name": "Gettouan / 月桃庵 (historical Matsuo 2-chome block 16 area; moved, not exact property)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=33.280618%2C131.350669",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "external_public_block_coordinate_approximate_exact_property_unverified",
+        "match_status": "official_episode_historical_venue_block_only",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=26.2125%2C127.6857",
+        "episode": "S06E03",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/okinawa/episode-intel-from-okinawa/",
+        "coordinate_evidence_url": "https://www.mapion.co.jp/phonebook/M08002/47201/ILSP0059761047_ipclm/"
       }
     },
     {
@@ -6584,21 +6584,43 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          127.688541,
-          26.216861
+          127.68829,
+          26.21454
         ]
       },
       "properties": {
         "id": "S06-016",
         "season": 6,
-        "name": "Makishi Market",
+        "name": "First Makishi Public Market (original site rebuilt 2023; Matsuo 2-10-1)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
-        "coordinate_status": "historical_or_relocated_check",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=26.216861%2C127.688541",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "external_public_building_coordinate_corrected",
+        "match_status": "official_episode_named_venue_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=26.21454%2C127.68829",
+        "episode": "S06E03",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/okinawa/episode-intel-from-okinawa/",
+        "coordinate_evidence_url": "https://mapcarta.com/W533600878"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          127.6918055,
+          26.220059
+        ]
+      },
+      "properties": {
+        "id": "S06-018",
+        "season": 6,
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
+        "name": "The DOJO Bar (historical Asato 101; reported closed)",
+        "coordinate_status": "external_historical_public_property_coordinate_approximate",
+        "match_status": "official_episode_named_venue_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=26.220059%2C127.6918055",
+        "episode": "S06E03",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/okinawa/episode-intel-from-okinawa/",
+        "coordinate_evidence_url": "https://mapstr.com/place/ilBo0GMOpyg"
       }
     },
     {
@@ -7193,6 +7215,50 @@
         "episode": "S06E02",
         "episode_evidence_url": "https://www.explorepartsunknown.com/marseille/episode-intel-from-marseille/",
         "coordinate_evidence_url": "https://mapcarta.com/fr/N9963928376"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          127.670841,
+          26.212585
+        ]
+      },
+      "properties": {
+        "id": "S06-X005",
+        "season": 6,
+        "source_map": "https://www.explorepartsunknown.com/okinawa/episode-intel-from-okinawa/",
+        "name": "Nishimachi Soba (historical Tamaki Building, Nishi 1-20-13; closed)",
+        "coordinate_status": "external_historical_commercial_building_coordinate_approximate",
+        "match_status": "official_episode_caption_and_contemporary_restaurant_address_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=26.212585%2C127.670841",
+        "episode": "S06E03",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/okinawa/episode-intel-from-okinawa/",
+        "coordinate_evidence_url": "https://www.ekiten.jp/shop_2482439/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          126.77222,
+          26.35167
+        ]
+      },
+      "properties": {
+        "id": "S06-X006",
+        "season": 6,
+        "source_map": "https://www.explorepartsunknown.com/okinawa/episode-intel-from-okinawa/",
+        "name": "Kume Island (island area; wrestling practice site not identified)",
+        "coordinate_status": "external_public_area_coordinate_approximate",
+        "match_status": "official_episode_named_island_area",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=26.35167%2C126.77222",
+        "episode": "S06E03",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/okinawa/episode-intel-from-okinawa/",
+        "coordinate_evidence_url": "https://mapcarta.com/16062462"
       }
     },
     {
