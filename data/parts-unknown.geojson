@@ -7575,20 +7575,20 @@
         "type": "Point",
         "coordinates": [
           121.0305,
-          14.562349
+          14.56231
         ]
       },
       "properties": {
         "id": "S07-000",
         "season": 7,
-        "name": "Mad Dog Motorcycle Club Philippines",
+        "name": "Handlebar Bar & Grill (Mad Dog Motorcycle Club gathering; 31 Polaris, Makati)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=14.562349%2C121.0305",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "external_public_venue_coordinate_corrected",
+        "match_status": "secondary_episode_report_named_public_venue_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=14.56231%2C121.0305",
+        "episode": "S07E01",
+        "episode_evidence_url": "https://www.traveloka.com/en-ph/explore/tips/features-anthony-bourdain-philippines/63852",
+        "coordinate_evidence_url": "https://mapcarta.com/N255067138"
       }
     },
     {
@@ -7596,21 +7596,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          120.991979,
-          14.537355
+          120.9924,
+          14.53718
         ]
       },
       "properties": {
         "id": "S07-001",
         "season": 7,
-        "name": "Jollibee Bluebay Walk",
+        "name": "Jollibee Bluebay Walk (EDSA at Roxas Boulevard, Pasay)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=14.537355%2C120.991979",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "external_public_venue_coordinate_corrected",
+        "match_status": "official_guide_named_venue_branch_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=14.53718%2C120.9924",
+        "episode": "S07E01",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/manila/manila-fact-sheet/",
+        "coordinate_evidence_url": "https://philippines.worldplaces.me/review/160921911-jollibee-bluebay-walk.html"
       }
     },
     {
@@ -7618,21 +7618,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          120.985176,
-          14.572602
+          120.98504,
+          14.57239
         ]
       },
       "properties": {
         "id": "S07-002",
         "season": 7,
-        "name": "Pearl Garden Hotel",
+        "name": "Pearl Garden Hotel (1700 M Adriatico; Christmas party venue)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=14.572602%2C120.985176",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "external_public_building_coordinate_corrected",
+        "match_status": "episode_dialogue_named_public_hotel_building_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=14.57239%2C120.98504",
+        "episode": "S07E01",
+        "episode_evidence_url": "https://sozai.app/transcript/anthony-bourdain-parts-unknown-manila/",
+        "coordinate_evidence_url": "https://mapcarta.com/W38744082"
       }
     },
     {
@@ -7640,21 +7640,43 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          120.98558,
-          14.570043
+          120.97465,
+          14.59096
+        ]
+      },
+      "properties": {
+        "id": "S07-003",
+        "season": 7,
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
+        "name": "Alvie Store halo-halo (historical Intramuros area only; exact storefront unverified)",
+        "coordinate_status": "external_public_district_area_reference_not_storefront",
+        "match_status": "official_guide_named_historical_shop_district_only",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=14.59096%2C120.97465",
+        "episode": "S07E01",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/manila/manila-fact-sheet/",
+        "coordinate_evidence_url": "https://mapcarta.com/Manila/Intramuros"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.9857162,
+          14.5700546
         ]
       },
       "properties": {
         "id": "S07-004",
         "season": 7,
-        "name": "Super 6 Grille House",
+        "name": "Super 6 Grille House / Payong-Payong (533 Remedios, Malate)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=14.570043%2C120.98558",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "external_public_venue_coordinate_corrected",
+        "match_status": "official_guide_named_venue_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=14.5700546%2C120.9857162",
+        "episode": "S07E01",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/manila/manila-fact-sheet/",
+        "coordinate_evidence_url": "https://ph.near-place.com/bar-nearby-super-6-grill-house-533-remedios-st-bgy-699-zone-076-malate-manila/es"
       }
     },
     {
@@ -7662,21 +7684,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          120.985459,
-          14.572821
+          120.985414,
+          14.572909
         ]
       },
       "properties": {
         "id": "S07-005",
         "season": 7,
-        "name": "Oarhouse Pub of Manila",
+        "name": "Oarhouse Pub of Manila (1688-B Jorge Bocobo; now listed 1690-A)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=14.572821%2C120.985459",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "external_public_venue_coordinate_corrected",
+        "match_status": "official_guide_named_venue_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=14.572909%2C120.985414",
+        "episode": "S07E01",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/manila/manila-fact-sheet/",
+        "coordinate_evidence_url": "https://mapstr.com/place/Am3DMEuJfWg"
       }
     },
     {
