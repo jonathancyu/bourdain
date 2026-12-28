@@ -5374,21 +5374,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          19.070456,
-          47.498726
+          19.07046,
+          47.49868
         ]
       },
       "properties": {
         "id": "S05-020",
         "season": 5,
-        "name": "New York Café",
+        "name": "New York Café (Erzsébet körút 9–11)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=47.498726%2C19.070456",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "external_public_property_coordinate_approximate",
+        "match_status": "official_episode_named_venue_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=47.49868%2C19.07046",
+        "episode": "S05E05",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/budapest/eat-like-bourdain-12/",
+        "coordinate_evidence_url": "https://mapcarta.com/N2385680010"
       }
     },
     {
@@ -5396,21 +5396,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          19.114769,
-          47.536358
+          19.114722,
+          47.5363226
         ]
       },
       "properties": {
         "id": "S05-021",
         "season": 5,
-        "name": "Bufe Falatozo",
+        "name": "Pléhcsárda (Kolozsvár utca 48, market; formerly Bádog Gundel)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=47.536358%2C19.114769",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "external_public_property_coordinate_approximate",
+        "match_status": "official_episode_named_venue_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=47.5363226%2C19.114722",
+        "episode": "S05E05",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/budapest/eat-like-bourdain-12/",
+        "coordinate_evidence_url": "https://hu.near-place.com/plehcsarda-budapest-kolozsvar-utca-48/en"
       }
     },
     {
@@ -5418,21 +5418,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          19.056364,
-          47.498055
+          19.0577684,
+          47.4915238
         ]
       },
       "properties": {
         "id": "S05-022",
         "season": 5,
-        "name": "Belvárosi Disznótoros",
+        "name": "Belvárosi Disznótoros (original Károlyi utca 17 branch)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=47.498055%2C19.056364",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "external_public_property_coordinate_corrected",
+        "match_status": "official_episode_named_venue_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=47.4915238%2C19.0577684",
+        "episode": "S05E05",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/budapest/eat-like-bourdain-12/",
+        "coordinate_evidence_url": "https://directindex.org/r/belvarosidisznotoros.hu"
       }
     },
     {
@@ -5440,21 +5440,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          19.051621,
-          47.483744
+          19.051,
+          47.48381
         ]
       },
       "properties": {
         "id": "S05-023",
         "season": 5,
-        "name": "Gellért Thermal Bath",
+        "name": "Gellért Thermal Bath (Kelenhegyi út 2; closed for renovation until expected 2028)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=47.483744%2C19.051621",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "external_public_property_coordinate_corrected",
+        "match_status": "contemporary_episode_account_named_public_site",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=47.48381%2C19.051",
+        "episode": "S05E05",
+        "episode_evidence_url": "https://welovebudapest.com/en/article/2015/06/09/cnn-s-anthony-bourdain-visits-pleh-csarda-in-budapest/",
+        "coordinate_evidence_url": "https://mapcarta.com/W46769969"
       }
     },
     {
@@ -5462,21 +5462,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          20.182377,
-          46.255813
+          20.182222,
+          46.255833
         ]
       },
       "properties": {
         "id": "S05-024",
         "season": 5,
-        "name": "Old Kőrössy Fish Restaurant",
+        "name": "Öreg Kőrössy Halászcsárda (Sárga üdülőtelep 262, Szeged)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=46.255813%2C20.182377",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "operator_published_property_coordinate",
+        "match_status": "official_episode_named_venue_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=46.255833%2C20.182222",
+        "episode": "S05E05",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/budapest/eat-like-bourdain-12/",
+        "coordinate_evidence_url": "https://oregkorossy.hu/kapcsolat/"
       }
     },
     {
@@ -5484,21 +5484,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          19.051964,
-          47.512839
+          19.05143,
+          47.51261
         ]
       },
       "properties": {
         "id": "S05-025",
         "season": 5,
-        "name": "Vígszínház Street",
+        "name": "Vígszínház (main theatre, Szent István körút 14)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=47.512839%2C19.051964",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "external_public_building_coordinate_corrected",
+        "match_status": "official_episode_named_venue_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=47.51261%2C19.05143",
+        "episode": "S05E05",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/budapest/eat-like-bourdain-12/",
+        "coordinate_evidence_url": "https://mapcarta.com/es/W24054231"
       }
     },
     {
@@ -6203,6 +6203,28 @@
         "episode": "S05E06",
         "episode_evidence_url": "https://patch.com/new-jersey/galloway/new-jersey-display-cnn-sunday-night-0",
         "coordinate_evidence_url": "https://latitude.to/articles-by-country/us/united-states/150447/manahawkin-bay-bridge"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.077717,
+          47.514946
+        ]
+      },
+      "properties": {
+        "id": "S05-X007",
+        "season": 5,
+        "source_map": "https://welovebudapest.com/en/article/2015/06/09/cnn-s-anthony-bourdain-visits-pleh-csarda-in-budapest/",
+        "name": "Heroes’ Square (Hősök tere, Budapest; square area)",
+        "coordinate_status": "external_public_area_coordinate_approximate",
+        "match_status": "contemporary_episode_account_named_public_site",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=47.514946%2C19.077717",
+        "episode": "S05E05",
+        "episode_evidence_url": "https://welovebudapest.com/en/article/2015/06/09/cnn-s-anthony-bourdain-visits-pleh-csarda-in-budapest/",
+        "coordinate_evidence_url": "https://maps.me/catalog/attractions/historic-memorial/nemzeti-emlekhely-hosok-tere-4611686022115994104/"
       }
     },
     {
