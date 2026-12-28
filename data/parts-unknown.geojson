@@ -214,7 +214,7 @@
         "name": "Bagan Palace Ruins (unverified episode candidate)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
         "coordinate_status": "Public archaeological site geographically identified by listed plus code; exact palace-ruins scene uncorroborated. Not reconstructed Golden Palace.",
-        "match_status": "candidate-only",
+        "match_status": "retained_geographic_or_fan_catalog_candidate_episode_visit_unverified",
         "google_maps_url": "https://www.google.com/maps/search/?api=1&query=21.17141%2C94.86202",
         "episode": "S01E01",
         "episode_evidence_url": "",
@@ -380,8 +380,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -118.291427,
-          34.066848
+          -118.291359,
+          34.066917
         ]
       },
       "properties": {
@@ -389,12 +389,12 @@
         "season": 1,
         "name": "Sizzler (400 S Vermont Ave)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=34.066848%2C-118.291427",
+        "coordinate_status": "mapped Overture venue; operator confirms address",
+        "match_status": "official episode branch and venue mapped",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=34.066917%2C-118.291359",
         "episode": "S01E02",
         "episode_evidence_url": "https://www.explorepartsunknown.com/koreatown-la/episode-facts/",
-        "coordinate_evidence_url": ""
+        "coordinate_evidence_url": "https://www.blufmi.com/restaurant.php?id=818304D63418F8B6"
       }
     },
     {
@@ -424,8 +424,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -118.29295,
-          34.07654
+          -118.292938,
+          34.076466
         ]
       },
       "properties": {
@@ -433,12 +433,12 @@
         "season": 1,
         "name": "Jollibee (3821 Beverly Blvd)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=34.07654%2C-118.29295",
+        "coordinate_status": "mapped Overture venue; operator confirms address",
+        "match_status": "official episode branch and venue mapped",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=34.076466%2C-118.292938",
         "episode": "S01E02",
         "episode_evidence_url": "https://www.explorepartsunknown.com/koreatown-la/episode-facts/",
-        "coordinate_evidence_url": ""
+        "coordinate_evidence_url": "https://www.blufmi.com/restaurant.php?id=5428F98B3B2520F7"
       }
     },
     {
@@ -1018,8 +1018,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -5.810791,
-          35.786707
+          -5.81077,
+          35.78664
         ]
       },
       "properties": {
@@ -1027,12 +1027,12 @@
         "season": 1,
         "name": "Boutique Majid",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=35.786707%2C-5.810791",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "mapped public shop at operator's address; exact storefront point approximate",
+        "match_status": "episode dialogue identifies named shop",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=35.78664%2C-5.81077",
+        "episode": "S01E05",
+        "episode_evidence_url": "https://sozai.app/transcript/anthony-bourdain-parts-unknown-morocco-tangier/",
+        "coordinate_evidence_url": "https://mapcarta.com/fr/N13045451601"
       }
     },
     {
@@ -1062,21 +1062,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -5.833954,
-          35.759465
+          -5.8045,
+          35.7695
         ]
       },
       "properties": {
         "id": "S01-050",
         "season": 1,
-        "name": "Tangier",
+        "name": "Tangier (city area)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=35.759465%2C-5.833954",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "city centroid, no specific filmed place",
+        "match_status": "episode destination, area only",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=35.7695%2C-5.8045",
+        "episode": "S01E05",
+        "episode_evidence_url": "https://www.hbomax.com/show/ddf35f20-7bc1-4b79-9133-4d1e3ff8ff55/s1/e5-tangier-morocco/4823b7ac-b219-4389-82c0-93912b6d8b05",
+        "coordinate_evidence_url": "https://mapcarta.com/Tangier"
       }
     },
     {
@@ -1226,7 +1226,7 @@
         "name": "Radisson Blu Al Mahary (fan-catalog candidate)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
         "coordinate_status": "Waterfront hotel building on Al Fatah Street confirmed by operator; no independent proof of episode filming or host stay. Distinct from incorrect inland GeoNames hotel centroid.",
-        "match_status": "candidate-only",
+        "match_status": "retained_geographic_or_fan_catalog_candidate_episode_visit_unverified",
         "google_maps_url": "https://www.google.com/maps/search/?api=1&query=32.89621%2C13.19973",
         "episode": "S01E06",
         "episode_evidence_url": "",
@@ -1468,7 +1468,7 @@
         "name": "Mercado Municipal Huacrachuco (unverified fan-map candidate)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
         "coordinate_status": "Mapped public market in Huánuco, not verified as episode location; geographically distinct from Jaén cacao region.",
-        "match_status": "Unverified fan candidate, do not treat as actual filming location or save as confirmed",
+        "match_status": "retained_geographic_or_fan_catalog_candidate_episode_visit_unverified",
         "google_maps_url": "https://www.google.com/maps/search/?api=1&query=-8.60561%2C-77.14877",
         "episode": "S01E07",
         "episode_evidence_url": "",
@@ -2140,21 +2140,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -106.481966,
-          36.313713
+          -106.46961,
+          36.33526
         ]
       },
       "properties": {
         "id": "S02-022",
         "season": 2,
-        "name": "Ghost Ranch",
+        "name": "Ghost Ranch (public ranch area)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=36.313713%2C-106.481966",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "large ranch tourist property area, not filming spot",
+        "match_status": "first-person production participant confirms",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=36.33526%2C-106.46961",
+        "episode": "S02E03",
+        "episode_evidence_url": "https://www.newmexicomagazine.org/blog/post/with-anthony-bourdain-in-new-mexico/amp/",
+        "coordinate_evidence_url": "https://mapcarta.com/23283942"
       }
     },
     {
@@ -2162,21 +2162,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -105.938512,
-          35.687428
+          -105.93749,
+          35.68719
         ]
       },
       "properties": {
         "id": "S02-023",
         "season": 2,
-        "name": "Santa Fe Plaza",
+        "name": "Santa Fe Plaza (public square)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=35.687428%2C-105.938512",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "square area, not specific scene point",
+        "match_status": "first-person production participant confirms",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=35.68719%2C-105.93749",
+        "episode": "S02E03",
+        "episode_evidence_url": "https://www.newmexicomagazine.org/blog/post/with-anthony-bourdain-in-new-mexico/amp/",
+        "coordinate_evidence_url": "https://mapcarta.com/26243532"
       }
     },
     {
@@ -2235,10 +2235,10 @@
       "properties": {
         "id": "S02-026",
         "season": 2,
-        "name": "Kirtland Air Force Base",
+        "name": "Kirtland Air Force Base (episode visit unverified)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
+        "coordinate_status": "fan-map coordinate not independently verified; retained as candidate, not exact filmed point",
+        "match_status": "retained_geographic_or_fan_catalog_candidate_episode_visit_unverified",
         "google_maps_url": "https://www.google.com/maps/search/?api=1&query=35.01284%2C-106.511271",
         "episode": "",
         "episode_evidence_url": "",
@@ -2697,10 +2697,10 @@
       "properties": {
         "id": "S02-050",
         "season": 2,
-        "name": "Toshima City",
+        "name": "Toshima City (episode visit unverified)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
+        "coordinate_status": "fan-map coordinate not independently verified; retained as candidate, not exact filmed point",
+        "match_status": "retained_geographic_or_fan_catalog_candidate_episode_visit_unverified",
         "google_maps_url": "https://www.google.com/maps/search/?api=1&query=35.726266%2C139.716821",
         "episode": "",
         "episode_evidence_url": "",
@@ -2866,21 +2866,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -83.020843,
-          42.358668
+          -83.0215,
+          42.35892
         ]
       },
       "properties": {
         "id": "S02-058",
         "season": 2,
-        "name": "The Heidelberg Project",
+        "name": "Heidelberg Project (public outdoor art area)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=42.358668%2C-83.020843",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "mapped public art district, not specific house or installation",
+        "match_status": "contemporary report confirms episode feature",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=42.35892%2C-83.0215",
+        "episode": "S02E08",
+        "episode_evidence_url": "https://michiganchronicle.com/suspected-arson-hits-detroits-heidelberg-project-again/",
+        "coordinate_evidence_url": "https://mapcarta.com/N4919962937"
       }
     },
     {
@@ -2903,6 +2903,28 @@
         "episode": "S02E08",
         "episode_evidence_url": "https://explorepartsunknown.com/detroit/eat-like-bourdain-detroit/",
         "coordinate_evidence_url": "https://www.google.com/maps/place/Engine+23+Squad+3,+East+Grand+Boulevard,+Detroit,+MI/data=!4m5!3m4!1s0x8824d301dffcaf91:0x12624a1b79a53f90!8m2!3d42.3754987!4d-83.0363342"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.0471,
+          42.3346
+        ]
+      },
+      "properties": {
+        "id": "S02-062",
+        "season": 2,
+        "name": "Library Street Collective (Guns + Butter 2013 pop-up area)",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
+        "coordinate_status": "historical gallery building area at 1260 Library Street; dinner was described as back-alley garage, exact room unverified",
+        "match_status": "contemporaneous report confirms July 2013 filming at gallery's popup dinner; corrected fan map's 1301 Broadway lead",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=42.3346%2C-83.0471",
+        "episode": "S02E08",
+        "episode_evidence_url": "https://www.deadlinedetroit.com/articles/7287/craig_guns_butter_lieckfelt_takes_skills_from_detroit_to_hollywood_boulevard",
+        "coordinate_evidence_url": "https://properties.zoomprospector.com/detroitregion/property/1260-Library-St-Detroit-Michigan/A051670E-4E0A-490E-BD08-DE208C1548C3"
       }
     },
     {
@@ -3052,7 +3074,7 @@
         "name": "Pritam Dhaba (opposite Amritsar railway station; episode visit unverified)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
         "coordinate_status": "external_public_venue_coordinate",
-        "match_status": "fan_map_candidate_episode_visit_unverified",
+        "match_status": "retained_geographic_or_fan_catalog_candidate_episode_visit_unverified",
         "google_maps_url": "https://www.google.com/maps/search/?api=1&query=31.63458%2C74.86797",
         "episode": "S03E01",
         "episode_evidence_url": "",
@@ -3511,10 +3533,10 @@
       "properties": {
         "id": "S03-022",
         "season": 3,
-        "name": "Escuela de Box Rudy Perez",
+        "name": "Escuela de Box Rudy Perez (episode visit unverified)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
+        "coordinate_status": "fan-map coordinate not independently verified; retained as candidate, not exact filmed point",
+        "match_status": "retained_geographic_or_fan_catalog_candidate_episode_visit_unverified",
         "google_maps_url": "https://www.google.com/maps/search/?api=1&query=19.394962%2C-99.260105",
         "episode": "",
         "episode_evidence_url": "",
@@ -3885,10 +3907,10 @@
       "properties": {
         "id": "S03-040",
         "season": 3,
-        "name": "Quapaw Canoe Company",
+        "name": "Quapaw Canoe Company (episode visit unverified)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
+        "coordinate_status": "fan-map coordinate not independently verified; retained as candidate, not exact filmed point",
+        "match_status": "retained_geographic_or_fan_catalog_candidate_episode_visit_unverified",
         "google_maps_url": "https://www.google.com/maps/search/?api=1&query=34.20117%2C-90.575758",
         "episode": "",
         "episode_evidence_url": "",
@@ -3966,21 +3988,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -89.524718,
-          34.359792
+          -89.52474,
+          34.35983
         ]
       },
       "properties": {
         "id": "S03-045",
         "season": 3,
-        "name": "Rowan Oak",
+        "name": "Rowan Oak (public museum)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=34.359792%2C-89.524718",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "mapped public museum historic building",
+        "match_status": "contemporary preview confirms episode visit",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=34.35983%2C-89.52474",
+        "episode": "S03E06",
+        "episode_evidence_url": "https://deepsouthmag.com/2014/05/16/anthony-bourdain-heads-to-the-mississippi-delta-for-parts-unknown/",
+        "coordinate_evidence_url": "https://mapcarta.com/W318287795"
       }
     },
     {
@@ -4208,21 +4230,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -38.499647,
-          -12.969446
+          -38.501667,
+          -12.951016
         ]
       },
       "properties": {
         "id": "S03-061",
         "season": 3,
-        "name": "Mercado da Sete Portas",
+        "name": "Feira de São Joaquim (market area; replaces misidentified Mercado da Sete Portas)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=-12.969446%2C-38.499647",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "mapped market area; fish stall exact location unverified",
+        "match_status": "contemporaneous production reporting names São Joaquim, distinct from Sete Portas; also named by broadcaster ViX",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=-12.951016%2C-38.501667",
+        "episode": "S03E08",
+        "episode_evidence_url": "https://www.correio24horas.com.br/colunistas/coluna-vip/coluna-vip-chef-e-apresentador-americano-anthony-bourdain-grava-programa-na-bahia-0114",
+        "coordinate_evidence_url": "https://vivango.app/attractions/919/feira-de-s-o-joaquim"
       }
     },
     {
@@ -4230,21 +4252,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -38.491816,
-          -13.011333
+          -38.491892,
+          -13.011408
         ]
       },
       "properties": {
         "id": "S03-062",
         "season": 3,
-        "name": "Acarajé da Dinha",
+        "name": "Acarajé da Dinha (Largo de Santana)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=-13.011333%2C-38.491816",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "mapped vendor in public square; exact cart position can vary",
+        "match_status": "official episode named food vendor",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=-13.011408%2C-38.491892",
+        "episode": "S03E08",
+        "episode_evidence_url": "https://explorepartsunknown.com/brazil/eat-like-bourdain-brazil/",
+        "coordinate_evidence_url": "https://vivango.app/attractions/1596/acaraj-da-dinha"
       }
     },
     {
@@ -4259,10 +4281,10 @@
       "properties": {
         "id": "S03-063",
         "season": 3,
-        "name": "Praia do Rio Vermelho",
+        "name": "Praia do Rio Vermelho (episode visit unverified)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
+        "coordinate_status": "fan-map coordinate not independently verified; retained as candidate, not exact filmed point",
+        "match_status": "retained_geographic_or_fan_catalog_candidate_episode_visit_unverified",
         "google_maps_url": "https://www.google.com/maps/search/?api=1&query=-13.011605%2C-38.492498",
         "episode": "",
         "episode_evidence_url": "",
@@ -4391,7 +4413,7 @@
       "properties": {
         "id": "S04-000",
         "season": 4,
-        "name": "Fuchun Xiaolong (650 Yuyuan Road)",
+        "name": "Fuchun Xiaolong (650 Yuyuan Road; historical original closed)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
         "coordinate_status": "official_guide_google_coordinate_datum_unverified",
         "match_status": "official_episode_named_exact_branch_native_google_verified",
@@ -4501,10 +4523,10 @@
       "properties": {
         "id": "S04-006",
         "season": 4,
-        "name": "Moodies Records",
+        "name": "Moodies Records (historic original branch; coordinate unverified)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
+        "coordinate_status": "fan-map coordinate not independently verified; retained as candidate, not exact filmed point",
+        "match_status": "retained_geographic_or_fan_catalog_candidate_episode_visit_unverified",
         "google_maps_url": "https://www.google.com/maps/search/?api=1&query=40.883539%2C-73.863074",
         "episode": "",
         "episode_evidence_url": "",
@@ -4538,21 +4560,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -73.82071,
-          40.84933
+          -73.80791,
+          40.86566
         ]
       },
       "properties": {
         "id": "S04-008",
         "season": 4,
-        "name": "Pelham Bay Park",
+        "name": "Pelham Bay Park (park area)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=40.84933%2C-73.82071",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "external_open_geographic_area_center_not_scene_point",
+        "match_status": "episode_named_public_park_area_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=40.86566%2C-73.80791",
+        "episode": "S04E02",
+        "episode_evidence_url": "https://sozai.app/transcript/anthony-bourdain-parts-unknown-bronx-s04-e02/",
+        "coordinate_evidence_url": "https://mapcarta.com/22607390"
       }
     },
     {
@@ -4560,21 +4582,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -73.843068,
-          40.879621
+          -73.843012,
+          40.879256
         ]
       },
       "properties": {
         "id": "S04-009",
         "season": 4,
-        "name": "Sundial Herbal Product",
+        "name": "Sundial Herbs & Herbal Products (3609 Boston Road)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=40.879621%2C-73.843068",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "external_public_retail_address_coordinate_approximate | Additional public sources: https://sundialherbs.com/pages/contact ; https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/sundial-herbal-products-recalling-products-attached-because-these-products-were-misbranded-products",
+        "match_status": "contemporary_independent_episode_named_venue_address_operator_confirmed",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=40.879256%2C-73.843012",
+        "episode": "S04E02",
+        "episode_evidence_url": "https://www.villagevoice.com/for-nearly-25-years-vegans-delight-has-been-an-oasis-at-the-end-of-the-5-train/",
+        "coordinate_evidence_url": "https://gist.github.com/zhik/3b24a950833fe0b4f336e85ce8cff2eb"
       }
     },
     {
@@ -4699,10 +4721,10 @@
       "properties": {
         "id": "S04-015",
         "season": 4,
-        "name": "Bronx Academy of Letters",
+        "name": "Bronx Academy of Letters (episode visit unverified)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
+        "coordinate_status": "fan-map coordinate not independently verified; retained as candidate, not exact filmed point",
+        "match_status": "retained_geographic_or_fan_catalog_candidate_episode_visit_unverified",
         "google_maps_url": "https://www.google.com/maps/search/?api=1&query=40.81366%2C-73.925999",
         "episode": "",
         "episode_evidence_url": "",
@@ -4833,8 +4855,8 @@
         "season": 4,
         "name": "Quán bánh O Lé (Kim Long; episode visit unverified)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "fan_map_candidate_episode_visit_unverified",
+        "coordinate_status": "fan-map coordinate not independently verified; retained as candidate, not exact filmed point",
+        "match_status": "retained_geographic_or_fan_catalog_candidate_episode_visit_unverified",
         "google_maps_url": "https://www.google.com/maps/search/?api=1&query=16.460823%2C107.559677",
         "episode": "",
         "episode_evidence_url": "",
@@ -4875,13 +4897,13 @@
       "properties": {
         "id": "S04-025",
         "season": 4,
-        "name": "Jambiani (village area; episode visit unverified)",
+        "name": "Jambiani (fishing village beach area)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
-        "coordinate_status": "external_public_geographic_area_coordinate",
-        "match_status": "fan_map_candidate_episode_visit_unverified",
+        "coordinate_status": "external_open_geographic_area_center_not_scene_point",
+        "match_status": "official_episode_named_village_beach_area_matched",
         "google_maps_url": "https://www.google.com/maps/search/?api=1&query=-6.3219%2C39.5468",
-        "episode": "",
-        "episode_evidence_url": "",
+        "episode": "S04E05",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/tanzania/bourdain-off-the-cuff-tanzania/",
         "coordinate_evidence_url": "https://mapcarta.com/Jambiani"
       }
     },
@@ -4941,13 +4963,13 @@
       "properties": {
         "id": "S04-028",
         "season": 4,
-        "name": "Arusha (city area; episode visit unverified)",
+        "name": "Arusha (arrival city area)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
-        "coordinate_status": "external_public_geographic_area_coordinate",
-        "match_status": "fan_map_candidate_episode_visit_unverified",
+        "coordinate_status": "external_open_geographic_area_center_not_scene_point",
+        "match_status": "official_episode_named_transit_city_area_not_exact_filming_site",
         "google_maps_url": "https://www.google.com/maps/search/?api=1&query=-3.3697%2C36.6881",
-        "episode": "",
-        "episode_evidence_url": "",
+        "episode": "S04E05",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/tanzania/bourdain-off-the-cuff-tanzania/",
         "coordinate_evidence_url": "https://mapcarta.com/Arusha"
       }
     },
@@ -5010,7 +5032,7 @@
         "name": "Lake Magadi (Ngorongoro Crater; episode visit unverified)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
         "coordinate_status": "external_public_geographic_area_coordinate",
-        "match_status": "fan_map_candidate_episode_visit_unverified",
+        "match_status": "retained_geographic_or_fan_catalog_candidate_episode_visit_unverified",
         "google_maps_url": "https://www.google.com/maps/search/?api=1&query=-3.1933%2C35.5357",
         "episode": "",
         "episode_evidence_url": "",
@@ -5098,7 +5120,7 @@
         "name": "Holy Bethlehem Church (New Julfa, Isfahan; episode visit unverified)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
         "coordinate_status": "external_public_property_coordinate",
-        "match_status": "fan_map_candidate_episode_visit_unverified",
+        "match_status": "retained_geographic_or_fan_catalog_candidate_episode_visit_unverified",
         "google_maps_url": "https://www.google.com/maps/search/?api=1&query=32.63635%2C51.65776",
         "episode": "",
         "episode_evidence_url": "",
@@ -5142,7 +5164,7 @@
         "name": "Shah Mosque / Imam Mosque (Isfahan; specific episode site unverified)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
         "coordinate_status": "external_public_geographic_area_coordinate",
-        "match_status": "fan_map_candidate_episode_visit_unverified",
+        "match_status": "retained_geographic_or_fan_catalog_candidate_episode_visit_unverified",
         "google_maps_url": "https://www.google.com/maps/search/?api=1&query=32.65476%2C51.6784",
         "episode": "",
         "episode_evidence_url": "",
@@ -5176,21 +5198,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -70.189364,
-          42.048693
+          -70.1894,
+          42.0487
         ]
       },
       "properties": {
         "id": "S04-041",
         "season": 4,
-        "name": "Spiritus Pizza",
+        "name": "Spiritus Pizza (190 Commercial Street)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=42.048693%2C-70.189364",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "external_public_business_coordinate_approximate | Additional public sources: https://spirituspizza.com/contact/ ; https://sozai.app/transcript/anthony-bourdain-parts-unknown-massachusetts-s04-e07/",
+        "match_status": "official_episode_named_owner_venue_transcript_confirmation",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=42.0487%2C-70.1894",
+        "episode": "S04E07",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/massachusetts/eat-like-bourdain-massachusetts/",
+        "coordinate_evidence_url": "https://pintown.com/dir/provincetown-ma/pizza/"
       }
     },
     {
@@ -5249,10 +5271,10 @@
       "properties": {
         "id": "S04-044",
         "season": 4,
-        "name": "MacMillan Pier",
+        "name": "MacMillan Pier (episode visit unverified)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
+        "coordinate_status": "fan-map coordinate not independently verified; retained as candidate, not exact filmed point",
+        "match_status": "retained_geographic_or_fan_catalog_candidate_episode_visit_unverified",
         "google_maps_url": "https://www.google.com/maps/search/?api=1&query=42.050859%2C-70.183932",
         "episode": "",
         "episode_evidence_url": "",
@@ -5286,21 +5308,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -72.59941,
-          42.587915
+          -72.6002,
+          42.5876
         ]
       },
       "properties": {
         "id": "S04-046",
         "season": 4,
-        "name": "Greenfield",
+        "name": "Greenfield (city area)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=42.587915%2C-72.59941",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "external_open_geographic_area_center_not_scene_point",
+        "match_status": "official_episode_named_city_area_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=42.5876%2C-72.6002",
+        "episode": "S04E07",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/massachusetts/bourdain-off-the-cuff-massachusetts/",
+        "coordinate_evidence_url": "https://mapcarta.com/Greenfield_%28Massachusetts%29"
       }
     },
     {
@@ -5315,10 +5337,10 @@
       "properties": {
         "id": "S04-047",
         "season": 4,
-        "name": "Shelburne Falls Bowling Alley",
+        "name": "Shelburne Falls Bowling Alley (episode visit unverified)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
+        "coordinate_status": "fan-map coordinate not independently verified; retained as candidate, not exact filmed point",
+        "match_status": "retained_geographic_or_fan_catalog_candidate_episode_visit_unverified",
         "google_maps_url": "https://www.google.com/maps/search/?api=1&query=42.603496%2C-72.738863",
         "episode": "",
         "episode_evidence_url": "",
@@ -5359,10 +5381,10 @@
       "properties": {
         "id": "S04-049",
         "season": 4,
-        "name": "Recover Project",
+        "name": "Recover Project (episode venue; location unverified; not tourist recommendation)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
+        "coordinate_status": "fan-map coordinate not independently verified; retained as candidate, not exact filmed point",
+        "match_status": "retained_geographic_or_fan_catalog_candidate_episode_visit_unverified",
         "google_maps_url": "https://www.google.com/maps/search/?api=1&query=42.589809%2C-72.599403",
         "episode": "",
         "episode_evidence_url": "",
@@ -5975,14 +5997,36 @@
       "properties": {
         "id": "S05-013",
         "season": 5,
-        "name": "Miami River",
+        "name": "Miami River (episode visit unverified)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
+        "coordinate_status": "fan-map coordinate not independently verified; retained as candidate, not exact filmed point",
+        "match_status": "retained_geographic_or_fan_catalog_candidate_episode_visit_unverified",
         "google_maps_url": "https://www.google.com/maps/search/?api=1&query=25.780475%2C-80.21028",
         "episode": "",
         "episode_evidence_url": "",
         "coordinate_evidence_url": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.134,
+          25.79166
+        ]
+      },
+      "properties": {
+        "id": "S05-014",
+        "season": 5,
+        "name": "Oolite Restaurant & Bar (closed; historic production-associated candidate)",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
+        "coordinate_status": "external_open_geographic_historic_building_area_centroid | Local 2014 report says chef Kris Wessel of Oolite hosted Bourdain for Miami; not necessarily on camera or at the restaurant. Candidate only; do not promote to confirmed without scene. | Additional public sources: https://docmgmt.miamibeachfl.gov/WebLink/edoc/135865/LTC%20221-2014%20Oolite%20Restaurant%20and%20Bar%20Opening.pdf?dbid=0&repo=CityClerk#page=1 ; https://docmgmt.miamibeachfl.gov/WebLink/edoc/208644/06-17-2016%20FCWPC%20AgendaB.pdf?dbid=0&repo=CityClerk#page=52",
+        "match_status": "contemporary_independent_production_host_venue_candidate_not_verified_aired_scene",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=25.79166%2C-80.134",
+        "episode": "S05E02",
+        "episode_evidence_url": "https://www.miabites.com/home/2014/12/11/miami-food-blog-paradise-farms-dinner",
+        "coordinate_evidence_url": "https://mapcarta.com/W277037896"
       }
     },
     {
@@ -6043,8 +6087,8 @@
         "season": 5,
         "name": "Tactical Edge (fan-catalog location; exact filming venue unverified)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "source_map_candidate_exact_episode_venue_unverified",
+        "coordinate_status": "fan-map coordinate not independently verified; retained as candidate, not exact filmed point",
+        "match_status": "retained_geographic_or_fan_catalog_candidate_episode_visit_unverified",
         "google_maps_url": "https://www.google.com/maps/search/?api=1&query=56.562341%2C-2.584442",
         "episode": "",
         "episode_evidence_url": "",
@@ -6330,7 +6374,7 @@
         "name": "Gare Sahambavy (route station; exact boarding/filming unverified)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
         "coordinate_status": "independent_public_coordinate_verified",
-        "match_status": "route_context_source_candidate_exact_scene_unverified",
+        "match_status": "retained_geographic_or_fan_catalog_candidate_episode_visit_unverified",
         "google_maps_url": "https://www.google.com/maps/search/?api=1&query=-21.44603%2C47.2595",
         "episode": "",
         "episode_evidence_url": "",
@@ -6483,8 +6527,8 @@
         "season": 5,
         "name": "Borgata (fan-map lead; episode visit unverified)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched_episode_visit_unverified",
+        "coordinate_status": "fan-map coordinate not independently verified; retained as candidate, not exact filmed point",
+        "match_status": "retained_geographic_or_fan_catalog_candidate_episode_visit_unverified",
         "google_maps_url": "https://www.google.com/maps/search/?api=1&query=39.378321%2C-74.435267",
         "episode": "",
         "episode_evidence_url": "",
@@ -6682,7 +6726,7 @@
         "name": "Kalaeloa Harbor (Molokai bay; scene unverified)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
         "coordinate_status": "external_public_area_coordinate_approximate",
-        "match_status": "public_geographic_area_matched_episode_visit_unverified",
+        "match_status": "retained_geographic_or_fan_catalog_candidate_episode_visit_unverified",
         "google_maps_url": "https://www.google.com/maps/search/?api=1&query=21.0482975%2C-156.8519354",
         "episode": "",
         "episode_evidence_url": "",
@@ -7090,21 +7134,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -82.488828,
-          23.089153
+          -82.4888,
+          23.0891
         ]
       },
       "properties": {
         "id": "S06-000",
         "season": 6,
-        "name": "Santy Pescador",
+        "name": "Santy Pescador (Calle 240A, Jaimanitas, Havana)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=23.089153%2C-82.488828",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "exact_public_property",
+        "match_status": "official_episode_named_venue_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=23.0891%2C-82.4888",
+        "episode": "S06E01",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/cuba/bourdain-restaurants-food-cuba/",
+        "coordinate_evidence_url": "https://novovibe.com/en/cuba/havana/lunch-and-dinner/santy-pescador"
       }
     },
     {
@@ -7112,21 +7156,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -82.409906,
-          23.127493
+          -82.40965,
+          23.12763
         ]
       },
       "properties": {
         "id": "S06-001",
         "season": 6,
-        "name": "Fábrica de Arte Cubano",
+        "name": "Fábrica de Arte Cubano (Calle 26 esquina 11, Vedado, Havana)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=23.127493%2C-82.409906",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "exact_public_property",
+        "match_status": "official_episode_named_venue_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=23.12763%2C-82.40965",
+        "episode": "S06E01",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/cuba/bourdain-restaurants-food-cuba/",
+        "coordinate_evidence_url": "https://mapcarta.com/W1480807220"
       }
     },
     {
@@ -7134,21 +7178,65 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -82.403905,
-          23.123638
+          -82.36437,
+          23.13445
+        ]
+      },
+      "properties": {
+        "id": "S06-002",
+        "season": 6,
+        "name": "Tien Tan (historical Chinatown restaurant, Cuchillo Street, Havana)",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
+        "coordinate_status": "historical_public_property",
+        "match_status": "official_episode_named_venue_and_historical_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=23.13445%2C-82.36437",
+        "episode": "S06E01",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/cuba/bourdain-restaurants-food-cuba/",
+        "coordinate_evidence_url": "https://mapcarta.com/es/N902651858"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -82.403984375,
+          23.1235875
         ]
       },
       "properties": {
         "id": "S06-004",
         "season": 6,
-        "name": "Cafeteria a la BBQ",
+        "name": "Cafetería a la BBQ (Calle 22, Vedado, Havana)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=23.123638%2C-82.403905",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "independent_plus_code_center",
+        "match_status": "official_episode_named_venue_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=23.1235875%2C-82.403984375",
+        "episode": "S06E01",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/cuba/bourdain-restaurants-food-cuba/",
+        "coordinate_evidence_url": "https://restaurantguru.com/Cafeteria-a-la-BBQ-Havana"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.70368,
+          19.95995
+        ]
+      },
+      "properties": {
+        "id": "S06-005",
+        "season": 6,
+        "name": "Caribeño Restaurante (historical Siboney Beach area, Santiago de Cuba)",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
+        "coordinate_status": "public_area_only",
+        "match_status": "official_episode_named_venue_and_area_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=19.95995%2C-75.70368",
+        "episode": "S06E01",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/cuba/bourdain-restaurants-food-cuba/",
+        "coordinate_evidence_url": "https://mapcarta.com/19418162"
       }
     },
     {
@@ -7618,21 +7706,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          38.790652,
-          8.99476
+          38.7524,
+          9.0358
         ]
       },
       "properties": {
         "id": "S06-028",
         "season": 6,
-        "name": "Kategna Restaurant",
+        "name": "Kategna Restaurant (Addis Ababa city area; filmed branch unresolved)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=8.99476%2C38.790652",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "public_city_area_only",
+        "match_status": "official_episode_named_chain_branch_unresolved",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=9.0358%2C38.7524",
+        "episode": "S06E05",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/ethiopia/eat-like-bourdain-ethiopia/",
+        "coordinate_evidence_url": "https://mapcarta.com/Addis_Ababa"
       }
     },
     {
@@ -7926,21 +8014,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -79.961314,
-          32.790527
+          -79.961358,
+          32.790434
         ]
       },
       "properties": {
         "id": "S06-045",
         "season": 6,
-        "name": "Joseph P. Riley Jr. Park (Charleston RiverDogs)",
+        "name": "Joseph P. Riley Jr. Park (Charleston RiverDogs, 360 Fishburne Street)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=32.790527%2C-79.961314",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "exact_public_property",
+        "match_status": "contemporary_episode_filming_confirmed",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=32.790434%2C-79.961358",
+        "episode": "S06E08",
+        "episode_evidence_url": "https://abcnews.com/Entertainment/bill-murray-danny-mcbride-anthony-bourdain-spend-night/story?id=30555516",
+        "coordinate_evidence_url": "https://www.scpictureproject.org/charleston-county/joseph-p-riley-jr-park.html"
       }
     },
     {
@@ -7963,6 +8051,28 @@
         "episode": "S06E08",
         "episode_evidence_url": "https://www.explorepartsunknown.com/charleston/charleston-what-to-eat/",
         "coordinate_evidence_url": "https://www.whereorg.com/husk-37985779"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.98215,
+          32.6729
+        ]
+      },
+      "properties": {
+        "id": "S06-047",
+        "season": 6,
+        "name": "Mosquito Beach Historic District (James Island; area only)",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
+        "coordinate_status": "public_area_only",
+        "match_status": "firsthand_episode_participant_identified_area",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=32.6729%2C-79.98215",
+        "episode": "S06E08",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/charleston/qa-with-charleston-chef-sean-brock/",
+        "coordinate_evidence_url": "https://mapcarta.com/N11565905267"
       }
     },
     {
@@ -8486,7 +8596,7 @@
         "name": "The Ocean Club (Naxos waterfront; exact episode visit unverified)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
         "coordinate_status": "directory_public_coordinate_approximate",
-        "match_status": "source_map_candidate_exact_episode_venue_unverified",
+        "match_status": "retained_geographic_or_fan_catalog_candidate_episode_visit_unverified",
         "google_maps_url": "https://www.google.com/maps/search/?api=1&query=37.1032%2C25.3747",
         "episode": "",
         "episode_evidence_url": "",
@@ -8552,7 +8662,7 @@
         "name": "Naxos Marina (harbor area; exact boat scene unverified)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
         "coordinate_status": "independent_public_area_coordinate_approximate",
-        "match_status": "source_map_candidate_exact_episode_scene_unverified",
+        "match_status": "retained_geographic_or_fan_catalog_candidate_episode_visit_unverified",
         "google_maps_url": "https://www.google.com/maps/search/?api=1&query=37.1043%2C25.37443",
         "episode": "",
         "episode_evidence_url": "",
@@ -8564,21 +8674,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -107.415639,
-          45.546917
+          -107.41564,
+          45.54692
         ]
       },
       "properties": {
         "id": "S07-022",
         "season": 7,
-        "name": "Medicine Tail Coulee",
+        "name": "Medicine Tail Coulee (valley area, Crow Nation; exact scene and private ranch omitted)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=45.546917%2C-107.415639",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "public_geographic_area_only",
+        "match_status": "episode_transcript_named_area",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=45.54692%2C-107.41564",
+        "episode": "S07E04",
+        "episode_evidence_url": "https://sozai.app/transcript/anthony-bourdain-parts-unknown-montana-s07e04/",
+        "coordinate_evidence_url": "https://mapcarta.com/23677014"
       }
     },
     {
@@ -8703,10 +8813,10 @@
       "properties": {
         "id": "S07-030",
         "season": 7,
-        "name": "Peace Casino",
+        "name": "Peace Casino (episode visit unverified)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
+        "coordinate_status": "fan-map coordinate not independently verified; retained as candidate, not exact filmed point",
+        "match_status": "retained_geographic_or_fan_catalog_candidate_episode_visit_unverified",
         "google_maps_url": "https://www.google.com/maps/search/?api=1&query=41.651103%2C41.630888",
         "episode": "",
         "episode_evidence_url": "",
@@ -8806,43 +8916,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          44.810586,
-          41.688066
-        ]
-      },
-      "properties": {
-        "id": "S07-036",
-        "season": 7,
-        "name": "Khasheria",
-        "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=41.688066%2C44.810586",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          44.30034,
-          42.052147
+          44.30481,
+          42.06057
         ]
       },
       "properties": {
         "id": "S07-037",
         "season": 7,
-        "name": "Patara Khurvaleti",
+        "name": "Khurvaleti village area (Georgia; filming point and residences omitted)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=42.052147%2C44.30034",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "public_geographic_area_only",
+        "match_status": "episode_synopsis_named_village_not_exact_scene",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=42.06057%2C44.30481",
+        "episode": "S07E05",
+        "episode_evidence_url": "https://watch.plex.tv/en-GB/show/anthony-bourdain-parts-unknown/season/7/episode/5",
+        "coordinate_evidence_url": "https://mapcarta.com/N12365791439"
       }
     },
     {
@@ -8948,7 +9036,7 @@
         "name": "Boulangerie SMBIS (Saint-Louis; episode visit unverified)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
         "coordinate_status": "external_public_venue_coordinate_approximate",
-        "match_status": "fan_map_candidate_episode_visit_unverified",
+        "match_status": "retained_geographic_or_fan_catalog_candidate_episode_visit_unverified",
         "google_maps_url": "https://www.google.com/maps/search/?api=1&query=16.0277875%2C-16.503984375",
         "episode": "",
         "episode_evidence_url": "",
@@ -9011,13 +9099,13 @@
       "properties": {
         "id": "S07-048",
         "season": 7,
-        "name": "Lac Rose / Lake Retba (area; episode location unverified)",
+        "name": "Lac Rose / Lake Retba (Senegal; lake area)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
-        "coordinate_status": "external_public_geographic_area_coordinate",
-        "match_status": "fan_map_candidate_episode_visit_unverified",
+        "coordinate_status": "public_geographic_area_only",
+        "match_status": "official_episode_channel_confirmed_area",
         "google_maps_url": "https://www.google.com/maps/search/?api=1&query=14.83866%2C-17.23115",
-        "episode": "",
-        "episode_evidence_url": "",
+        "episode": "S07E06",
+        "episode_evidence_url": "https://www.youtube.com/watch?v=4FReCS3xmf4",
         "coordinate_evidence_url": "https://mapcarta.com/16838816"
       }
     },
@@ -9576,6 +9664,28 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -86.797353,
+          36.116856
+        ]
+      },
+      "properties": {
+        "id": "S08-010",
+        "season": 8,
+        "name": "Music City Cryo (former location)",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
+        "coordinate_status": "exact historical commercial address | Closed. 3202 Belmont Blvd. Closure evidence https://nashvilleguru.com/businesses/music-city-cryo",
+        "match_status": "independent_episode_and_public_property_evidence",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=36.116856%2C-86.797353",
+        "episode": "S08E02",
+        "episode_evidence_url": "https://www.prnewswire.com/news-releases/impact-cryotherapys-cryosaunas-making-their-mark-on-cnn-sports-illustrated-and-more-300350559.html",
+        "coordinate_evidence_url": "https://www.realie.ai/data/TN/DAVIDSON/NASHVILLE/3202-BELMONT-BLVD/47037-117-08-0-223-00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -86.78711846917425,
           36.17697417667937
         ]
@@ -9598,21 +9708,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -86.777984,
-          36.152198
+          -86.7778091430664,
+          36.1521606445313
         ]
       },
       "properties": {
         "id": "S08-012",
         "season": 8,
-        "name": "Third Man Records",
+        "name": "Third Man Records (Blue Room)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=36.152198%2C-86.777984",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "exact public commercial site | Blue Room filming venue at the record-label complex; studio 623 and retail 627 7th Avenue South.",
+        "match_status": "independent_episode_and_public_property_evidence",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=36.1521606445313%2C-86.7778091430664",
+        "episode": "S08E02",
+        "episode_evidence_url": "https://www.wbwn.com/2016/09/30/margo-price-and-nashville-profiled-on-sundays-episode-of-anthony-bourdain-parts-unknown/",
+        "coordinate_evidence_url": "https://www.whereorg.com/third-man-records-33550465"
       }
     },
     {
@@ -9708,8 +9818,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          104.065166,
-          30.627287
+          104.065171875,
+          30.6272875
         ]
       },
       "properties": {
@@ -9717,12 +9827,12 @@
         "season": 8,
         "name": "Tian Tian Fan Dian (Yulin East Street)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
-        "coordinate_status": "fan_map_coordinate_wgs84_datum_unverified",
-        "match_status": "official_episode_named_venue_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=30.627287%2C104.065166",
+        "coordinate_status": "independent public WGS84 plus code | Decoded J3G8+W37 Chengdu with prefix 8P26; original fan pin almost exact. Same phone +86 28 8557 4180 in https://chengdu-expat.com/places/tian-tian-fan-dian-chengdu/ confirms branch and episode.",
+        "match_status": "independent_episode_and_public_property_evidence",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=30.6272875%2C104.065171875",
         "episode": "S08E03",
-        "episode_evidence_url": "https://www.explorepartsunknown.com/sichuan/eat-like-bourdain-sichuan/",
-        "coordinate_evidence_url": ""
+        "episode_evidence_url": "https://explorepartsunknown.com/sichuan/eat-like-bourdain-sichuan/",
+        "coordinate_evidence_url": "https://wanderlog.com/place/details/7188489/tiantian-restaurant"
       }
     },
     {
@@ -9745,6 +9855,50 @@
         "episode": "S08E03",
         "episode_evidence_url": "https://www.explorepartsunknown.com/sichuan/eat-like-bourdain-sichuan/",
         "coordinate_evidence_url": "https://www.mdpi.com/2220-9964/15/5/184"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.057540893555,
+          30.6271667480469
+        ]
+      },
+      "properties": {
+        "id": "S08-021",
+        "season": 8,
+        "name": "Liang Lukou Hot Pot (12-19 Nijiaqiao Road; guide-linked branch)",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
+        "coordinate_status": "independent POI address/phone, WGS84 converted corroborated by second directions link | Public listing same address and phone; POI coordinates 30.624662,104.05999 are consistent with GCJ-02 conversion to WGS84 30.6271065,104.0574957, about 8m from independent link https://www.google.com/maps/dir/?api=1&destination=30.6271667480469,104.057540893555. Local episode guide supports this branch, but the chain has another branch suggested by secondary celebrity site; source fan pin in Jiaxing is erroneous.",
+        "match_status": "guide_linked_branch_secondary_candidate",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=30.6271667480469%2C104.057540893555",
+        "episode": "S08E03",
+        "episode_evidence_url": "https://chengdu-expat.com/places/liang-lukou-hot-pot/",
+        "coordinate_evidence_url": "https://www.poilist.cn/poi-list-%E7%BE%8E%E9%A3%9F-%E6%88%90%E9%83%BD/90/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.058532,
+          30.666888
+        ]
+      },
+      "properties": {
+        "id": "S08-022",
+        "season": 8,
+        "name": "Yu Zhi Lan (24-1 Changfa Street)",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
+        "coordinate_status": "independent public mapped restaurant coordinate | Wanderlog OSM map tile center exact restaurant, https://tiles.stadiamaps.com/static/osm_bright.png?center=30.666888%2C104.058532&size=235x470%402x&zoom=13. Same historical/current address confirmed by https://www.the50.com/discovery/Establishments/China/Chengdu/Yu-Zhi-Lan.html and https://guide.michelin.com/en/chengdu-municipality/chengdu/restaurant/yu-zhi-lan-1196150; currently listed, not confirmed closed.",
+        "match_status": "independent_episode_and_public_property_evidence",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=30.666888%2C104.058532",
+        "episode": "S08E03",
+        "episode_evidence_url": "https://explorepartsunknown.com/sichuan/eat-like-bourdain-sichuan/",
+        "coordinate_evidence_url": "https://wanderlog.com/fr/place/details/6412646/%E7%8E%89%E8%8A%9D%E5%85%B0"
       }
     },
     {
@@ -9994,6 +10148,28 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -95.1937933,
+          29.698437
+        ]
+      },
+      "properties": {
+        "id": "S08-037",
+        "season": 8,
+        "name": "Acapulco Ballroom & Bridal Shop (historic venue)",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
+        "coordinate_status": "approximate historical property; independent listing of later tenant at same street address (directions link coordinate) | BBB confirms historic Acapulco address 1310 Harris Ave: https://www.bbb.org/us/tx/pasadena/profile/wedding-supplies/acapulco-ballroom-bridal-shop-0915-90011627. Later tenant reported at this same address: https://www.juanhuerta.com/pasadena-quinceaneras-gallery-photography-video/. Exact scene and business status not inferred from the generic directions URL.",
+        "match_status": "independent_episode_and_public_property_evidence",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=29.698437%2C-95.1937933",
+        "episode": "S08E05",
+        "episode_evidence_url": "https://explorepartsunknown.com/houston/bourdain-off-the-cuff-houston/",
+        "coordinate_evidence_url": "https://find-open.com/pasadena-tx/irams-social-events-11447218"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -95.401978,
           29.746861
         ]
@@ -10224,7 +10400,7 @@
         "name": "Kita Onsen Ryokan (北温泉旅館, 151 Yumoto; unverified episode-location candidate)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
         "coordinate_status": "external_public_venue_coordinate_corrected",
-        "match_status": "fan_map_candidate_public_venue_exact_episode_scene_unverified",
+        "match_status": "retained_geographic_or_fan_catalog_candidate_episode_visit_unverified",
         "google_maps_url": "https://www.google.com/maps/search/?api=1&query=37.12436242%2C139.9948311",
         "episode": "",
         "episode_evidence_url": "",
@@ -10400,7 +10576,7 @@
         "name": "Gladiators (historical 2016-era gym property; exact filming unverified)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
         "coordinate_status": "historical_property_coordinate_approximate",
-        "match_status": "source_map_candidate_historical_branch_location_corrected_scene_unverified",
+        "match_status": "retained_geographic_or_fan_catalog_candidate_episode_visit_unverified",
         "google_maps_url": "https://www.google.com/maps/search/?api=1&query=41.8786%2C12.5372",
         "episode": "",
         "episode_evidence_url": "",
@@ -10466,7 +10642,7 @@
         "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
         "name": "Bar Caffetteria (34 Via Attilio Benigni; exact scene unverified)",
         "coordinate_status": "independent_public_coordinate_verified",
-        "match_status": "source_map_candidate_exact_episode_venue_unverified",
+        "match_status": "retained_geographic_or_fan_catalog_candidate_episode_visit_unverified",
         "google_maps_url": "https://www.google.com/maps/search/?api=1&query=41.92946%2C12.55982",
         "episode": "",
         "episode_evidence_url": "",
@@ -10507,13 +10683,13 @@
       "properties": {
         "id": "S08-065",
         "season": 8,
-        "name": "Palazzo dei Congressi (EUR district; exact filming location unverified)",
+        "name": "Palazzo dei Congressi (EUR district)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
-        "coordinate_status": "independent_public_coordinate_verified",
-        "match_status": "source_map_candidate_episode_district_confirmed_exact_scene_unverified",
+        "coordinate_status": "independent public venue coordinate | Director specifically identifies the Palazzo shoot setup at screening discussion.",
+        "match_status": "independent_episode_and_public_property_evidence",
         "google_maps_url": "https://www.google.com/maps/search/?api=1&query=41.834155%2C12.474258",
-        "episode": "",
-        "episode_evidence_url": "",
+        "episode": "S08E09",
+        "episode_evidence_url": "https://www.filmindependent.org/blog/anthony-bourdain-co-dish-cinematic-parts-unknown-rome-episode/",
         "coordinate_evidence_url": "https://www.turismoroma.it/en/places/palazzo-dei-congressi-roma-convention-group"
       }
     },
@@ -11028,6 +11204,28 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          102.13204,
+          19.89688
+        ]
+      },
+      "properties": {
+        "id": "S09-018",
+        "season": 9,
+        "name": "Boun Ork Phansa (Luang Prabang boat-race festival, Xieng Men area)",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
+        "coordinate_status": "public village area representative; not exact camera point | Official channel identifies female Mekong boat racing during Boun Awk Phansa. Local travel guide separately identifies female finals on previous day at Ban Xieng Mene https://www.luangprabang-laos.com/Pirogue-racings-festival. Area only, no claim of named specific stall.",
+        "match_status": "episode_event_plus_independent_area_inferred",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=19.89688%2C102.13204",
+        "episode": "S09E03",
+        "episode_evidence_url": "https://www.youtube.com/watch?v=oOgGyKv6aFo",
+        "coordinate_evidence_url": "https://la.geoview.info/%E0%BA%8A%E0%BA%BD%E0%BA%87%E0%BB%81%E0%BA%A1%E0%BA%99%2C1530706396n"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           102.1330054,
           19.88357
         ]
@@ -11050,21 +11248,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -73.890999,
-          40.746739
+          -73.89091,
+          40.74671
         ]
       },
       "properties": {
         "id": "S09-022",
         "season": 9,
-        "name": "Roosevelt Av - Jackson Heights",
+        "name": "Roosevelt Avenue (Jackson Heights street-food corridor)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=40.746739%2C-73.890999",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "public area reference, not precise cart or filming position | Representative public intersection/rail stop; Roosevelt Avenue vendors span multiple blocks.",
+        "match_status": "independent_episode_and_geographic_area_evidence",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=40.74671%2C-73.89091",
+        "episode": "S09E04",
+        "episode_evidence_url": "https://ny.eater.com/2017/5/18/15658114/bourdain-queens-wonderland-street-food",
+        "coordinate_evidence_url": "https://mapcarta.com/W280534932"
       }
     },
     {
@@ -11255,13 +11453,13 @@
       "properties": {
         "id": "S09-032",
         "season": 9,
-        "name": "Mount Lister (mountain; aerial reference unverified)",
+        "name": "Mount Lister (aerial sightline, not a landing)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
-        "coordinate_status": "external_public_geographic_coordinate_corroborated",
-        "match_status": "fan_map_geography_only_episode_view_unverified",
+        "coordinate_status": "independent geographic mountain coordinate | Pilot identifies Mount Lister, 60-70 miles distant, during helicopter segment; not physically visited. CNN confirms helicopter expedition https://cnnpressroom.blogs.cnn.com/2017/04/11/an-alternative-tour-of-los-angeles-kicks-off-season-nine-of-cnn-original-series-anthony-bourdain-parts-unknown-sunday-april-30-at-9pm/amp/.",
+        "match_status": "episode_subtitle_corroborated_aerial_reference",
         "google_maps_url": "https://www.google.com/maps/search/?api=1&query=-78.0666667%2C162.6833333",
-        "episode": "",
-        "episode_evidence_url": "",
+        "episode": "S09E05",
+        "episode_evidence_url": "https://www.subtitlecat.com/subs/1507/Anthony%20Bourdain%20Parts%20Unknown%20S09E05%20Antarctica%20%20%281080p%20x265%2010bit%20Joy%29.html",
         "coordinate_evidence_url": "https://data.aad.gov.au/aadc/gaz/display_name.cfm?gaz_id=128107"
       }
     },
@@ -11368,7 +11566,7 @@
         "name": "Mutrah Souq (market area; exact episode visit unverified)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
         "coordinate_status": "external_public_area_coordinate_corroborated",
-        "match_status": "fan_map_area_geography_only_episode_visit_unverified",
+        "match_status": "retained_geographic_or_fan_catalog_candidate_episode_visit_unverified",
         "google_maps_url": "https://www.google.com/maps/search/?api=1&query=23.61932%2C58.56383",
         "episode": "",
         "episode_evidence_url": "",
@@ -11500,7 +11698,7 @@
         "name": "Ali’s Doubles (Princes Town; episode vendor unverified)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
         "coordinate_status": "external_public_venue_coordinate_corroborated",
-        "match_status": "fan_map_candidate_episode_vendor_unverified",
+        "match_status": "retained_geographic_or_fan_catalog_candidate_episode_visit_unverified",
         "google_maps_url": "https://www.google.com/maps/search/?api=1&query=10.2703%2C-61.36471",
         "episode": "",
         "episode_evidence_url": "",
@@ -11874,7 +12072,7 @@
         "name": "Aiguille des Grands Montets (mountain reference; precise filmed meal site unknown)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
         "coordinate_status": "external_public_mountain_coordinate_not_route_guidance",
-        "match_status": "fan_map_peak_reference_episode_exact_summit_unverified",
+        "match_status": "retained_geographic_or_fan_catalog_candidate_episode_visit_unverified",
         "google_maps_url": "https://www.google.com/maps/search/?api=1&query=45.94821%2C6.960493",
         "episode": "",
         "episode_evidence_url": "",
@@ -11962,7 +12160,7 @@
         "name": "ChaChaCha (134 Avenue Ravanel le Rouge; episode association unverified)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
         "coordinate_status": "external_public_venue_coordinate",
-        "match_status": "fan_map_lead_episode_visit_unverified",
+        "match_status": "retained_geographic_or_fan_catalog_candidate_episode_visit_unverified",
         "google_maps_url": "https://www.google.com/maps/search/?api=1&query=45.9197%2C6.86574",
         "episode": "",
         "episode_evidence_url": "",
@@ -12172,21 +12370,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -79.953912,
-          40.462889
+          -79.95414,
+          40.46228
         ]
       },
       "properties": {
         "id": "S10-022",
         "season": 10,
-        "name": "Bloomfield Park",
+        "name": "Bloomfield Park (bocce scene; park area)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=40.462889%2C-79.953912",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "area",
+        "match_status": "confirmed_area",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=40.46228%2C-79.95414",
+        "episode": "S10E04",
+        "episode_evidence_url": "https://www.therupturemag.com/rupture/commuting-man-i",
+        "coordinate_evidence_url": "https://mapcarta.com/W509015111"
       }
     },
     {
@@ -12216,21 +12414,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -79.995886,
-          40.440625
+          -79.995888,
+          40.440624
         ]
       },
       "properties": {
         "id": "S10-024",
         "season": 10,
-        "name": "Pittsburgh",
+        "name": "Pittsburgh (city area)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=40.440625%2C-79.995886",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "area",
+        "match_status": "confirmed_area",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=40.440624%2C-79.995888",
+        "episode": "S10E04",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/pittsburgh/bourdain-off-the-cuff-pittsburgh/",
+        "coordinate_evidence_url": "https://www.latlong.net/place/pittsburgh-pa-usa-896.html"
       }
     },
     {
@@ -12348,21 +12546,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -79.439949,
-          40.392694
+          -79.422,
+          40.3987
         ]
       },
       "properties": {
         "id": "S10-031",
         "season": 10,
-        "name": "New Alexandria Lions Club Demolition Derby",
+        "name": "New Alexandria (Lions Club demolition derby; event area only)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=40.392694%2C-79.439949",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "area | The organizer confirms the event but the filming arena is not resolved; contemporary Pittsburgh Magazine and Condé Nast Traveler confirm New Alexandria. Point is town center, not track.",
+        "match_status": "confirmed_area",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=40.3987%2C-79.422",
+        "episode": "S10E04",
+        "episode_evidence_url": "https://lionmagazine.org/wp-content/uploads/2020/05/Lion-Magazine-2018-02.pdf#page=8",
+        "coordinate_evidence_url": "https://pennsylvania.hometownlocator.com/pa/westmoreland/new-alexandria.cfm"
       }
     },
     {
@@ -12424,7 +12622,7 @@
         "name": "Wellawatta Railway Station (possible departure station; exact filming unverified)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
         "coordinate_status": "external_public_railway_stop_coordinate",
-        "match_status": "fan_map_candidate_departure_station_not_confirmed",
+        "match_status": "retained_geographic_or_fan_catalog_candidate_episode_visit_unverified",
         "google_maps_url": "https://www.google.com/maps/search/?api=1&query=6.87509%2C79.85751",
         "episode": "",
         "episode_evidence_url": "",
@@ -12590,21 +12788,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -65.448492,
-          18.148851
+          -65.43351,
+          18.12805
         ]
       },
       "properties": {
         "id": "S10-045",
         "season": 10,
-        "name": "Puerto de Vieques",
+        "name": "Vieques Island (island area; exact boat departure unconfirmed)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=18.148851%2C-65.448492",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "area | Do not claim port location.",
+        "match_status": "confirmed_area",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=18.12805%2C-65.43351",
+        "episode": "S10E06",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/puerto-rico/bourdain-off-the-cuff-puerto-rico/",
+        "coordinate_evidence_url": "https://mapcarta.com/21482828"
       }
     },
     {
@@ -12678,21 +12876,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -122.486284,
-          47.422912
+          -122.47818,
+          47.42899
         ]
       },
       "properties": {
         "id": "S10-053",
         "season": 10,
-        "name": "Vashon Island",
+        "name": "Vashon Island (clambake area; precise location unconfirmed)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=47.422912%2C-122.486284",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "area",
+        "match_status": "confirmed_area",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=47.42899%2C-122.47818",
+        "episode": "S10E07",
+        "episode_evidence_url": "https://seattle.eater.com/maps/parts-unknown-anthony-bourdain-seattle-episode-guide",
+        "coordinate_evidence_url": "https://mapcarta.com/23974982"
       }
     },
     {
@@ -12700,8 +12898,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -122.332644,
-          47.598828
+          -122.3324923,
+          47.59895266
         ]
       },
       "properties": {
@@ -12709,12 +12907,12 @@
         "season": 10,
         "name": "Taylor Shellfish Oyster Bar (Pioneer Square)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
-        "coordinate_status": "official_guide_linked_google_coordinate_not_independently_surveyed",
-        "match_status": "official_episode_named_exact_branch_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=47.598828%2C-122.332644",
-        "episode": "Season 10 Seattle",
+        "coordinate_status": "address_geocoded | Seattle city electrical permit 6001057-EL geocodes 410 Occidental Ave S; restaurant confirms address https://www.taylorshellfishfarms.com/locations/pioneer-square.",
+        "match_status": "confirmed",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=47.59895266%2C-122.3324923",
+        "episode": "S10E07",
         "episode_evidence_url": "https://www.explorepartsunknown.com/seattle/eat-like-bourdain-7/",
-        "coordinate_evidence_url": ""
+        "coordinate_evidence_url": "https://data.seattle.gov/w/c4tj-daue/2myu-6xk5?cur=6pi7UGLJzQy&from=r-B8E3P7QtW"
       }
     },
     {
@@ -12832,21 +13030,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          16.60432,
-          40.666379
+          16.6063,
+          40.667
         ]
       },
       "properties": {
         "id": "S10-060",
         "season": 10,
-        "name": "Matera",
+        "name": "Matera (city area)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=40.666379%2C16.60432",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "area",
+        "match_status": "confirmed_area",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=40.667%2C16.6063",
+        "episode": "S10E08",
+        "episode_evidence_url": "https://explorepartsunknown.com/southern-italy/bourdains-field-notes-southern-italy/",
+        "coordinate_evidence_url": "https://mapcarta.com/Matera"
       }
     },
     {
@@ -13067,6 +13265,28 @@
         "episode": "S11E01",
         "episode_evidence_url": "https://www.explorepartsunknown.com/west-virginia/west-virginia-what-to-eat/",
         "coordinate_evidence_url": "https://minesnearme.com/mine/msha/4608884"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.1255861111111,
+          39.18731388888889
+        ]
+      },
+      "properties": {
+        "id": "S11-004",
+        "season": 11,
+        "name": "King Knob Motorsports Park (historic potluck; venue appears closed)",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
+        "coordinate_status": "venue_entrance | 2016 event organizer GPS locates entrance; not exact potluck table. Closure reported by https://www.riderplanet-usa.com/atv/trails/info/west_virginia_14976/ride_0d18.htm.",
+        "match_status": "confirmed_historical",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=39.18731388888889%2C-80.1255861111111",
+        "episode": "S11E01",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/west-virginia/west-virginia-what-to-eat/",
+        "coordinate_evidence_url": "https://wexcr.com/rd1-king-knob-apr-10th/"
       }
     },
     {
@@ -13455,13 +13675,13 @@
       "properties": {
         "id": "S11-022",
         "season": 11,
-        "name": "GUM Market (Yerevan; episode association unverified)",
+        "name": "GUM Market (Yerevan; mentioned in episode narration)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
-        "coordinate_status": "external_public_area_coordinate_approximate",
-        "match_status": "public_place_name_and_locality_matched",
+        "coordinate_status": "exact | Episode transcript identifies markets including GUM; evidence of narrated reference, not proof of Bourdain's physical visit or meal.",
+        "match_status": "secondary_reference",
         "google_maps_url": "https://www.google.com/maps/search/?api=1&query=40.16721%2C44.51502",
-        "episode": "",
-        "episode_evidence_url": "",
+        "episode": "S11E04",
+        "episode_evidence_url": "https://www.subtitlecat.com/subs/1507/Anthony%20Bourdain%20Parts%20Unknown%20S11E04%20Armenia%20%20%281080p%20x265%2010bit%20Joy%29.html",
         "coordinate_evidence_url": "https://mapcarta.com/W31651862"
       }
     },
@@ -13567,7 +13787,7 @@
         "season": 11,
         "name": "Keung Kee Dai Pai Dong (episode-era Yiu Tung Street; exact stall coordinates unverified)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
+        "coordinate_status": "fan-map coordinate not independently verified; retained as candidate, not exact filmed point",
         "match_status": "official_episode_named_street_exact_stall_unverified",
         "google_maps_url": "https://www.google.com/maps/search/?api=1&query=22.328144%2C114.162698",
         "episode": "S11E05",
@@ -13983,10 +14203,10 @@
       "properties": {
         "id": "S11-052",
         "season": 11,
-        "name": "Phallus Centre Shop",
+        "name": "Phallus Centre Shop (episode visit unverified)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
+        "coordinate_status": "fan-map coordinate not independently verified; retained as candidate, not exact filmed point",
+        "match_status": "retained_geographic_or_fan_catalog_candidate_episode_visit_unverified",
         "google_maps_url": "https://www.google.com/maps/search/?api=1&query=27.428684%2C89.416365",
         "episode": "",
         "episode_evidence_url": "",
@@ -14184,7 +14404,7 @@
         "name": "Nyeri Shuttle Matatu Stage (episode boarding point unconfirmed)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
         "coordinate_status": "external_public_place_plus_code_approximate",
-        "match_status": "fan_map_named_place_episode_visit_unconfirmed",
+        "match_status": "retained_geographic_or_fan_catalog_candidate_episode_visit_unverified",
         "google_maps_url": "https://www.google.com/maps/search/?api=1&query=-1.2832375%2C36.8269844",
         "episode": "",
         "episode_evidence_url": "",
@@ -14360,7 +14580,7 @@
         "name": "Güeyu Mar (Playa de Vega 84; episode visit unconfirmed)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
         "coordinate_status": "external_public_property_coordinate_approximate",
-        "match_status": "fan_map_named_venue_episode_visit_unconfirmed",
+        "match_status": "retained_geographic_or_fan_catalog_candidate_episode_visit_unverified",
         "google_maps_url": "https://www.google.com/maps/search/?api=1&query=43.47937%2C-5.13421",
         "episode": "",
         "episode_evidence_url": "",
@@ -14426,7 +14646,7 @@
         "name": "Kamandalu Ubud (episode visit unconfirmed)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
         "coordinate_status": "external_public_property_coordinate_approximate",
-        "match_status": "fan_map_named_venue_episode_visit_unconfirmed",
+        "match_status": "retained_geographic_or_fan_catalog_candidate_episode_visit_unverified",
         "google_maps_url": "https://www.google.com/maps/search/?api=1&query=-8.49573%2C115.27604",
         "episode": "",
         "episode_evidence_url": "",
@@ -14541,6 +14761,28 @@
         "episode": "S12E05",
         "episode_evidence_url": "https://www.expressnews.com/food-culture/article/best-Texas-road-trip-restaurant-stops-17211793.php",
         "coordinate_evidence_url": "https://mapcarta.com/W273574077"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -104.020378,
+          30.309579
+        ]
+      },
+      "properties": {
+        "id": "S12-024",
+        "season": 12,
+        "name": "Laredo Taco Company at Stripes East (Marfa, not Laredo)",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
+        "coordinate_status": "exact | Contemporary Houston Chronicle eyewitness recap places tacos at Marfa Stripes. Tourism authority identifies Laredo Taco Company at Stripes East https://www.marfatourism.org/eat.html. Official episode guide wrongly lists Laredo, TX despite naming Marfa interviewees. State facility records confirm 109 E San Antonio St.",
+        "match_status": "confirmed",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=30.309579%2C-104.020378",
+        "episode": "S12E05",
+        "episode_evidence_url": "https://www.houstonchronicle.com/news/columnists/native-texan/article/Bourdain-found-beauty-and-bicultural-heritage-in-13340641.php",
+        "coordinate_evidence_url": "https://maps.roadtrippers.com/us/marfa-tx/food-drink/laredo-taco-company-marfa"
       }
     },
     {
