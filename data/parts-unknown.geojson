@@ -1678,21 +1678,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          35.21371,
-          31.768319
+          35.23417,
+          31.77667
         ]
       },
       "properties": {
         "id": "S02-000",
         "season": 2,
-        "name": "Western Wall",
+        "name": "Western Wall (Old City, Jerusalem)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=31.768319%2C35.21371",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "Public historic landmark; corrected inaccurate fan pin away from Old City.",
+        "match_status": "public-landmark",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=31.77667%2C35.23417",
+        "episode": "S02E01",
+        "episode_evidence_url": "https://explorepartsunknown.com/jerusalem/bourdains-field-notes-jerusalem/",
+        "coordinate_evidence_url": "https://mapcarta.com/26260138"
       }
     },
     {
@@ -1700,21 +1700,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          35.230408,
-          31.781626
+          35.23035,
+          31.78168
         ]
       },
       "properties": {
         "id": "S02-001",
         "season": 2,
-        "name": "Damascus Gate",
+        "name": "Damascus Gate (Old City, Jerusalem)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=31.781626%2C35.230408",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "Transcript names historic city gate; not the bus station.",
+        "match_status": "public-landmark",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=31.78168%2C35.23035",
+        "episode": "S02E01",
+        "episode_evidence_url": "https://subtitlecat.com/subs/248/Anthony%20Bourdain%20Parts%20Unknown%20S02E01%20Jerusalem.html",
+        "coordinate_evidence_url": "https://mapcarta.com/26260118"
       }
     },
     {
@@ -1722,21 +1722,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          35.302723,
-          31.94657
+          35.2888,
+          32.0255
         ]
       },
       "properties": {
         "id": "S02-002",
         "season": 2,
-        "name": "West Bank",
+        "name": "West Bank (regional reference)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=31.94657%2C35.302723",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "Broad geographic region, not a filming site.",
+        "match_status": "area-reference",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=32.0255%2C35.2888",
+        "episode": "S02E01",
+        "episode_evidence_url": "https://www.eater.com/2013/9/13/6371515/heres-a-clip-from-parts-unknowns-season-two-premiere",
+        "coordinate_evidence_url": "https://mapcarta.com/West_Bank"
       }
     },
     {
@@ -1744,21 +1744,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          35.203418,
-          31.903764
+          35.1972,
+          31.8979
         ]
       },
       "properties": {
         "id": "S02-005",
         "season": 2,
-        "name": "Ramallah",
+        "name": "Ramallah (city area)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=31.903764%2C35.203418",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "City-area reference to interview; exact venue not established.",
+        "match_status": "area-reference",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=31.8979%2C35.1972",
+        "episode": "S02E01",
+        "episode_evidence_url": "https://www.timesofisrael.com/tv-chef-bourdain-reveals-jewish-heritage-during-show-in-israel/",
+        "coordinate_evidence_url": "https://mapcarta.com/Ramallah"
       }
     },
     {
@@ -1766,21 +1766,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          35.197358,
-          31.71962
+          35.2061,
+          31.7044
         ]
       },
       "properties": {
         "id": "S02-006",
         "season": 2,
-        "name": "Alrowwad Cultural and Arts Societyجمعية الرواد للثقافة والفنون‎",
+        "name": "Alrowwad Cultural & Arts Society (Bethlehem area)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=31.71962%2C35.197358",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "Episode features public-facing cultural organization; operator confirms Aida/Bethlehem. Broad city reference only, not a precise facility or residential pin.",
+        "match_status": "area-reference",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=31.7044%2C35.2061",
+        "episode": "S02E01",
+        "episode_evidence_url": "https://www.thetakeout.com/parts-unknown-anthony-bourdain-season-2-episode-guide-1835697798/",
+        "coordinate_evidence_url": "https://mapcarta.com/Bethlehem"
       }
     },
     {
@@ -1788,21 +1788,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          35.202442,
-          31.705382
+          35.2061,
+          31.7044
         ]
       },
       "properties": {
         "id": "S02-007",
         "season": 2,
-        "name": "Bethlehem",
+        "name": "Bethlehem (city area)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=31.705382%2C35.202442",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "City context for cultural organization; not exact scene.",
+        "match_status": "area-reference",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=31.7044%2C35.2061",
+        "episode": "S02E01",
+        "episode_evidence_url": "https://www.thetakeout.com/parts-unknown-anthony-bourdain-season-2-episode-guide-1835697798/",
+        "coordinate_evidence_url": "https://mapcarta.com/Bethlehem"
       }
     },
     {
@@ -1810,21 +1810,65 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          34.466845,
-          31.501695
+          35.11365,
+          31.79061
+        ]
+      },
+      "properties": {
+        "id": "S02-008",
+        "season": 2,
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
+        "name": "Majda (closed historical restaurant; Ein Rafa village area)",
+        "coordinate_status": "Closed in 2024 per Ynet; former restaurant occupied a private residence. Only broad village reference, not the house.",
+        "match_status": "historical-area-reference",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=31.79061%2C35.11365",
+        "episode": "S02E01",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/jerusalem/eat-like-bourdain-jerusalem/",
+        "coordinate_evidence_url": "https://mapcarta.com/W627529274"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.36,
+          31.4432
         ]
       },
       "properties": {
         "id": "S02-009",
         "season": 2,
-        "name": "Gaza",
+        "name": "Gaza (regional reference)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=31.501695%2C34.466845",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "Broad region reference. No private home, exact meal site or current access implied.",
+        "match_status": "area-reference",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=31.4432%2C34.36",
+        "episode": "S02E01",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/jerusalem/bourdain-off-the-cuff-jerusalem/",
+        "coordinate_evidence_url": "https://mapcarta.com/Gaza_Strip"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.64769,
+          31.55814
+        ]
+      },
+      "properties": {
+        "id": "S02-010",
+        "season": 2,
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
+        "name": "Mides Brazilian Restaurant (closed; Bror Hayil village area)",
+        "coordinate_status": "Historical restaurant as identified in contemporary episode reporting; closure reported by Tiuli. Broad village reference only, not exact former premises.",
+        "match_status": "historical-area-reference",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=31.55814%2C34.64769",
+        "episode": "S02E01",
+        "episode_evidence_url": "https://www.timesofisrael.com/tv-chef-bourdain-reveals-jewish-heritage-during-show-in-israel/",
+        "coordinate_evidence_url": "https://mapcarta.com/12936662"
       }
     },
     {
