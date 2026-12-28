@@ -3416,21 +3416,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          98.993128,
-          18.787747
+          98.9859,
+          18.7883
         ]
       },
       "properties": {
         "id": "S03-048",
         "season": 3,
-        "name": "Chiang Mai",
+        "name": "Chiang Mai (city area)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=18.787747%2C98.993128",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "external_public_area_coordinate_corrected",
+        "match_status": "official_episode_named_city_area",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=18.7883%2C98.9859",
+        "episode": "S03E08",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/thailand/chiang-mai/",
+        "coordinate_evidence_url": "https://mapcarta.com/Chiang_Mai"
       }
     },
     {
@@ -3438,21 +3438,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          99.247563,
-          18.755767
+          99.247704,
+          18.755702
         ]
       },
       "properties": {
         "id": "S03-049",
         "season": 3,
-        "name": "Him Tang Pig's Blood Soup",
+        "name": "Him Tang (ร้านหลู้ฮิมตาง; On Klang, Mae On)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=18.755767%2C99.247563",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "external_public_property_coordinate_approximate",
+        "match_status": "official_episode_named_venue_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=18.755702%2C99.247704",
+        "episode": "S03E08",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/thailand/chiang-mai/",
+        "coordinate_evidence_url": "https://motdang.net/cm/p/82017164866639225986.html"
       }
     },
     {
@@ -3460,21 +3460,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          99.006351,
-          18.800124
+          99.006372,
+          18.800285
         ]
       },
       "properties": {
         "id": "S03-050",
         "season": 3,
-        "name": "Laap Kao Cham Chaa",
+        "name": "Laap Kao Cham Cha (เก๊าฉำฉา; original Rattanakosin Road, Wat Ket)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=18.800124%2C99.006351",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "external_public_property_coordinate_approximate",
+        "match_status": "official_episode_named_venue_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=18.800285%2C99.006372",
+        "episode": "S03E08",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/thailand/chiang-mai/",
+        "coordinate_evidence_url": "https://motdang.net/cm/p/kao-chamcha-3931470331.html"
       }
     },
     {
@@ -3482,21 +3482,65 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          99.00129,
-          18.782025
+          98.9854911,
+          18.7959316
+        ]
+      },
+      "properties": {
+        "id": "S03-052",
+        "season": 3,
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
+        "name": "Khao Kha Moo Cowboy Hat Lady (Chang Phueak Gate night-market stall area)",
+        "coordinate_status": "external_public_stall_coordinate_approximate",
+        "match_status": "official_episode_named_stall_market_area_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=18.7959316%2C98.9854911",
+        "episode": "S03E08",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/thailand/chiang-mai/",
+        "coordinate_evidence_url": "https://chiangmailocal.org/listing/cowboy-hat-lady/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.9981414,
+          18.7799347
+        ]
+      },
+      "properties": {
+        "id": "S03-053",
+        "season": 3,
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
+        "name": "Gia Tod Teing Keun / Midnight Sticky Rice and Chicken (139 Kampangdin Road)",
+        "coordinate_status": "external_public_property_coordinate_corrected",
+        "match_status": "official_episode_named_venue_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=18.7799347%2C98.9981414",
+        "episode": "S03E08",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/thailand/chiang-mai/",
+        "coordinate_evidence_url": "https://chiangmailocal.org/listing/midnight-sticky-rice-and-chicken/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          99.00132,
+          18.78214
         ]
       },
       "properties": {
         "id": "S03-054",
         "season": 3,
-        "name": "Chiang Mai Cabaret Show",
+        "name": "Chiang Mai Cabaret Show (Anusarn Market)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=18.782025%2C99.00129",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "external_public_property_coordinate_approximate",
+        "match_status": "official_episode_named_venue_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=18.78214%2C99.00132",
+        "episode": "S03E08",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/thailand/chiang-mai/",
+        "coordinate_evidence_url": "https://mapcarta.com/N3394773236"
       }
     },
     {
@@ -3504,21 +3548,43 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          99.005491,
-          18.801466
+          99.011,
+          18.819
+        ]
+      },
+      "properties": {
+        "id": "S03-055",
+        "season": 3,
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
+        "name": "Krapao / Pa Tu spicy basil restaurant (Route 1001, approximate corridor not exact shop)",
+        "coordinate_status": "external_public_corridor_coordinate_approximate_exact_shop_unverified",
+        "match_status": "official_episode_named_venue_corridor_only",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=18.819%2C99.011",
+        "episode": "S03E08",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/thailand/chiang-mai/",
+        "coordinate_evidence_url": "https://www.reviewchiangmai.com/5-pad-kra-pao/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          99.00537,
+          18.80149
         ]
       },
       "properties": {
         "id": "S03-056",
         "season": 3,
-        "name": "Khao Soi Lam Duan",
+        "name": "Khao Soi Lam Duan Fa Ham (original 352/22 Charoenrat Road)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=18.801466%2C99.005491",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "external_public_property_coordinate_approximate",
+        "match_status": "official_episode_named_venue_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=18.80149%2C99.00537",
+        "episode": "S03E08",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/thailand/chiang-mai/",
+        "coordinate_evidence_url": "https://www.chiangmailocator.com/chiang-mai-restaurants-7582:khao-soi-lamduan-fha-ham"
       }
     },
     {
@@ -3526,21 +3592,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          99.041088,
-          18.830424
+          99.0435702,
+          18.8308544
         ]
       },
       "properties": {
         "id": "S03-057",
         "season": 3,
-        "name": "Pa Daeng Jin Tup",
+        "name": "Pa Daeng Jin Tup (11 San Sai Luang, Mae Yoi intersection)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=18.830424%2C99.041088",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "external_public_property_coordinate_corrected",
+        "match_status": "official_episode_named_venue_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=18.8308544%2C99.0435702",
+        "episode": "S03E08",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/thailand/chiang-mai/",
+        "coordinate_evidence_url": "https://chiangmaipicks.com/eat/pa-daeng-jin-tup/"
       }
     },
     {
