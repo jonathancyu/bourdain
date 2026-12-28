@@ -3152,21 +3152,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          37.621624,
-          55.75838
+          37.621639,
+          55.758377
         ]
       },
       "properties": {
         "id": "S03-030",
         "season": 3,
-        "name": "Metropol Hotel",
+        "name": "Hotel Metropol (2 Teatralny Proyezd, Moscow)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=55.75838%2C37.621624",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "external_public_property_coordinate_approximate",
+        "match_status": "official_episode_named_venue_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=55.758377%2C37.621639",
+        "episode": "S03E05",
+        "episode_evidence_url": "https://explorepartsunknown.com/russia/what-to-eat-russia/",
+        "coordinate_evidence_url": "https://www.cultura.gob.es/mnceramica/en/dam/jcr%3A652cde1c-2e9d-4a96-bbbb-d520606fff66/4-112-149.pdf#page=12"
       }
     },
     {
@@ -3174,21 +3174,43 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          37.564364,
-          55.764312
+          37.58603,
+          55.77397
+        ]
+      },
+      "properties": {
+        "id": "S03-031",
+        "season": 3,
+        "name": "Yornik (historic former restaurant, 69 Bolshaya Gruzinskaya; closed)",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
+        "coordinate_status": "external_public_historical_property_coordinate_approximate",
+        "match_status": "official_episode_named_historical_venue_permanently_closed",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=55.77397%2C37.58603",
+        "episode": "S03E05",
+        "episode_evidence_url": "https://explorepartsunknown.com/russia/what-to-eat-russia/",
+        "coordinate_evidence_url": "https://www.mos.ru/upload/documents/files/9349/1_Prilojenie2_ReestrMNO.pdf#page=299"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.56439,
+          55.76429
         ]
       },
       "properties": {
         "id": "S03-033",
         "season": 3,
-        "name": "16 Tonn",
+        "name": "16 Tons Club (original 6 Presnenskiy Val, building 1)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=55.764312%2C37.564364",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "external_public_property_coordinate_approximate",
+        "match_status": "official_episode_named_venue_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=55.76429%2C37.56439",
+        "episode": "S03E05",
+        "episode_evidence_url": "https://explorepartsunknown.com/russia/what-to-eat-russia/",
+        "coordinate_evidence_url": "https://mapcarta.com/W37647635"
       }
     },
     {
@@ -3196,21 +3218,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          37.656759,
-          55.773603
+          37.6549,
+          55.7765
         ]
       },
       "properties": {
         "id": "S03-034",
         "season": 3,
-        "name": "Kazansky railway station",
+        "name": "Grand Express train — Leningradsky rail terminal, Moscow (route departure, not meal point)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=55.773603%2C37.656759",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "external_public_transport_terminal_coordinate_corrected",
+        "match_status": "official_episode_named_train_route_terminal_inferred_exact_scene_unverified",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=55.7765%2C37.6549",
+        "episode": "S03E05",
+        "episode_evidence_url": "https://explorepartsunknown.com/russia/what-to-eat-russia/",
+        "coordinate_evidence_url": "https://mapcarta.com/26259048"
       }
     },
     {
@@ -3218,21 +3240,65 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          30.316667,
-          59.95
+          30.35627,
+          59.92188
+        ]
+      },
+      "properties": {
+        "id": "S03-035",
+        "season": 3,
+        "name": "Loft Project Etagi (74 Ligovsky Avenue; historic bar scene within complex)",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
+        "coordinate_status": "external_public_historical_property_coordinate_approximate",
+        "match_status": "official_episode_named_venue_and_complex_matched_exact_bar_unverified",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=59.92188%2C30.35627",
+        "episode": "S03E05",
+        "episode_evidence_url": "https://explorepartsunknown.com/russia/what-to-eat-russia/",
+        "coordinate_evidence_url": "https://mapcarta.com/W56077126"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.351283,
+          59.939097
+        ]
+      },
+      "properties": {
+        "id": "S03-036",
+        "season": 3,
+        "name": "Cococo (original historical 8 Nekrasova Street; moved 2016, closed)",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
+        "coordinate_status": "external_public_historical_property_coordinate_corrected",
+        "match_status": "official_episode_named_historical_venue_corrected_postdated_guide_address",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=59.939097%2C30.351283",
+        "episode": "S03E05",
+        "episode_evidence_url": "https://explorepartsunknown.com/russia/what-to-eat-russia/",
+        "coordinate_evidence_url": "https://urbanplaces.su/ru_sankt-peterburg/sankt-peterburg/card-1984432-curry-house"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.31742,
+          59.95003
         ]
       },
       "properties": {
         "id": "S03-037",
         "season": 3,
-        "name": "Petropavlovskaya Krepost'",
+        "name": "Peter and Paul Fortress (public historic site; exact spot unverified)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=59.95%2C30.316667",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "external_public_landmark_area_coordinate_approximate",
+        "match_status": "official_episode_named_landmark_area_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=59.95003%2C30.31742",
+        "episode": "S03E05",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/russia/bourdain-off-the-cuff-russia/",
+        "coordinate_evidence_url": "https://mapcarta.com/N7325158530"
       }
     },
     {
@@ -3739,6 +3805,50 @@
         "episode": "S03E02",
         "episode_evidence_url": "https://www.eater.com/2014/4/21/6238193/parts-unknowns-las-vegas-episode-just-the-one-liners",
         "coordinate_evidence_url": "https://mapcarta.com/fr/W115672893"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.45528,
+          59.69361
+        ]
+      },
+      "properties": {
+        "id": "S03-X004",
+        "season": 3,
+        "name": "Pavlovsk Park (public museum-reserve grounds; sleigh route unverified)",
+        "source_map": "https://explorepartsunknown.com/russia/behind-the-camera-darya-tarasova/",
+        "coordinate_status": "external_public_landmark_area_coordinate_approximate",
+        "match_status": "production_fixer_named_filming_area",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=59.69361%2C30.45528",
+        "episode": "S03E05",
+        "episode_evidence_url": "https://explorepartsunknown.com/russia/behind-the-camera-darya-tarasova/",
+        "coordinate_evidence_url": "https://commons.wikimedia.org/wiki/Category%3APavlovsk_park"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.36311,
+          59.92737
+        ]
+      },
+      "properties": {
+        "id": "S03-X005",
+        "season": 3,
+        "name": "Grand Express train — Moskovsky rail terminal, St. Petersburg (route arrival, not meal point)",
+        "source_map": "https://explorepartsunknown.com/russia/what-to-eat-russia/",
+        "coordinate_status": "external_public_transport_terminal_coordinate_approximate",
+        "match_status": "official_episode_named_train_route_terminal_inferred_exact_scene_unverified",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=59.92737%2C30.36311",
+        "episode": "S03E05",
+        "episode_evidence_url": "https://explorepartsunknown.com/russia/what-to-eat-russia/",
+        "coordinate_evidence_url": "https://mapcarta.com/13395494"
       }
     },
     {
