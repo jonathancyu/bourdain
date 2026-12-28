@@ -8608,21 +8608,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -58.363669,
-          -34.636103
+          -58.3636943,
+          -34.6362016
         ]
       },
       "properties": {
         "id": "S07-059",
         "season": 7,
-        "name": "Don Carlos",
+        "name": "Don Carlos / Don Carlitos (Brandsen 699, La Boca)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=-34.636103%2C-58.363669",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "external_public_venue_coordinate_corrected",
+        "match_status": "official_guide_named_venue_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=-34.6362016%2C-58.3636943",
+        "episode": "S07E08",
+        "episode_evidence_url": "https://explorepartsunknown.com/buenos-aires/buenos-aires-fact-sheet/",
+        "coordinate_evidence_url": "https://antigourmet.com.ar/don-carlos/"
       }
     },
     {
@@ -8630,21 +8630,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -58.569709,
-          -34.51913
+          -58.56974,
+          -34.5192
         ]
       },
       "properties": {
         "id": "S07-060",
         "season": 7,
-        "name": "Los Talas del Entrerriano",
+        "name": "Los Talas del Entrerriano (Juan Manuel de Rosas 1391, José León Suárez)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=-34.51913%2C-58.569709",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "external_public_venue_coordinate_corrected",
+        "match_status": "official_guide_named_venue_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=-34.5192%2C-58.56974",
+        "episode": "S07E08",
+        "episode_evidence_url": "https://explorepartsunknown.com/buenos-aires/buenos-aires-fact-sheet/",
+        "coordinate_evidence_url": "https://mapcarta.com/es/W1218165851"
       }
     },
     {
@@ -8652,21 +8652,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -58.37011,
-          -34.618337
+          -58.37009,
+          -34.61835
         ]
       },
       "properties": {
         "id": "S07-061",
         "season": 7,
-        "name": "Bar Sur",
+        "name": "Bar Sur (Estados Unidos 299, San Telmo)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=-34.618337%2C-58.37011",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "external_public_venue_coordinate_corrected",
+        "match_status": "operator_confirmed_episode_visit_and_public_venue_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=-34.61835%2C-58.37009",
+        "episode": "S07E08",
+        "episode_evidence_url": "https://bar-sur.com.ar/en/distinguished-visitors/",
+        "coordinate_evidence_url": "https://mapcarta.com/N2722400019"
       }
     },
     {
@@ -8674,21 +8674,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -58.417921,
-          -34.627246
+          -58.41795,
+          -34.62733
         ]
       },
       "properties": {
         "id": "S07-062",
         "season": 7,
-        "name": "Club GON",
+        "name": "Club GON sports venue (Cochabamba 3750; soccer scene candidate, access unverified)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=-34.627246%2C-58.417921",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "external_public_sports_facility_coordinate_corrected",
+        "match_status": "secondary_catalog_named_venue_official_soccer_scene_exact_location_unverified",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=-34.62733%2C-58.41795",
+        "episode": "S07E08",
+        "episode_evidence_url": "https://www.anthonybourdainworldmap.com/persona/bourdain/buenos-aires",
+        "coordinate_evidence_url": "https://argentina.worldplaces.me/review/112665032-circulos-unidos-g-o-n-oficial.html"
       }
     },
     {
@@ -8733,6 +8733,28 @@
         "episode": "S07E06",
         "episode_evidence_url": "https://explorepartsunknown.com/bourdains-impact/he-saw-beauty-in-the-poorest-corners-of-dakar/",
         "coordinate_evidence_url": "https://mapcarta.com/Saint-Louis"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.36317,
+          -34.63705
+        ]
+      },
+      "properties": {
+        "id": "S07-X003",
+        "season": 7,
+        "source_map": "https://explorepartsunknown.com/buenos-aires/buenos-aires-fact-sheet/",
+        "name": "Ribera Sur (historical closed restaurant, Suárez 699, La Boca)",
+        "coordinate_status": "external_historical_public_property_directory_coordinate_approximate",
+        "match_status": "official_guide_named_closed_venue_historical_address_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=-34.63705%2C-58.36317",
+        "episode": "S07E08",
+        "episode_evidence_url": "https://explorepartsunknown.com/buenos-aires/buenos-aires-fact-sheet/",
+        "coordinate_evidence_url": "https://unilocal.es/argentina/buenos-aires/ribera-sur"
       }
     },
     {
