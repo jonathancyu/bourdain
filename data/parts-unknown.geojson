@@ -2822,21 +2822,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          4.834278,
-          45.75947
+          4.83475,
+          45.759634
         ]
       },
       "properties": {
         "id": "S03-015",
         "season": 3,
-        "name": "Reynon",
+        "name": "C. Reynon Traiteur (13 Rue des Archers, Lyon)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=45.75947%2C4.834278",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "external_public_property_coordinate_approximate",
+        "match_status": "official_episode_named_venue_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=45.759634%2C4.83475",
+        "episode": "S03E03",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/lyon/eat-like-bourdain-lyon/",
+        "coordinate_evidence_url": "https://www.aleou.fr/traiteurs-seminaire/34271-reynon-lyon"
       }
     },
     {
@@ -2844,21 +2844,43 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          5.010241,
-          45.644571
+          4.76735,
+          45.77703
+        ]
+      },
+      "properties": {
+        "id": "S03-016",
+        "season": 3,
+        "name": "Institut Paul Bocuse / Institut Lyfe (1 Chemin de Calabert, Écully; campus area)",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
+        "coordinate_status": "external_public_property_coordinate_corrected",
+        "match_status": "official_episode_named_venue_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=45.77703%2C4.76735",
+        "episode": "S03E03",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/lyon/eat-like-bourdain-lyon/",
+        "coordinate_evidence_url": "https://mapcarta.com/N6223366319"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.01,
+          45.6446
         ]
       },
       "properties": {
         "id": "S03-017",
         "season": 3,
-        "name": "Saint-Pierre-de-Chandieu",
+        "name": "Saint-Pierre-de-Chandieu (village area; not exact school)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=45.644571%2C5.010241",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "external_public_geographic_area_coordinate",
+        "match_status": "official_episode_named_geographic_area_not_exact_scene",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=45.6446%2C5.01",
+        "episode": "S03E03",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/lyon/eat-like-bourdain-lyon/",
+        "coordinate_evidence_url": "https://mapcarta.com/25229346"
       }
     },
     {
@@ -2866,21 +2888,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          4.825842,
+          4.825841,
           45.754044
         ]
       },
       "properties": {
         "id": "S03-018",
         "season": 3,
-        "name": "Café Comptoir Abel",
+        "name": "Café Comptoir Abel (25 Rue Guynemer, Lyon)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=45.754044%2C4.825842",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "external_public_property_coordinate",
+        "match_status": "official_episode_named_venue_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=45.754044%2C4.825841",
+        "episode": "S03E03",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/lyon/eat-like-bourdain-lyon/",
+        "coordinate_evidence_url": "https://www.yoys.fr/phone-33-478374618-diner-Lyon-FR1242216.html"
       }
     },
     {
@@ -2888,21 +2910,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          4.837644,
-          45.763943
+          4.837721,
+          45.763963
         ]
       },
       "properties": {
         "id": "S03-019",
         "season": 3,
-        "name": "Bouchon Comptoir Brunet",
+        "name": "Bouchon Comptoir Brunet (23 Rue Claudia, Lyon)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=45.763943%2C4.837644",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "external_public_property_coordinate",
+        "match_status": "official_episode_named_venue_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=45.763963%2C4.837721",
+        "episode": "S03E03",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/lyon/eat-like-bourdain-lyon/",
+        "coordinate_evidence_url": "https://www.aleou.fr/restaurants-seminaire/39257-bouchon-comptoir-brunet"
       }
     },
     {
@@ -2910,21 +2932,43 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          4.847408,
-          45.815668
+          4.063554,
+          46.039866
+        ]
+      },
+      "properties": {
+        "id": "S03-020",
+        "season": 3,
+        "name": "Maison Troisgros (historic Roanne property; now Le Dôme, 62 Cours de la République)",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
+        "coordinate_status": "external_public_historical_property_coordinate_corrected",
+        "match_status": "official_episode_named_venue_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=46.039866%2C4.063554",
+        "episode": "S03E03",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/lyon/eat-like-bourdain-lyon/",
+        "coordinate_evidence_url": "https://www.loiretourisme.com/en/get-out-and-move/enjoying-yourself/the-restaurants/le-dome-roanne-en-5409816/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          4.8474,
+          45.8157
         ]
       },
       "properties": {
         "id": "S03-021",
         "season": 3,
-        "name": "Paul Bocuse Restaurant",
+        "name": "Restaurant Paul Bocuse / Auberge du Pont de Collonges (40 Rue de la Plage)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=45.815668%2C4.847408",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "external_public_property_coordinate",
+        "match_status": "official_episode_named_venue_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=45.8157%2C4.8474",
+        "episode": "S03E03",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/lyon/eat-like-bourdain-lyon/",
+        "coordinate_evidence_url": "https://www.relaischateaux.com/us/details/paul-bocuse-auberge-pont-collonges/"
       }
     },
     {
