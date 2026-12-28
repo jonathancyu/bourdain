@@ -6914,21 +6914,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          101.707984,
-          3.144949
+          101.70789,
+          3.14495
         ]
       },
       "properties": {
         "id": "S06-032",
         "season": 6,
-        "name": "Wong Ah Wah Restaurant",
+        "name": "Wong Ah Wah (1–9 Jalan Alor, Kuala Lumpur)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=3.144949%2C101.707984",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "external_public_property_coordinate_approximate",
+        "match_status": "official_episode_named_venue_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=3.14495%2C101.70789",
+        "episode": "S06E06",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/borneo/episode-intel-from-borneo/",
+        "coordinate_evidence_url": "https://www.penang-traveltips.com/malaysia/kuala-lumpur/restoran-wong-ah-wah.htm"
       }
     },
     {
@@ -6936,21 +6936,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          101.683792,
-          3.128899
+          101.68378,
+          3.12898
         ]
       },
       "properties": {
         "id": "S06-033",
         "season": 6,
-        "name": "Restoran Seetharam Family Curry House",
+        "name": "Seetharam Family Curry House (237/239-G Jalan Tun Sambanthan, Brickfields; operation unverified)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=3.128899%2C101.683792",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "external_public_property_coordinate_approximate_current_operation_unverified",
+        "match_status": "official_episode_named_venue_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=3.12898%2C101.68378",
+        "episode": "S06E06",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/borneo/episode-intel-from-borneo/",
+        "coordinate_evidence_url": "https://www.penang-traveltips.com/malaysia/kuala-lumpur/restoran-seetharam.htm"
       }
     },
     {
@@ -6958,21 +6958,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          101.772145,
-          2.797621
+          101.77209,
+          2.7976
         ]
       },
       "properties": {
         "id": "S06-034",
         "season": 6,
-        "name": "Aunty Aini's Garden Cafe",
+        "name": "Aunty Aini’s Garden Cafe (original Batu 16, Jalan Sepang, Kampung Chelet)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=2.797621%2C101.772145",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "external_public_property_coordinate_approximate",
+        "match_status": "official_episode_named_venue_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=2.7976%2C101.77209",
+        "episode": "S06E06",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/borneo/episode-intel-from-borneo/",
+        "coordinate_evidence_url": "https://malaysia.worldplaces.me/family-style-restaurants-in-nilai/2874252-aunty-aini-s-garden-cafe.html"
       }
     },
     {
@@ -6980,21 +6980,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          110.354318,
-          1.552731
+          110.3543508,
+          1.5527472
         ]
       },
       "properties": {
         "id": "S06-035",
         "season": 6,
-        "name": "Choon Hui Cafe",
+        "name": "Choon Hui Cafe (34 Jalan Ban Hock, Kuching)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=1.552731%2C110.354318",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "external_public_property_coordinate_approximate",
+        "match_status": "official_episode_named_venue_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=1.5527472%2C110.3543508",
+        "episode": "S06E06",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/borneo/episode-intel-from-borneo/",
+        "coordinate_evidence_url": "https://sabaheats.com/choon-hui-coffee-shop-famous-sarawak-laksa/"
       }
     },
     {
@@ -7002,21 +7002,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          110.359293,
-          1.553504
+          110.3494,
+          1.5606
         ]
       },
       "properties": {
         "id": "S06-036",
         "season": 6,
-        "name": "Kuching",
+        "name": "Kuching (city area; exact scene locations separately identified)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=1.553504%2C110.359293",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "external_public_geographic_city_coordinate_approximate",
+        "match_status": "official_episode_named_geographic_area",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=1.5606%2C110.3494",
+        "episode": "S06E06",
+        "episode_evidence_url": "https://borneoadventure.com/blog/2015/11/parts-unknown-borneo/",
+        "coordinate_evidence_url": "https://mapcarta.com/Kuching"
       }
     },
     {
@@ -7413,6 +7413,50 @@
         "episode": "S06E03",
         "episode_evidence_url": "https://www.explorepartsunknown.com/okinawa/episode-intel-from-okinawa/",
         "coordinate_evidence_url": "https://mapcarta.com/16062462"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.3481,
+          1.55912
+        ]
+      },
+      "properties": {
+        "id": "S06-X007",
+        "season": 6,
+        "name": "Kuching Waterfront (public promenade; exact camera positions unverified)",
+        "source_map": "https://borneoadventure.com/blog/2015/11/parts-unknown-borneo/",
+        "coordinate_status": "external_public_geographic_area_coordinate_approximate",
+        "match_status": "production_location_fixer_named_filming_area",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=1.55912%2C110.3481",
+        "episode": "S06E06",
+        "episode_evidence_url": "https://borneoadventure.com/blog/2015/11/parts-unknown-borneo/",
+        "coordinate_evidence_url": "https://mapcarta.com/W233688826"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          111.50592,
+          1.24494
+        ]
+      },
+      "properties": {
+        "id": "S06-X008",
+        "season": 6,
+        "name": "Batang Skrang / Skrang River (regional waterway; no private longhouse pin)",
+        "source_map": "https://www.explorepartsunknown.com/borneo/field-notes-from-borneo/",
+        "coordinate_status": "external_public_geographic_river_area_coordinate_approximate",
+        "match_status": "official_episode_named_river_exact_scene_position_unverified",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=1.24494%2C111.50592",
+        "episode": "S06E06",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/borneo/field-notes-from-borneo/",
+        "coordinate_evidence_url": "https://mapcarta.com/15817204"
       }
     },
     {
