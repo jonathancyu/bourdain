@@ -2,7 +2,7 @@
 
 A work-in-progress, importable index of public places appearing in or linked to the production of Anthony Bourdain: Parts Unknown (production-associated, historical and area references are explicitly marked). This is an independent fan project, not an official show resource.
 
-**Current snapshot (December 28, 2026): 672 public map points across all 12 seasons. First search pass and initial audit of all 93 official destination guides complete; 46 missing or misidentified source references have been identified. Corrections and historical location verification are in progress.** A map match is not independent proof that Bourdain visited the exact point. The collection includes public restaurants, markets, hotels, bars, cultural sites and geographic references, not just restaurants.
+**Current snapshot (December 28, 2026): 674 public map points across all 12 seasons. First search pass and initial audit of all 93 official destination guides complete; 46 missing or misidentified source references have been identified. Corrections and historical location verification are in progress.** A map match is not independent proof that Bourdain visited the exact point. The collection includes public restaurants, markets, hotels, bars, cultural sites and geographic references, not just restaurants.
 
 ## Download & import
 
@@ -288,12 +288,14 @@ The audit considers the episode-specific eating lists and other distinguishable 
 
 **Libya (S01E06):** Barakoda waterfront restaurant has geographic evidence. Uncle Kentaki and Yahzakem Coffee are city references, not verified storefronts; the historic branch is unresolved. Radisson Blu Al Mahary remains a geographic candidate without independent episode proof. Misrata museum and Leptis Magna are historical/area references. No claim is made about current access. See the [U.S. State Department Libya travel advisory](https://travel.state.gov/en/international-travel/travel-advisories/libya.html); these records are historical documentation, not travel recommendations.
 
+**Jerusalem (S02E01):** Western Wall coordinates corrected to the Old City. Majda [closed in 2024](https://www.ynetnews.com/culture/article/bki6qyuwc) and Mides [is reported closed](https://www.tiuli.com/restaurants/1112/%D7%9E%D7%99%D7%93%D7%A1); village-area references only. Alrowwad is documented at broad Bethlehem city level. Private meals and exact residential properties omitted, including the former home-based restaurant. Historical geography is not a statement on current access; see the [current Israel, West Bank and Gaza travel advisory](https://travel.state.gov/en/international-travel/travel-advisories/israel.html).
+
 ## Coverage
 
 | Season | Points in this snapshot |
 |---:|---:|
 | 1 | 76 |
-| 2 | 58 |
+| 2 | 60 |
 | 3 | 61 |
 | 4 | 61 |
 | 5 | 62 |
