@@ -1920,21 +1920,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          15.107812,
-          37.672775
+          15.1038,
+          37.6729
         ]
       },
       "properties": {
         "id": "S02-032",
         "season": 2,
-        "name": "Monaci delle Terre Nere",
+        "name": "Monaci delle Terre Nere (Via Monaci 82; estate area)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=37.672775%2C15.107812",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "external_public_estate_coordinate_reference_not_exact_dining_room",
+        "match_status": "official_guide_named_estate_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=37.6729%2C15.1038",
+        "episode": "S02E05",
+        "episode_evidence_url": "https://explorepartsunknown.com/sicily/eat-like-bourdain-sicily/",
+        "coordinate_evidence_url": "https://www.relaischateaux.com/us/details/monaci-delle-terre-nere/"
       }
     },
     {
@@ -1942,21 +1942,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          15.300413,
-          37.852872
+          15.2999,
+          37.8522
         ]
       },
       "properties": {
         "id": "S02-033",
         "season": 2,
-        "name": "Spiaggia libera di Isola Bella",
+        "name": "Isola Bella beach area (Taormina; candidate boat launch, exact fishing position unverified)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=37.852872%2C15.300413",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "external_public_coastal_area_reference_not_boat_position",
+        "match_status": "secondary_catalog_named_beach_official_fishing_scene_exact_location_unverified",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=37.8522%2C15.2999",
+        "episode": "S02E05",
+        "episode_evidence_url": "https://www.anthonybourdainworldmap.com/persona/bourdain/taormina",
+        "coordinate_evidence_url": "https://delibere.comune.taormina.me.it/AttiVisualizzatore/download/determina/2371576?fId=2371588&sbustato=true#page=3"
       }
     },
     {
@@ -1964,21 +1964,43 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          13.358481,
-          38.127476
+          15.2835386,
+          37.8504554
+        ]
+      },
+      "properties": {
+        "id": "S02-034",
+        "season": 2,
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
+        "name": "Osteria Nero d'Avola (historical closed location, Piazza San Domenico de Guzman 2B, Taormina)",
+        "coordinate_status": "external_historical_public_venue_coordinate_corroborated",
+        "match_status": "official_guide_named_closed_venue_historical_address_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=37.8504554%2C15.2835386",
+        "episode": "S02E05",
+        "episode_evidence_url": "https://explorepartsunknown.com/sicily/eat-like-bourdain-sicily/",
+        "coordinate_evidence_url": "https://mapstr.com/place/YlU8SSfyHig/nero-davola-taormina-restaurant-italian-italien-terrasse-"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.35848,
+          38.12748
         ]
       },
       "properties": {
         "id": "S02-035",
         "season": 2,
-        "name": "Trattoria Piccolo Napoli",
+        "name": "Trattoria Piccolo Napoli (Piazzetta Mulino a Vento 4, Palermo)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=38.127476%2C13.358481",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "external_public_venue_coordinate_corroborated",
+        "match_status": "official_guide_named_venue_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=38.12748%2C13.35848",
+        "episode": "S02E05",
+        "episode_evidence_url": "https://explorepartsunknown.com/sicily/eat-like-bourdain-sicily/",
+        "coordinate_evidence_url": "https://mapcarta.com/N8196841419"
       }
     },
     {
@@ -1986,21 +2008,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          15.079614,
-          37.507572
+          15.0805,
+          37.4986
         ]
       },
       "properties": {
         "id": "S02-036",
         "season": 2,
-        "name": "D'Antone",
+        "name": "Via Plebiscito street-food area (Catania; D'Antone candidate unverified)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=37.507572%2C15.079614",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "external_public_street_area_reference_not_storefront",
+        "match_status": "episode_dialogue_named_street_area_exact_butcher_unverified",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=37.4986%2C15.0805",
+        "episode": "S02E05",
+        "episode_evidence_url": "https://sozai.app/transcript/anthony-bourdain-parts-unknown-sicily-s02-e05/",
+        "coordinate_evidence_url": "https://viedicitta.com/sicilia/catania/catania/strada/via-plebiscito/"
       }
     },
     {
@@ -2008,21 +2030,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          14.706183,
-          37.932864
+          14.7053333333,
+          37.9353333333
         ]
       },
       "properties": {
         "id": "S02-037",
         "season": 2,
-        "name": "Parco dei Nebrodi",
+        "name": "Parco dei Nebrodi (park area; exact farm unverified)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=37.932864%2C14.706183",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "external_public_park_area_coordinate_corroborated",
+        "match_status": "broadcaster_episode_named_park_geographic_reference",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=37.9353333333%2C14.7053333333",
+        "episode": "S02E05",
+        "episode_evidence_url": "https://urplay.se/program/184667-anthony-bourdain-pa-okanda-platser-sicilien",
+        "coordinate_evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4748641/"
       }
     },
     {
@@ -2030,21 +2052,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          15.088531,
-          37.509263
+          15.08716,
+          37.5016
         ]
       },
       "properties": {
         "id": "S02-038",
         "season": 2,
-        "name": "Catania Market",
+        "name": "La Pescheria (Catania fish market; exact stall unverified)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=37.509263%2C15.088531",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "external_public_market_area_coordinate_corrected",
+        "match_status": "secondary_episode_catalog_named_market_and_locality_matched_stall_unverified",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=37.5016%2C15.08716",
+        "episode": "S02E05",
+        "episode_evidence_url": "https://www.continentscondiments.com/anthony-bourdain-sicily-restaurants-parts-unknown/",
+        "coordinate_evidence_url": "https://mapcarta.com/N8400964441"
       }
     },
     {
