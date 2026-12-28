@@ -2140,21 +2140,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          27.854032,
-          -26.248538
+          27.89,
+          -26.22278
         ]
       },
       "properties": {
         "id": "S02-040",
         "season": 2,
-        "name": "Soweto",
+        "name": "Soweto (township area)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=-26.248538%2C27.854032",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "Mapped township reference; exact scenes differ.",
+        "match_status": "Official episode channel identifies Soweto",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=-26.22278%2C27.89",
+        "episode": "S02E06",
+        "episode_evidence_url": "https://www.youtube.com/watch?v=nnmcVcjRy9c",
+        "coordinate_evidence_url": "https://mapcarta.com/Johannesburg/Soweto"
       }
     },
     {
@@ -2162,21 +2162,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          28.06764,
-          -26.18147
+          28.06796,
+          -26.181471
         ]
       },
       "properties": {
         "id": "S02-041",
         "season": 2,
-        "name": "The Yeoville Dinner Club",
+        "name": "Eat Arabi (historical 28 Rockey Street; not later Dinner Club)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=-26.18147%2C28.06764",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "Mapped commercial address now associated with Club 28; historic kitchen exact unit unknown.",
+        "match_status": "Official guide names Eat Arabi; 2017 local reporting confirms later Dinner Club distinct venue",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=-26.181471%2C28.06796",
+        "episode": "S02E06",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/south-africa/eat-like-bourdain-14/",
+        "coordinate_evidence_url": "https://www.myguidejohannesburg.com/beach-clubs/club-28"
       }
     },
     {
@@ -2184,21 +2184,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          28.049622,
-          -26.193635
+          28.04833,
+          -26.18806
         ]
       },
       "properties": {
         "id": "S02-042",
         "season": 2,
-        "name": "Hillbrow",
+        "name": "Hillbrow (neighborhood area)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=-26.193635%2C28.049622",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "Public mapped neighborhood reference.",
+        "match_status": "Official episode channel identifies Hillbrow",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=-26.18806%2C28.04833",
+        "episode": "S02E06",
+        "episode_evidence_url": "https://www.youtube.com/watch?v=nnmcVcjRy9c",
+        "coordinate_evidence_url": "https://mapcarta.com/14338708"
       }
     },
     {
@@ -2206,21 +2206,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          28.049352,
-          -26.190721
+          28.0493543,
+          -26.1907168
         ]
       },
       "properties": {
         "id": "S02-043",
         "season": 2,
-        "name": "Sympathy's Restaurant",
+        "name": "Sympathy's Restaurant and Takeaway (90 Claim St)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=-26.190721%2C28.049352",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "Venue directory direct map link matches guide address.",
+        "match_status": "Official guide-listed restaurant; verify current operation",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=-26.1907168%2C28.0493543",
+        "episode": "S02E06",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/south-africa/eat-like-bourdain-14/",
+        "coordinate_evidence_url": "https://restaurantguru.com/Sympathys-Restaurant-Johannesburg"
       }
     },
     {
@@ -2228,21 +2228,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          28.229271,
-          -25.747868
+          28.1879,
+          -25.7459
         ]
       },
       "properties": {
         "id": "S02-044",
         "season": 2,
-        "name": "Pretoria",
+        "name": "Pretoria (city area)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=-25.747868%2C28.229271",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "Public city reference; not precise scene.",
+        "match_status": "2013 episode review names Pretoria; Maders separately mapped",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=-25.7459%2C28.1879",
+        "episode": "S02E06",
+        "episode_evidence_url": "https://africasacountry.com/2013/11/anthony-bourdain-goes-to-south-africa",
+        "coordinate_evidence_url": "https://mapcarta.com/Pretoria"
       }
     },
     {
@@ -2250,21 +2250,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          28.185965,
-          -25.704907
+          28.185955,
+          -25.7046345
         ]
       },
       "properties": {
         "id": "S02-045",
         "season": 2,
-        "name": "Maders Slaghuis",
+        "name": "Maders Restaurant / Slaghuis (historical Mayville complex)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=-25.704907%2C28.185965",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "Historic restaurant coordinate in local directory; contemporary 2012 licensing lists 816 Paul Kruger, current butcher 755 same-business area. Exact dining room and continued restaurant operation unverified.",
+        "match_status": "Official episode quotes name Maders Restaurant; do not confuse with separately listed hotel or takeaway",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=-25.7046345%2C28.185955",
+        "episode": "S02E06",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/south-africa/bourdain-off-the-cuff-south-africa/",
+        "coordinate_evidence_url": "https://distancecalculator.co.za/data/Mayville%20Info2192.html"
       }
     },
     {
@@ -2661,6 +2661,28 @@
         "episode": "S02E02",
         "episode_evidence_url": "https://moviemaps.org/episodes/925",
         "coordinate_evidence_url": "https://mapcarta.com/25251168"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.875,
+          -26.26111
+        ]
+      },
+      "properties": {
+        "id": "S02-X021",
+        "season": 2,
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
+        "name": "Mawilies Inn (Rockville/Moroka area)",
+        "coordinate_status": "Public neighborhood reference only; historic eat-house was a garage, continued public access unverified; no private property pin.",
+        "match_status": "Guide names historic eat-house; precise premises held out",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=-26.26111%2C27.875",
+        "episode": "S02E06",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/south-africa/eat-like-bourdain-14/",
+        "coordinate_evidence_url": "https://mapcarta.com/14293338"
       }
     },
     {
