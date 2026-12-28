@@ -8014,21 +8014,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          25.374604,
-          37.103375
+          25.3747,
+          37.1032
         ]
       },
       "properties": {
         "id": "S07-016",
         "season": 7,
-        "name": "The Ocean Club",
+        "name": "The Ocean Club (Naxos waterfront; exact episode visit unverified)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=37.103375%2C25.374604",
+        "coordinate_status": "directory_public_coordinate_approximate",
+        "match_status": "source_map_candidate_exact_episode_venue_unverified",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=37.1032%2C25.3747",
         "episode": "",
         "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_evidence_url": "https://greekislandbuses.com/attractions/naxos/clubs/the-ocean-club-naxos"
       }
     },
     {
@@ -8058,21 +8058,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          25.520498,
-          37.0715
+          25.52023,
+          37.07133
         ]
       },
       "properties": {
         "id": "S07-019",
         "season": 7,
-        "name": "Taverna Platanos",
+        "name": "Apeiranthos / I Platsa (village square area; specific taverna unverified)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=37.0715%2C25.520498",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "independent_public_area_coordinate_approximate",
+        "match_status": "episode_cinematographer_named_geographic_area",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=37.07133%2C25.52023",
+        "episode": "S07E03",
+        "episode_evidence_url": "https://www.jrisius.com/portfolio/cnn-parts-unknown-anthony-bourdain-naxos-greece/",
+        "coordinate_evidence_url": "https://www.allovergreece.com/en/beautiful-greek-villages/apeiranthos-naxos"
       }
     },
     {
@@ -8080,21 +8080,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          25.374459,
-          37.104565
+          25.37443,
+          37.1043
         ]
       },
       "properties": {
         "id": "S07-021",
         "season": 7,
-        "name": "Naxos Marina",
+        "name": "Naxos Marina (harbor area; exact boat scene unverified)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1OWBVG0VoE1aPNa4SlmMtO3KTqbfeaOqC",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=37.104565%2C25.374459",
+        "coordinate_status": "independent_public_area_coordinate_approximate",
+        "match_status": "source_map_candidate_exact_episode_scene_unverified",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=37.1043%2C25.37443",
         "episode": "",
         "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_evidence_url": "https://activecaptain.garmin.com/marinas/58553?name=Naxos_Marina_Greece"
       }
     },
     {
