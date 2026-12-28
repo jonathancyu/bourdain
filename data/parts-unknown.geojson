@@ -204,21 +204,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -118.308815,
-          34.05513
+          -118.30863,
+          34.05515
         ]
       },
       "properties": {
         "id": "S01-012",
         "season": 1,
-        "name": "Koreatown Plaza",
+        "name": "Koreatown Plaza (928 S Western Ave)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=34.05513%2C-118.308815",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "Mapped public mall building; specific episode filming area unspecified.",
+        "match_status": "Official retrospective identifies visit to mall",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=34.05515%2C-118.30863",
+        "episode": "S01E02",
+        "episode_evidence_url": "https://explorepartsunknown.com/koreatown-la/koreatown-riots-equality/",
+        "coordinate_evidence_url": "https://mapcarta.com/23073176"
       }
     },
     {
@@ -241,6 +241,72 @@
         "episode": "S01E02",
         "episode_evidence_url": "https://www.explorepartsunknown.com/koreatown-la/episode-facts/",
         "coordinate_evidence_url": "https://www.blufmi.com/restaurant.php?id=1EAA9A2D88314795"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.4508,
+          34.03989
+        ]
+      },
+      "properties": {
+        "id": "S01-014",
+        "season": 1,
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
+        "name": "Kogi BBQ truck (Sawtelle area; mobile stop)",
+        "coordinate_status": "Public neighborhood reference only; mobile route and exact corner unverified. Not a permanent truck location.",
+        "match_status": "Episode transcript identifies Sawtelle; official guide confirms mobile truck meal",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=34.03989%2C-118.4508",
+        "episode": "S01E02",
+        "episode_evidence_url": "https://sozai.app/transcript/anthony-bourdain-parts-unknown-los-angeles/",
+        "coordinate_evidence_url": "https://mapcarta.com/23133080"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.413361,
+          34.027611
+        ]
+      },
+      "properties": {
+        "id": "S01-015",
+        "season": 1,
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
+        "name": "Chego! (original Palms property, 3300 Overland Ave; closed)",
+        "coordinate_status": "Mapped same public address now occupied by Phorage; precise former unit approximate.",
+        "match_status": "Episode transcript explicitly identifies Palms; guide's Chinatown address opened after episode aired, not filming location",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=34.027611%2C-118.413361",
+        "episode": "S01E02",
+        "episode_evidence_url": "https://sozai.app/transcript/anthony-bourdain-parts-unknown-los-angeles/",
+        "coordinate_evidence_url": "https://www.blufmi.com/restaurant.php?id=15C0EF9B88BB1435"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.4322318,
+          33.9970444
+        ]
+      },
+      "properties": {
+        "id": "S01-016",
+        "season": 1,
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
+        "name": "A-Frame (historical property, 12565 W Washington Blvd; closed)",
+        "coordinate_status": "Archived business coordinate and historic address; closed Dec 2019, later tenant distinct.",
+        "match_status": "Episode transcript identifies A-Frame on Choi's tour",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=33.9970444%2C-118.4322318",
+        "episode": "S01E02",
+        "episode_evidence_url": "https://sozai.app/transcript/anthony-bourdain-parts-unknown-los-angeles/",
+        "coordinate_evidence_url": "https://opencorpdata.com/place/ChIJ2xD79Ga6woARN6CIK2yWXAQ"
       }
     },
     {
@@ -314,21 +380,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -118.303501,
-          34.052878
+          -118.3035009,
+          34.0528785
         ]
       },
       "properties": {
         "id": "S01-021",
         "season": 1,
-        "name": "Myung In Dumplings",
+        "name": "Myung In Dumplings (3109 W Olympic Blvd B)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=34.052878%2C-118.303501",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "Business map embed matches address and guide phone; original Koreatown branch.",
+        "match_status": "Official guide-listed restaurant",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=34.0528785%2C-118.3035009",
+        "episode": "S01E02",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/koreatown-la/episode-facts/",
+        "coordinate_evidence_url": "https://myungindumplingslosangeles.com/"
       }
     },
     {
@@ -336,21 +402,43 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -118.29224,
-          34.068868
+          -118.292259,
+          34.068962
         ]
       },
       "properties": {
         "id": "S01-022",
         "season": 1,
-        "name": "Monte Carlo Bar",
+        "name": "Monte Carlo Bar (3514 W 3rd St)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=34.068868%2C-118.29224",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "Overture-mapped public bar at corroborated address.",
+        "match_status": "Local retrospective identifies filmed visit; not another namesake",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=34.068962%2C-118.292259",
+        "episode": "S01E02",
+        "episode_evidence_url": "https://lamag.com/food/an-angelenos-guide-to-anthony-bourdains-los-angeles/",
+        "coordinate_evidence_url": "https://www.blufmi.com/restaurant.php?id=F2DDE9F86A9FC63F"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.2924797,
+          34.0530242
+        ]
+      },
+      "properties": {
+        "id": "S01-023",
+        "season": 1,
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
+        "name": "Beverly Soon Tofu (historical property, 2717 W Olympic #108; closed)",
+        "coordinate_status": "Archived restaurant coordinate; operator confirms permanent closure; historical property only.",
+        "match_status": "Contemporary episode preview identifies original restaurant",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=34.0530242%2C-118.2924797",
+        "episode": "S01E02",
+        "episode_evidence_url": "https://www.eater.com/2013/4/17/6448113/watch-a-preview-for-parts-unknown-in-la-with-roy-choi",
+        "coordinate_evidence_url": "https://www.latlong.net/poi/beverly-soon-tofu-restaurant-303986"
       }
     },
     {
