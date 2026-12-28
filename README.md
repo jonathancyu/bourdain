@@ -2,7 +2,7 @@
 
 A work-in-progress, importable index of public places appearing in or linked to the production of Anthony Bourdain: Parts Unknown (production-associated, historical and area references are explicitly marked). This is an independent fan project, not an official show resource.
 
-**Current snapshot (December 28, 2026): 657 public map points across all 12 seasons. First search pass and initial audit of all 93 official destination guides complete; 46 missing or misidentified source references have been identified. Corrections and historical location verification are in progress.** A map match is not independent proof that Bourdain visited the exact point. The collection includes public restaurants, markets, hotels, bars, cultural sites and geographic references, not just restaurants.
+**Current snapshot (December 28, 2026): 659 public map points across all 12 seasons. First search pass and initial audit of all 93 official destination guides complete; 46 missing or misidentified source references have been identified. Corrections and historical location verification are in progress.** A map match is not independent proof that Bourdain visited the exact point. The collection includes public restaurants, markets, hotels, bars, cultural sites and geographic references, not just restaurants.
 
 ## Download & import
 
@@ -278,12 +278,14 @@ The audit considers the episode-specific eating lists and other distinguishable 
 
 **Peru audit (S01E07):** Pucusana is a town-level reference, never the private dining address. Museo Larco, Doña Pochita's documented business, Chiclayo and Mercado Modelo have episode and geographic evidence. A [2013 producer interview](https://elcomercio.pe/gastronomia/chefs/anthony-bourdain-conoce-mas-sobre-nuevo-programa-que-graba-peru-noticia-1553504/) places the cacao journey in Jaén/Alto Marañón, not the previously assumed Huánuco province; the farm and private homes remain unmapped. Huacrachuco's municipal market is a geographically real but unsupported fan candidate. Canta Rana at the original Barranco address is a contemporaneous reported visit, not a confirmed aired scene.
 
+**Granada / Andalucía audit (S02E02):** La Tana, Oliver and Gallardo reconcile with the official meal guide. Aliatar Los Caracoles is the Plaza Aliatar business, not the downtown namesake; operation reports conflict. The official episode channel names Hacienda La Marquesa, and contemporary reporting and the [regional tourism guide](https://www.jaenparaisointerior.es/documents/303680/0/Gu%C3%ADa%2BCultura%2Bdel%2BToro.pdf/f11e88ed-0c4b-5c4a-e110-b5c2e6567805?t=1674203013462#page=9) identify the Vilches/Linares estate, not the Granada hotel. Inconsistent coordinates require area-only labels for the estate and Cueva de Curro. Almería's barbecue location is a city-level coastal reference; the beach is unidentified. Casa Pasteles is a secondary-reported cinematographer scene, not a confirmed host stop; Alhambra is secondary-listed filming context.
+
 ## Coverage
 
 | Season | Points in this snapshot |
 |---:|---:|
 | 1 | 64 |
-| 2 | 55 |
+| 2 | 57 |
 | 3 | 61 |
 | 4 | 61 |
 | 5 | 62 |
