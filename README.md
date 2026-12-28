@@ -2,7 +2,7 @@
 
 A work-in-progress, importable index of public places appearing in or linked to the production of Anthony Bourdain: Parts Unknown (production-associated, historical and area references are explicitly marked). This is an independent fan project, not an official show resource.
 
-**Current snapshot (December 28, 2026): 656 public map points across all 12 seasons. First search pass and initial audit of all 93 official destination guides complete; 46 missing or misidentified source references have been identified. Corrections and historical location verification are in progress.** A map match is not independent proof that Bourdain visited the exact point. The collection includes public restaurants, markets, hotels, bars, cultural sites and geographic references, not just restaurants.
+**Current snapshot (December 28, 2026): 657 public map points across all 12 seasons. First search pass and initial audit of all 93 official destination guides complete; 46 missing or misidentified source references have been identified. Corrections and historical location verification are in progress.** A map match is not independent proof that Bourdain visited the exact point. The collection includes public restaurants, markets, hotels, bars, cultural sites and geographic references, not just restaurants.
 
 ## Download & import
 
@@ -276,11 +276,13 @@ The audit considers the episode-specific eating lists and other distinguishable 
 
 **Colombia audit (S01E03):** The episode guide and historical local reporting support Paloquemao Market, La Puerta Falsa, Tábula's original Calle 29 Bis property, and Social Club Los Amigos. La Vanguardia is a secondary-listed filming area; Mercado Viejo in Riohacha and Mayapo's coast are area-only matches, not verified vendor or restaurant premises. Tábula's current operating status remains unverified. The historical restaurant coordinate comes from [contemporary local reporting](https://thecitypaperbogota.com/dining/colombian-food/tabula-simplicity-reigns/?s=food).
 
+**Peru audit (S01E07):** Pucusana is a town-level reference, never the private dining address. Museo Larco, Doña Pochita's documented business, Chiclayo and Mercado Modelo have episode and geographic evidence. A [2013 producer interview](https://elcomercio.pe/gastronomia/chefs/anthony-bourdain-conoce-mas-sobre-nuevo-programa-que-graba-peru-noticia-1553504/) places the cacao journey in Jaén/Alto Marañón, not the previously assumed Huánuco province; the farm and private homes remain unmapped. Huacrachuco's municipal market is a geographically real but unsupported fan candidate. Canta Rana at the original Barranco address is a contemporaneous reported visit, not a confirmed aired scene.
+
 ## Coverage
 
 | Season | Points in this snapshot |
 |---:|---:|
-| 1 | 63 |
+| 1 | 64 |
 | 2 | 55 |
 | 3 | 61 |
 | 4 | 61 |
