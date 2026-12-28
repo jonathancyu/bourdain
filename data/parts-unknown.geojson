@@ -2998,21 +2998,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -99.127977,
-          19.446507
+          -99.12798,
+          19.44651
         ]
       },
       "properties": {
         "id": "S03-023",
         "season": 3,
-        "name": "MIGAS La Guera",
+        "name": "Migas La Güera (Toltecas 12, Tepito)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=19.446507%2C-99.127977",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "external_public_property_coordinate_approximate",
+        "match_status": "official_episode_named_venue_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=19.44651%2C-99.12798",
+        "episode": "S03E04",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/mexico/eat-like-bourdain-13/",
+        "coordinate_evidence_url": "https://tr.aroundus.com/p/171931298-migas-la-guera"
       }
     },
     {
@@ -3020,21 +3020,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -99.15803,
-          19.418842
+          -99.16199,
+          19.41534
         ]
       },
       "properties": {
         "id": "S03-024",
         "season": 3,
-        "name": "Máximo Bistrot",
+        "name": "Máximo Bistrot Local (historical Tonalá 133; now Em)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
-        "coordinate_status": "historical_or_relocated_check",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=19.418842%2C-99.15803",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "external_historical_property_coordinate_corrected",
+        "match_status": "official_episode_named_venue_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=19.41534%2C-99.16199",
+        "episode": "S03E04",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/mexico/eat-like-bourdain-13/",
+        "coordinate_evidence_url": "https://mapcarta.com/N4419232191"
       }
     },
     {
@@ -3042,21 +3042,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -96.767467,
-          17.045457
+          -96.7677,
+          17.0438
         ]
       },
       "properties": {
         "id": "S03-025",
         "season": 3,
-        "name": "Monte Albán",
+        "name": "Monte Albán archaeological site (site area)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=17.045457%2C-96.767467",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "external_public_area_coordinate_corrected",
+        "match_status": "contemporary_episode_account_named_public_site",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=17.0438%2C-96.7677",
+        "episode": "S03E04",
+        "episode_evidence_url": "https://agringoinmexico.com/2014/05/05/get-over-the-volcano-an-open-letter-to-anthony-bourdain/",
+        "coordinate_evidence_url": "https://mapcarta.com/Monte_Alb%C3%A1n"
       }
     },
     {
@@ -3064,21 +3064,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -96.733467,
-          17.058105
+          -96.73434,
+          17.05819
         ]
       },
       "properties": {
         "id": "S03-026",
         "season": 3,
-        "name": "Central de Abastos Oaxaca",
+        "name": "Central de Abastos Oaxaca (market area)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=17.058105%2C-96.733467",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "external_public_area_coordinate_corrected",
+        "match_status": "official_episode_named_venue_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=17.05819%2C-96.73434",
+        "episode": "S03E04",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/mexico/eat-like-bourdain-13/",
+        "coordinate_evidence_url": "https://mapcarta.com/W155295144"
       }
     },
     {
@@ -3086,21 +3086,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -96.521176,
-          17.029123
+          -96.52122,
+          17.02922
         ]
       },
       "properties": {
         "id": "S03-027",
         "season": 3,
-        "name": "Restaurante Tlamanalli",
+        "name": "Restaurante Tlamanalli (Avenida Juárez 39, Teotitlán del Valle)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=17.029123%2C-96.521176",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "external_public_property_coordinate_approximate",
+        "match_status": "official_episode_named_venue_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=17.02922%2C-96.52122",
+        "episode": "S03E04",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/mexico/eat-like-bourdain-13/",
+        "coordinate_evidence_url": "https://mexico.worldplaces.me/es/mexican-restaurants-in-teotitlan-del-valle/24031072-tlamanalli.html"
       }
     },
     {
@@ -3108,21 +3108,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -96.725747,
-          17.066547
+          -96.72566,
+          17.0666
         ]
       },
       "properties": {
         "id": "S03-028",
         "season": 3,
-        "name": "Espacio Zapata",
+        "name": "Espacio Zapata (Porfirio Díaz 505/509, Oaxaca; numbering discrepancy)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=17.066547%2C-96.725747",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "external_public_property_coordinate_approximate",
+        "match_status": "official_episode_named_venue_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=17.0666%2C-96.72566",
+        "episode": "S03E04",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/mexico/eat-like-bourdain-13/",
+        "coordinate_evidence_url": "https://mapcarta.com/es/N6071678087"
       }
     },
     {
@@ -3130,21 +3130,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -99.237429,
-          18.927058
+          -99.237431,
+          18.927274
         ]
       },
       "properties": {
         "id": "S03-029",
         "season": 3,
-        "name": "Cantina El Danubio",
+        "name": "Cantina El Danubio (Matamoros 66 at Leandro Valle, Cuernavaca)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=18.927058%2C-99.237429",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "external_public_property_coordinate_corrected",
+        "match_status": "official_episode_named_venue_and_locality_matched",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=18.927274%2C-99.237431",
+        "episode": "S03E04",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/mexico/eat-like-bourdain-13/",
+        "coordinate_evidence_url": "https://xfind.me/en/n/cuernavaca/cantina-el-danubio"
       }
     },
     {
