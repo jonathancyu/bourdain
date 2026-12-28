@@ -710,21 +710,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -73.576069,
-          45.483886
+          -73.92177,
+          45.515
         ]
       },
       "properties": {
-        "id": "S01-035",
+        "id": "S01-033",
         "season": 1,
-        "name": "Vinet Park",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=45.483886%2C-73.576069",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "name": "Lake of Two Mountains (ice-fishing area)",
+        "coordinate_status": "Contemporaneous local production reporting identifies Lac des Deux-Montagnes. Corrects generalized St. Lawrence fan pin; lake area only, exact shack unknown. Not an ice safety or access recommendation.",
+        "match_status": "area-reference",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=45.515%2C-73.92177",
+        "episode": "S01E04",
+        "episode_evidence_url": "https://www.journaldemontreal.com/2013/02/19/le-chef-anthony-bourdain-en-ville",
+        "coordinate_evidence_url": "https://mapcarta.com/24369108"
       }
     },
     {
@@ -732,21 +732,43 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -73.566522,
-          45.500112
+          -73.57605,
+          45.48385
+        ]
+      },
+      "properties": {
+        "id": "S01-035",
+        "season": 1,
+        "name": "Parc Vinet (550 Rue Vinet; hockey scene area)",
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
+        "coordinate_status": "Transcript describes hockey behind Joe Beef; mapped adjacent public park and public city listing corroborate inference, exact rink scene not independently confirmed.",
+        "match_status": "inferred-area-reference",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=45.48385%2C-73.57605",
+        "episode": "S01E04",
+        "episode_evidence_url": "https://sozai.app/transcript/anthony-bourdain-parts-unknown-quebec-canada/",
+        "coordinate_evidence_url": "https://mapcarta.com/24542230"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.56716,
+          45.50029
         ]
       },
       "properties": {
         "id": "S01-036",
         "season": 1,
-        "name": "Gare Centrale Train Station",
+        "name": "Montréal Central Station (Gare Centrale)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=45.500112%2C-73.566522",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "Documented Montréal–Québec City rail journey, station inferred as standard VIA terminus; exact on-camera station shot unverified.",
+        "match_status": "inferred-transit-reference",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=45.50029%2C-73.56716",
+        "episode": "S01E04",
+        "episode_evidence_url": "https://sozai.app/transcript/anthony-bourdain-parts-unknown-quebec-canada/",
+        "coordinate_evidence_url": "https://mapcarta.com/29554864"
       }
     },
     {
@@ -791,6 +813,28 @@
         "episode": "S01E04",
         "episode_evidence_url": "https://www.explorepartsunknown.com/quebec/episode-intel-from-quebec/",
         "coordinate_evidence_url": "https://mapcarta.com/N4330071789"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.5748491,
+          45.547812
+        ]
+      },
+      "properties": {
+        "id": "S01-039",
+        "season": 1,
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
+        "name": "Bistro M sur Masson (closed; 2876 Rue Masson)",
+        "coordinate_status": "Closed 2016; public historical address verified by Montréal heritage records and Eater. Current operator L'Œufrier links exact coordinate from official location page. Not a visit to current tenant.",
+        "match_status": "historical-public-business",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=45.547812%2C-73.5748491",
+        "episode": "S01E04",
+        "episode_evidence_url": "https://sozai.app/transcript/anthony-bourdain-parts-unknown-quebec-canada/",
+        "coordinate_evidence_url": "https://www.google.ca/maps/place/L'%C5%92ufrier%2B(Masson)/@45.5478266,-73.5851274,3111m/data=!3m2!1e3!4b1!4m6!3m5!1s0x4cc91bb6a8f82179:0x2ff6478ca0ed07b6!8m2!3d45.547812!4d-73.5748491!16s%2Fg%2F11fjbvkpy_"
       }
     },
     {
@@ -864,21 +908,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -73.569404,
-          45.496156
+          -73.56927,
+          45.49605
         ]
       },
       "properties": {
         "id": "S01-043",
         "season": 1,
-        "name": "Canadiens de Montréal",
+        "name": "Bell Centre (Montréal Canadiens game)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=45.496156%2C-73.569404",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "Contemporary coverage independently identifies host at public arena; NHL game record corroborates Centre Bell.",
+        "match_status": "public-venue-location",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=45.49605%2C-73.56927",
+        "episode": "S01E04",
+        "episode_evidence_url": "https://www.journaldemontreal.com/2013/02/19/hockey-et-hot-dogs-pour-de-grands-chefs",
+        "coordinate_evidence_url": "https://mapcarta.com/W19911284"
       }
     },
     {
@@ -1568,8 +1612,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -73.575126,
-          45.482972
+          -73.57519,
+          45.48308
         ]
       },
       "properties": {
@@ -1577,12 +1621,12 @@
         "season": 1,
         "name": "Joe Beef (2491 Rue Notre-Dame Ouest; episode guide reference)",
         "source_map": "https://www.explorepartsunknown.com/quebec/episode-intel-from-quebec/",
-        "coordinate_status": "external_public_property_coordinate_approximate",
-        "match_status": "official_episode_guide_listed_venue_direct_visit_unconfirmed",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=45.482972%2C-73.575126",
+        "coordinate_status": "Official episode guide names Joe Beef; chefs hosted offsite meals. Restaurant itself is a guide reference, not an independently confirmed on-camera meal inside.",
+        "match_status": "episode-guide-reference",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=45.48308%2C-73.57519",
         "episode": "S01E04",
         "episode_evidence_url": "https://www.explorepartsunknown.com/quebec/episode-intel-from-quebec/",
-        "coordinate_evidence_url": "https://en.wikipedia.org/wiki/Joe_Beef_(restaurant)"
+        "coordinate_evidence_url": "https://mapcarta.com/N1643704193"
       }
     },
     {
