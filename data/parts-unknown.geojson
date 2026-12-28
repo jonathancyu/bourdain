@@ -358,21 +358,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -73.612168,
-          4.168983
+          -73.61311,
+          4.16978
         ]
       },
       "properties": {
         "id": "S01-024",
         "season": 1,
-        "name": "La Vanguardia Airport",
+        "name": "La Vanguardia Airport (airport area)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=4.168983%2C-73.612168",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "Public mapped airport area; exact filmed location unknown.",
+        "match_status": "Secondary filming-location listing; airport context only",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=4.16978%2C-73.61311",
+        "episode": "S01E03",
+        "episode_evidence_url": "https://www.imdb.com/title/tt2849394/locations/",
+        "coordinate_evidence_url": "https://mapcarta.com/24947204"
       }
     },
     {
@@ -402,21 +402,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -74.083873,
-          4.614802
+          -74.08405,
+          4.61629
         ]
       },
       "properties": {
         "id": "S01-026",
         "season": 1,
-        "name": "Paloquemao",
+        "name": "Paloquemao Market",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=4.614802%2C-74.083873",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "Mapped public market building; stall unverified.",
+        "match_status": "Guide identifies the market; specific stall unknown",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=4.61629%2C-74.08405",
+        "episode": "S01E03",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/colombia/colombia-episode-facts/",
+        "coordinate_evidence_url": "https://mapcarta.com/W713156703"
       }
     },
     {
@@ -424,21 +424,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -74.074814,
-          4.598013
+          -74.07468,
+          4.59792
         ]
       },
       "properties": {
         "id": "S01-027",
         "season": 1,
-        "name": "La Puerta Falsa",
+        "name": "La Puerta Falsa (Calle 11 #6-50)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=4.598013%2C-74.074814",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "Mapped restaurant at matching historic address.",
+        "match_status": "Guide-listed restaurant",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=4.59792%2C-74.07468",
+        "episode": "S01E03",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/colombia/colombia-episode-facts/",
+        "coordinate_evidence_url": "https://mapcarta.com/N4789448421"
       }
     },
     {
@@ -446,21 +446,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -74.067464,
-          4.615786
+          -74.067507,
+          4.615791
         ]
       },
       "properties": {
         "id": "S01-028",
         "season": 1,
-        "name": "Tábula",
+        "name": "Tábula (historical Calle 29 Bis #5-90)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=4.615786%2C-74.067464",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "2012 local review supplies exact historical address and coordinates; current operation disputed/unverified.",
+        "match_status": "Guide-listed historical restaurant; not the similarly named gastrobar",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=4.615791%2C-74.067507",
+        "episode": "S01E03",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/colombia/colombia-episode-facts/",
+        "coordinate_evidence_url": "https://thecitypaperbogota.com/dining/colombian-food/tabula-simplicity-reigns/?s=food"
       }
     },
     {
@@ -468,21 +468,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -76.501083,
-          3.451825
+          -76.501048,
+          3.451822
         ]
       },
       "properties": {
         "id": "S01-029",
         "season": 1,
-        "name": "Social Club Los Amigos",
+        "name": "Social Club Los Amigos (Calle 49 #8A-23)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=3.451825%2C-76.501083",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "Mapped place; exact address also confirmed by Waze.",
+        "match_status": "Guide-listed public venue; current opening status unverified",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=3.451822%2C-76.501048",
+        "episode": "S01E03",
+        "episode_evidence_url": "https://www.explorepartsunknown.com/colombia/colombia-episode-facts/",
+        "coordinate_evidence_url": "https://mapstr.com/place/M5EwI0Cj2lg"
       }
     },
     {
@@ -512,21 +512,43 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -72.76679,
-          11.679219
+          -72.9082,
+          11.5459
+        ]
+      },
+      "properties": {
+        "id": "S01-031",
+        "season": 1,
+        "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
+        "name": "Mercado Viejo, Riohacha (market area)",
+        "coordinate_status": "Approximate old public market sector, not the specific vendor; exact stall unknown.",
+        "match_status": "Secondary episode catalog identifies old market; public area only",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=11.5459%2C-72.9082",
+        "episode": "S01E03",
+        "episode_evidence_url": "https://www.continentscondiments.com/colombia-all-of-the-restaurants-picked-by-anthony-bourdain-on-parts-unknown/",
+        "coordinate_evidence_url": "https://mapcarta.com/N1692418271"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -72.7668,
+          11.6792
         ]
       },
       "properties": {
         "id": "S01-032",
         "season": 1,
-        "name": "Mayapo beaches",
+        "name": "Mayapo beaches (coastal area)",
         "source_map": "https://www.google.com/maps/d/viewer?mid=1D9EZ9x7M_fZai0FApdoqkwlSxGBTvW90",
-        "coordinate_status": "fan_map_coordinate_not_independently_surveyed",
-        "match_status": "public_place_name_and_locality_matched",
-        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=11.679219%2C-72.76679",
-        "episode": "",
-        "episode_evidence_url": "",
-        "coordinate_evidence_url": ""
+        "coordinate_status": "Approximate coastal area inside published geographic study extent; exact restaurant/site unknown.",
+        "match_status": "Secondary episode account names beach restaurant Mar Azul; precise property unverified",
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=11.6792%2C-72.7668",
+        "episode": "S01E03",
+        "episode_evidence_url": "https://seecolombia.travel/blog/2014/09/colombia-food-tour-anthony-bourdain-style/",
+        "coordinate_evidence_url": "https://ojs.dimar.mil.co/index.php/CIOH/article/download/619/540/1719#page=2"
       }
     },
     {
