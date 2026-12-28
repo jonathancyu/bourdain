@@ -2,7 +2,7 @@
 
 A work-in-progress, importable index of public places appearing in or linked to the production of Anthony Bourdain: Parts Unknown (production-associated, historical and area references are explicitly marked). This is an independent fan project, not an official show resource.
 
-**Current snapshot (December 28, 2026): 655 public map points across all 12 seasons. First search pass and initial audit of all 93 official destination guides complete; 46 missing or misidentified source references have been identified. Corrections and historical location verification are in progress.** A map match is not independent proof that Bourdain visited the exact point. The collection includes public restaurants, markets, hotels, bars, cultural sites and geographic references, not just restaurants.
+**Current snapshot (December 28, 2026): 656 public map points across all 12 seasons. First search pass and initial audit of all 93 official destination guides complete; 46 missing or misidentified source references have been identified. Corrections and historical location verification are in progress.** A map match is not independent proof that Bourdain visited the exact point. The collection includes public restaurants, markets, hotels, bars, cultural sites and geographic references, not just restaurants.
 
 ## Download & import
 
@@ -274,11 +274,13 @@ The audit considers the episode-specific eating lists and other distinguishable 
 
 - Greek Islands (S07E03, [official channel](https://www.youtube.com/watch?v=OxYXsF67aMs)): the [cinematographer](https://www.jrisius.com/portfolio/cnn-parts-unknown-anthony-bourdain-naxos-greece/) confirms the celebration in **Apeiranthos village square**. Corrected the Taverna Platanos candidate to the [I Platsa central square area](https://www.allovergreece.com/en/beautiful-greek-villages/apeiranthos-naxos), with [geotagged square photograph](https://commons.wikimedia.org/wiki/File%3AI_Platsa%2C_Apeiranthos%2C_Naxos%2C_19M7572.jpg) providing additional locality context. [Platanos is a real local restaurant](https://www.xo.gr/profile/profile-905647317/en/), but exact filmed restaurant, serving operator, and meal position are unverified; no duplicate square/nearby meal pin. **The Ocean Club** [geographic directory point](https://greekislandbuses.com/attractions/naxos/clubs/the-ocean-club-naxos) matches the Chora waterfront but [episode intel](https://explorepartsunknown.com/greek-islands/greece-episode-facts/) names a bar owner/guide, not the precise club, so geographic evidence only. **Naxos Marina** [marine directory](https://activecaptain.garmin.com/marinas/58553?name=Naxos_Marina_Greece) confirms harbor location, not the exact fishing boat/departure scene. **Blue Fin Divers** already mapped as guide affiliation, not the filmed dive site. Exact wreck identity unconfirmed; Souvlucky is a real [Plaka restaurant](https://wolt.com/en/grc/naxos/restaurant/souvlucky-naxos) but no independent episode placement found; held. A [travel writer reports the host's recollection of Bourdain visiting a farm](https://www.thecommonwanderer.com/blog/things-to-do-on-naxos-greece), but the filming association and precise public commercial location are not established; no farm/private address added. No Paros travel-guide-only stops treated as episode sites.
 
+**Colombia audit (S01E03):** The episode guide and historical local reporting support Paloquemao Market, La Puerta Falsa, Tábula's original Calle 29 Bis property, and Social Club Los Amigos. La Vanguardia is a secondary-listed filming area; Mercado Viejo in Riohacha and Mayapo's coast are area-only matches, not verified vendor or restaurant premises. Tábula's current operating status remains unverified. The historical restaurant coordinate comes from [contemporary local reporting](https://thecitypaperbogota.com/dining/colombian-food/tabula-simplicity-reigns/?s=food).
+
 ## Coverage
 
 | Season | Points in this snapshot |
 |---:|---:|
-| 1 | 62 |
+| 1 | 63 |
 | 2 | 55 |
 | 3 | 61 |
 | 4 | 61 |
